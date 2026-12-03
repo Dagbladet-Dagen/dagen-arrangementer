@@ -1,0 +1,166 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Dagen//Arrangementer//NO
+X-WR-CALNAME:Dagen Arrangementer
+BEGIN:VEVENT
+UID:norea-6e7fa2e95a@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20261204T193000
+DTEND;TZID=Europe/Oslo:20261204T213000
+SUMMARY:Byremo Ung Voksen - Priscila Assis og Elisabeth Wollenschläger
+URL:https://norea.no/kalenderhendelse/calendar_event/8770791
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-1504b67527@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20261206T190000
+DTEND;TZID=Europe/Oslo:20261206T210000
+SUMMARY:Helleland kirkestue
+URL:https://norea.no/kalenderhendelse/calendar_event/8657701
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-41871d7a84@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20261208T110000
+DTEND;TZID=Europe/Oslo:20261208T130000
+SUMMARY:Misjonssalen Sandnes
+URL:https://norea.no/kalenderhendelse/calendar_event/8657703
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-79739eabf9@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20261226T110000
+DTEND;TZID=Europe/Oslo:20261226T120000
+SUMMARY:Misjonssalen\, Grimstad - Per Birkeli
+URL:https://norea.no/kalenderhendelse/calendar_event/8763445
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-103cd57a99@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270212T190000
+DTEND;TZID=Europe/Oslo:20270212T210000
+SUMMARY:Jubileumskonsert\, Betania Kristiansand - Norea Music
+URL:https://norea.no/kalenderhendelse/calendar_event/8763449
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-9059ac4f3d@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;VALUE=DATE:20270213
+SUMMARY:Norea 70 år. Jubileumsmarkering\, Kristiansand
+URL:https://norea.no/kalenderhendelse/calendar_event/8763437
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-84405e5bb9@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270214T110000
+DTEND;TZID=Europe/Oslo:20270214T123000
+SUMMARY:Frikstad bedehus
+URL:https://norea.no/kalenderhendelse/calendar_event/8763433
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-7262412f50@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270214T110000
+DTEND;TZID=Europe/Oslo:20270214T120000
+SUMMARY:Kristiansand Frikirke
+URL:https://norea.no/kalenderhendelse/calendar_event/8763435
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-9db195ba2d@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270214T110000
+DTEND;TZID=Europe/Oslo:20270214T123000
+SUMMARY:Misjonshuset\, Kristiansand
+URL:https://norea.no/kalenderhendelse/calendar_event/8763439
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-3be437c2af@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270217T193000
+DTEND;TZID=Europe/Oslo:20270217T203000
+SUMMARY:Bjerkreim bedehus - Harald Endresen m.fl
+URL:https://norea.no/kalenderhendelse/calendar_event/8763429
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-aa253b1b56@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270218T193000
+DTEND;TZID=Europe/Oslo:20270218T210000
+SUMMARY:Bø bedehus\, Sokndal - Harald Endresen m.fl
+URL:https://norea.no/kalenderhendelse/calendar_event/8763443
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-f8784aec45@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270218T193000
+DTEND;TZID=Europe/Oslo:20270218T210000
+SUMMARY:Songe frikirke - Priscila Assis m.fl.
+URL:https://norea.no/kalenderhendelse/calendar_event/8763447
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-b2272acd77@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270219T113000
+DTEND;TZID=Europe/Oslo:20270219T123000
+SUMMARY:Oasen vgs\, Kristiansand - Priscila Assis m.fl.
+URL:https://norea.no/kalenderhendelse/calendar_event/8763441
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-e853c2dc14@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270220T193000
+DTEND;TZID=Europe/Oslo:20270220T210000
+SUMMARY:Misjonssalen\, Oslo - Priscila Assis m.fl
+URL:https://norea.no/kalenderhendelse/calendar_event/8763451
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-dcab7183cb@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270220T210000
+DTEND;TZID=Europe/Oslo:20270220T220000
+SUMMARY:Vea bedehus\, Karmøy - Harald Endresen m.fl
+URL:https://norea.no/kalenderhendelse/calendar_event/8763431
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-01166cbc3e@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270221T110000
+DTEND;TZID=Europe/Oslo:20270221T120000
+SUMMARY:Flekkerøy bedehus - Brit Kari Urdal
+URL:https://norea.no/kalenderhendelse/calendar_event/8763453
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-b9638f4e94@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270307T110000
+DTEND;TZID=Europe/Oslo:20270307T130000
+SUMMARY:Vikeså misjonshus
+URL:https://norea.no/kalenderhendelse/calendar_event/8732629
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+BEGIN:VEVENT
+UID:norea-9784be8141@arrangementer.dagen.no
+DTSTAMP:20261203T145201Z
+DTSTART;TZID=Europe/Oslo:20270314T110000
+DTEND;TZID=Europe/Oslo:20270314T123000
+SUMMARY:Bedehuskirken Lyngdal - Svein Anton Hansen
+URL:https://norea.no/kalenderhendelse/calendar_event/8726057
+DESCRIPTION:Norea Mediemisjon
+END:VEVENT
+END:VCALENDAR
