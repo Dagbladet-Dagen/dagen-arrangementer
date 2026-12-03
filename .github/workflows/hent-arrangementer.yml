@@ -1,0 +1,56 @@
+name: Hent arrangementer
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # hver natt ca. kl. 04:17 norsk vintertid
+  workflow_dispatch: {}     # kan også startes for hånd under «Actions»
+  push:
+    paths: ["sources.yaml", "importer/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hent-arrangementer
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Tester
+        run: python -m pytest -q
+      - name: Hent fra alle kilder
+        id: run
+        run: python -m importer.run
+        continue-on-error: true
+      - name: Oppsummering
+        run: |
+          python - <<'EOF' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          d = json.load(open("docs/events.json", encoding="utf-8"))
+          print(f"### {len(d['events'])} kommende arrangementer\n")
+          print("| Kilde | Status | Kommende | Merknad |\n|---|---|---|---|")
+          for s in d["sources"]:
+              note = s.get("error") or s.get("warning") or ""
+              print(f"| {s['id']} | {'OK' if s['ok'] else 'FEIL'} | {s.get('upcoming', s.get('kept_from_last_run', 0))} | {note} |")
+          EOF
+      - name: Lagre resultatet
+        run: |
+          git config user.name "dagen-arrangementer-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs/events.json docs/events.ics
+          git diff --cached --quiet || git commit -m "Oppdaterte arrangementer $(date -u +%F)"
+          git push
+      - name: Varsle om feil i en kilde
+        if: steps.run.outcome == 'failure'
+        run: |
+          echo "::warning::Minst én kilde feilet. Se oppsummeringen. Forrige henting er beholdt for den kilden."
+          exit 1
