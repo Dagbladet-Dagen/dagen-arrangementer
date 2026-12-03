@@ -55,11 +55,22 @@ Lenkene får `utm_source=dagen.no&utm_medium=arrangementskarusell`, så kundene 
 
 ## Enkeltarrangementer kunden bestiller selv
 
-Skjema for kunder: https://docs.google.com/forms/d/e/1FAIpQLSdpT9RNqXKoR1OTYccwuadw5_82f_4BFuPFUnuT1wgEftinfA/viewform (350 kr eks. mva., inkluderer plass i karusellen).
+Skjema for kunder: https://docs.google.com/forms/d/e/1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ/viewform (350 kr eks. mva., inkluderer plass i karusellen).
 
-Et Google-skjema lagrer bestillingene i et regneark. Dagen skriver «Ja» i kolonnen «Godkjent» når bestillingen er lagt inn i
-Naviga, og «Ja» i «Karusell» hvis kunden har kjøpt plass i karusellen. Regnearket publiseres som CSV, og adressen legges i
-`sources.yaml` under `enkelt`. Se `importer/adapters/google_sheet.py` for kolonnenavnene.
+Skjemaet og svararket ligger i andreas@dagen.no. Dagen skriver «Ja» i kolonnen «Godkjent» når bestillingen er lagt inn i
+Naviga, og «Nei» i «Karusell» hvis arrangementet ikke skal i karusellen. Fanen «Publisert» i svararket henter bare godkjente
+rader og bare kolonnene som skal vises (ingen kontakt- eller fakturainfo).
+
+Svararket publiseres **ikke**. Et eget regneark, «Dagen Arrangementer – offentlig liste (kun godkjente)», henter fanen
+«Publisert» med `IMPORTRANGE` og er det eneste som er publisert på nettet (CSV). Adressen står i `sources.yaml` under
+`enkelt`. Se `importer/adapters/google_sheet.py` for kolonnenavnene.
+
+## Arrangørsider
+
+Hver arrangør har en egen side: `arrangor.html?id=<id>` (f.eks. `arrangor.html?id=hemsedal`). Siden viser bilde, logo og
+omtale, neste arrangement, alle arrangementene per måned og en kalenderlenke (`ics/<id>.ics`) leserne kan abonnere på.
+Bilde, logo og omtale hentes fra arrangørens nettside hver 7. dag; `description`, `image` og `logo` i `sources.yaml`
+overstyrer.
 
 ## Ikke med i denne versjonen
 

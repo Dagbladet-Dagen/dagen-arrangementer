@@ -2,6 +2,7 @@
 # Ny arrangør: legg til en blokk med en adapter som passer kalenderen deres.
 # adapter: tribe | wp_posts_tid | webflow_list | norea | plussreiser | google_sheet
 # featured: true = arrangøren har Always on-avtale og vises i karusellen på dagen.no
+# description/image/logo: overstyrer det som hentes automatisk fra nettsiden (arrangørsiden)
 
 - id: dni
   name: Den Norske Israelsmisjon
@@ -15,6 +16,7 @@
   name: Bergens Indremisjon Betlehem
   region: Vestland
   website: https://www.betlehem.no/
+  description: Betlehem er Bergens Indremisjons kirke og en del av Indremisjonsforbundet. Her er det faste møtepunkter hver uke, gudstjenester og arrangementer for barn, tenåringer, unge voksne og godt voksne.
   featured: true
   adapter: webflow_list
   url: https://www.betlehem.no/hva-skjer/kalender
@@ -23,6 +25,7 @@
   name: Hemsedal Høyfjellsenter
   region: Buskerud
   website: https://fjells.no/
+  description: Hemsedal Høyfjellssenter er et rusfritt kurssted og hotell med kristen profil, med retreater, leirer og helger gjennom hele året.
   featured: true
   adapter: wp_posts_tid
   url: https://fjells.no
@@ -32,6 +35,7 @@
   name: Norea Mediemisjon
   region: Hele landet
   website: https://norea.no/
+  description: Norea Mediemisjon kommer gjerne rundt på konserter og møter både i menigheter og på skoler i Norge, forkynner Guds ord og forteller om prosjektene sine.
   featured: true
   adapter: norea
   url: https://norea.no/moteversikt
@@ -45,9 +49,10 @@
   url: https://plussreiser.no/reiser
 
 # Enkeltarrangementer som kunder bestiller selv via Google-skjema.
-# Skjema: https://docs.google.com/forms/d/e/1FAIpQLSdpT9RNqXKoR1OTYccwuadw5_82f_4BFuPFUnuT1wgEftinfA/viewform
-# Regnearket «Bestill arrangement i Dagen Arrangementer (Responses)», fanen «Publisert».
+# Skjema: https://docs.google.com/forms/d/e/1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ/viewform
+# Offentlig liste: regnearket «Dagen Arrangementer – offentlig liste (kun godkjente)» (andreas@dagen.no),
+# som henter godkjente rader fra svararket med IMPORTRANGE. Svararket selv er ikke publisert.
 - id: enkelt
   name: Enkeltarrangementer
   adapter: google_sheet
-  url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSupMaW43iTYwwJkG_r3VA6H4Z5ozVOoO-GEeILO1slgHYhefzlcXoP49R56qaQ4SsNiRXA0Dl666tQ/pub?gid=1551312292&single=true&output=csv
+  url: https://docs.google.com/spreadsheets/d/e/2PACX-1vQftvfdxCnyYAdpkvxES4-gN1WxDDW4rnmDpcgcIJPJ2GpxirFA_jDu5axRG-_lLkqUHKqpvwTplP-p/pub?gid=0&single=true&output=csv

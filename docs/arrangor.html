@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrangør – Dagen Arrangementer</title>
+<link rel="icon" href="merke.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo-hvit.svg" alt="Dagen Arrangementer – se hva som skjer" width="232" height="40"></a>
+    <nav aria-label="Hovedmeny"><a href="./#kalender">Kalender</a><a href="./#arrangorer">Arrangører</a><a id="nav-bestill" href="./#bli-med">Bestill arrangement</a></nav>
+  </div>
+</header>
+
+<div class="ohero" id="ohero">
+  <div class="bgimg" id="bgimg" data-speed="0.3" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="ologo" id="ologo" aria-hidden="true"></div>
+    <div>
+      <div class="crumbs"><a href="./">Dagen Arrangementer</a> / <a href="./#arrangorer">Arrangører</a></div>
+      <span class="kicker" id="oregion">Arrangør</span>
+      <h1 id="oname">Laster …</h1>
+      <p id="odesc"></p>
+      <div class="ostats"><div><b id="s-n">–</b><span>kommende arrangementer</span></div><div><b id="s-next">–</b><span>neste arrangement</span></div></div>
+      <div class="oactions">
+        <a class="btn" id="oweb" href="#" target="_blank" rel="noopener" hidden>Besøk nettsiden</a>
+        <a class="btn ghost" id="oics" href="#">Legg til i kalenderen min</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section class="wrap" id="neste-sec">
+    <div class="sec-head reveal"><h2>Neste arrangement</h2><p></p></div>
+    <div id="next"></div>
+  </section>
+
+  <section class="wrap" id="kalender">
+    <div class="sec-head reveal"><h2>Alle arrangementene</h2><p id="count"></p></div>
+    <div id="list"><p class="empty">Laster arrangementer …</p></div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head reveal"><h2>Flere arrangører</h2><p>Se hva som skjer hos andre</p></div>
+    <div class="others" id="others"></div>
+  </section>
+
+  <div class="cta" id="bli-med">
+    <div class="bg" data-speed="0.25" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="reveal">
+        <span class="kicker">For arrangører</span>
+        <h2>Vil dere også ha en egen arrangørside?</h2>
+        <p>Vi henter arrangementene automatisk fra nettsiden deres og samler dem på en egen side som denne, med plass i arrangementskarusellen på forsiden av dagen.no.</p>
+      </div>
+      <div class="contact reveal">
+        <span class="price">450 kr</span>
+        <span class="pricen">per måned eks. mva. for automatisk henting · faktureres halvårlig</span>
+        <span class="pricen">Ett enkelt arrangement: <b>350 kr</b> eks. mva.</span>
+        <b>Andreas Sørås</b>
+        <span>Salgssjef</span>
+        <a href="tel:+4745431221">454 31 221</a>
+        <a href="mailto:andreas@dagen.no?subject=Egen%20arrang%C3%B8rside%20i%20Dagen%20Arrangementer">andreas@dagen.no</a>
+        <a class="btn" id="cta-bestill" href="./#bli-med">Bestill et arrangement – 350 kr</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dagen Arrangementer</b><br>Arrangementene hentes fra arrangørenes egne kalendere. Ta kontakt med arrangøren ved spørsmål om et arrangement.</div>
+    <div>Dette er annonsørinnhold. Dagens redaksjon har ikke vært involvert i utarbeidelsen av innholdet.</div>
+    <div><b>Dagbladet Dagen AS</b><br>Fjøsangerveien 45, 5054 Bergen<br><a href="mailto:annonse@dagen.no">annonse@dagen.no</a></div>
+  </div>
+</footer>
+
+<script>
+const BESTILL = 'https://docs.google.com/forms/d/e/1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ/viewform';
+(async function () {
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (BESTILL.startsWith('http')) { $('nav-bestill').href = BESTILL; $('cta-bestill').href = BESTILL; $('nav-bestill').target = $('cta-bestill').target = '_blank'; }
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = o => new Intl.DateTimeFormat('nb-NO', o);
+  const fDay = fmt({ weekday: 'short' }), fDate = fmt({ weekday: 'long', day: 'numeric', month: 'long' }), fShort = fmt({ day: 'numeric', month: 'short' });
+  const fMonth = fmt({ month: 'long', year: 'numeric' }), fTime = fmt({ hour: '2-digit', minute: '2-digit' });
+  const id = new URLSearchParams(location.search).get('id');
+
+  let data;
+  try { data = await (await fetch('events.json', { cache: 'no-cache' })).json(); }
+  catch (e) { $('list').innerHTML = '<p class="empty">Kunne ikke laste arrangementene akkurat nå.</p>'; return; }
+  const org = data.organizers.find(o => o.id === id);
+  if (!org) {
+    $('oname').textContent = 'Fant ikke arrangøren';
+    $('odesc').innerHTML = 'Gå tilbake til <a href="./#arrangorer" style="color:#fff">oversikten over arrangører</a>.';
+    $('list').innerHTML = ''; $('neste-sec').hidden = true; return;
+  }
+  const now = new Date();
+  const events = data.events.filter(e => e.organizer_id === id && new Date(e.end || e.start) >= now);
+  const prof = org.profile || {};
+  const isMulti = e => e.end && new Date(e.end).toDateString() !== new Date(e.start).toDateString();
+
+  document.title = `${org.name} – Dagen Arrangementer`;
+  $('oname').textContent = org.name;
+  $('oregion').textContent = org.region || 'Hele landet';
+  $('odesc').textContent = prof.description || `Her finner du alle kommende arrangementer fra ${org.name}.`;
+  const heroImg = prof.image || (events.find(e => e.image) || {}).image;
+  if (heroImg) $('bgimg').style.backgroundImage = `url("${heroImg.replace(/"/g, '%22')}")`;
+  $('ologo').innerHTML = prof.logo ? `<img src="${esc(prof.logo)}" alt="">` : `<b>${esc(org.name.charAt(0))}</b>`;
+  if (org.website) { $('oweb').href = org.website; $('oweb').hidden = false; }
+  $('oics').href = 'webcal://' + location.host + location.pathname.replace(/[^/]*$/, '') + 'ics/' + encodeURIComponent(id) + '.ics';
+  $('s-n').textContent = events.length;
+  $('s-next').textContent = events[0] ? fShort.format(new Date(events[0].start)) : '–';
+
+  // Neste arrangement
+  const n = events[0];
+  if (n) {
+    const s = new Date(n.start);
+    const when = s < now && isMulti(n) ? 'Pågår nå' : fDate.format(s) + (n.all_day ? '' : ' kl. ' + fTime.format(s));
+    const place = [n.venue, n.address].filter(Boolean).join(', ');
+    $('next').innerHTML = `<a class="nextc reveal" href="${esc(n.url)}" target="_blank" rel="noopener">
+      <div class="pic" style="${n.image ? `background-image:url('${esc(n.image)}')` : ''}"></div>
+      <div class="in"><span class="when">${esc(when)}</span><h3>${esc(n.title)}</h3>
+      ${place ? `<span class="m">${esc(place)}</span>` : ''}${n.description ? `<span class="m">${esc(n.description.slice(0, 220))}</span>` : ''}
+      <span class="btn" style="align-self:flex-start">Les mer og meld deg på</span></div></a>`;
+  } else $('neste-sec').hidden = true;
+
+  // Alle arrangementene
+  function card(e) {
+    const s = new Date(e.start), en = e.end ? new Date(e.end) : null;
+    let meta = e.all_day ? '' : 'kl. ' + fTime.format(s);
+    if (isMulti(e)) meta = fShort.format(s) + ' – ' + fShort.format(en);
+    const place = [e.venue, e.address].filter(Boolean).join(', ');
+    const tag = e.registration ? 'Påmelding' : (e.category || '');
+    return `<a class="ev" href="${esc(e.url)}" target="_blank" rel="noopener">
+      <div class="d"><b>${s.getDate()}</b><span>${esc(fDay.format(s).replace('.', ''))}</span></div>
+      <div class="t"><span class="o">${esc(org.name)}</span><h4>${esc(e.title)}</h4>
+        <span class="m">${esc([meta, place].filter(Boolean).join(' · '))}</span>${tag ? `<span class="tag">${esc(tag)}</span>` : ''}</div>
+      <div class="p${e.image ? '' : ' none'}">${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy">` : ''}</div></a>`;
+  }
+  $('count').textContent = events.length === 1 ? '1 arrangement' : events.length + ' arrangementer';
+  if (!events.length) $('list').innerHTML = '<p class="empty">Ingen kommende arrangementer akkurat nå. Ta en titt på nettsiden deres eller kom tilbake senere.</p>';
+  else {
+    let html = '', month = '';
+    events.forEach(e => {
+      const m = fMonth.format(new Date(e.start));
+      if (m !== month) { html += (month ? '</div></div>' : '') + `<div class="month"><h3>${esc(m)}</h3><div class="grid">`; month = m; }
+      html += card(e);
+    });
+    $('list').innerHTML = html + '</div></div>';
+  }
+
+  // Flere arrangører
+  const counts = {};
+  data.events.forEach(e => counts[e.organizer_id] = (counts[e.organizer_id] || 0) + 1);
+  $('others').innerHTML = data.organizers.filter(o => o.id !== id && counts[o.id])
+    .sort((a, b) => a.name.localeCompare(b.name, 'nb'))
+    .map(o => `<a href="arrangor.html?id=${encodeURIComponent(o.id)}">${esc(o.name)}</a>`).join('');
+
+  // Parallakse og innfasing
+  const movers = [...document.querySelectorAll('[data-speed]')];
+  let ticking = false;
+  function parallax() {
+    ticking = false;
+    for (const el of movers) {
+      const r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) continue;
+      el.style.transform = `translate3d(0, ${((r.top + r.height / 2 - innerHeight / 2) * -parseFloat(el.dataset.speed)).toFixed(1)}px, 0)`;
+    }
+  }
+  if (!reduce) { addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true }); parallax(); }
+  if ('IntersectionObserver' in window && !reduce) {
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+})();
+</script>
+</body>
+</html>

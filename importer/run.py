@@ -16,6 +16,7 @@ import yaml
 from .adapters import ADAPTERS
 from .http import Http
 from .model import OSLO, Event
+from . import profile as profile_mod
 
 ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 400
@@ -68,11 +69,12 @@ def main(argv: list[str] | None = None) -> int:
     out.mkdir(parents=True, exist_ok=True)
     today = datetime.now(OSLO).date()
     sources = load_sources(Path(args.sources))
-    previous = {}
+    previous, old_orgs = {}, {}
     if (out / "events.json").exists():
         old = json.loads((out / "events.json").read_text(encoding="utf-8"))
         for e in old.get("events", []):
             previous.setdefault(e["organizer_id"], []).append(e)
+        old_orgs = {o["id"]: o for o in old.get("organizers", [])}
 
     http = Http()
     all_events, status = [], []
@@ -103,13 +105,27 @@ def main(argv: list[str] | None = None) -> int:
             seen.add(e["id"])
             unique.append(e)
 
-    organizers = {s["id"]: {"id": s["id"], "name": s.get("name"), "region": s.get("region"),
-                            "website": s.get("website"), "featured": bool(s.get("featured"))}
-                  for s in sources if s.get("adapter") != "google_sheet"}
+    organizers = {}
+    for s in sources:
+        if s.get("adapter") == "google_sheet" or s.get("enabled") is False:
+            continue
+        o = {"id": s["id"], "name": s.get("name"), "region": s.get("region"),
+             "website": s.get("website"), "featured": bool(s.get("featured"))}
+        # Profil fra nettsiden (beskrivelse, bilde, ikon) hentes på nytt hver 7. dag
+        prev = old_orgs.get(s["id"], {})
+        fresh = prev.get("profile_date") and (today - date.fromisoformat(prev["profile_date"])).days < 7
+        if fresh and prev.get("profile") is not None:
+            prof, pdate = prev["profile"], prev["profile_date"]
+        else:
+            prof, pdate = profile_mod.fetch(s, http), today.isoformat()
+        o["profile"] = {k: s.get(k) or (prof or {}).get(k) for k in ("description", "image", "logo")}
+        o["profile_date"] = pdate
+        organizers[s["id"]] = o
     for e in unique:  # arrangører som bare har enkeltarrangementer
         if e["organizer_id"] not in organizers:
             organizers[e["organizer_id"]] = {"id": e["organizer_id"], "name": e.get("organizer_name") or e["organizer_id"],
-                                             "region": e.get("region"), "website": None, "featured": False}
+                                             "region": e.get("region"), "website": None, "featured": False,
+                                             "profile": {"description": None, "image": e.get("image"), "logo": None}}
     payload = {
         "generated_at": datetime.now(OSLO).isoformat(timespec="seconds"),
         "organizers": list(organizers.values()),
@@ -124,6 +140,9 @@ def main(argv: list[str] | None = None) -> int:
             return 0 if all(s["ok"] for s in status) else 1
     old_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "events.ics").write_text(ics(unique, organizers), encoding="utf-8")
+    (out / "ics").mkdir(exist_ok=True)
+    for oid in organizers:
+        (out / "ics" / f"{oid}.ics").write_text(ics([e for e in unique if e["organizer_id"] == oid], organizers), encoding="utf-8")
     print(f"{len(unique)} arrangementer skrevet til {out}")
     return 0 if all(s["ok"] for s in status) else 1
 
