@@ -77,6 +77,8 @@ def main(argv: list[str] | None = None) -> int:
     http = Http()
     all_events, status = [], []
     for src in sources:
+        if src.get("enabled") is False:
+            continue
         if args.only and src["id"] != args.only:
             all_events += previous.get(src["id"], [])
             continue
@@ -101,14 +103,26 @@ def main(argv: list[str] | None = None) -> int:
             seen.add(e["id"])
             unique.append(e)
 
-    organizers = {s["id"]: {k: s.get(k) for k in ("id", "name", "region", "website")} for s in sources}
+    organizers = {s["id"]: {"id": s["id"], "name": s.get("name"), "region": s.get("region"),
+                            "website": s.get("website"), "featured": bool(s.get("featured"))}
+                  for s in sources if s.get("adapter") != "google_sheet"}
+    for e in unique:  # arrangører som bare har enkeltarrangementer
+        if e["organizer_id"] not in organizers:
+            organizers[e["organizer_id"]] = {"id": e["organizer_id"], "name": e.get("organizer_name") or e["organizer_id"],
+                                             "region": e.get("region"), "website": None, "featured": False}
     payload = {
         "generated_at": datetime.now(OSLO).isoformat(timespec="seconds"),
         "organizers": list(organizers.values()),
         "sources": status,
         "events": unique,
     }
-    (out / "events.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    old_path = out / "events.json"
+    if old_path.exists():
+        old = json.loads(old_path.read_text(encoding="utf-8"))
+        if {k: old.get(k) for k in ("organizers", "sources", "events")} == {k: payload[k] for k in ("organizers", "sources", "events")}:
+            print("Ingen endringer siden forrige kjøring.")
+            return 0 if all(s["ok"] for s in status) else 1
+    old_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     (out / "events.ics").write_text(ics(unique, organizers), encoding="utf-8")
     print(f"{len(unique)} arrangementer skrevet til {out}")
     return 0 if all(s["ok"] for s in status) else 1

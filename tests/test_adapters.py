@@ -121,3 +121,20 @@ def test_plussreiser():
     assert e.title == "Sri Lanka" and e.start.date() == date(2027, 2, 2) and e.end.date() == date(2027, 2, 15)
     assert e.image == "https://plussreiser.no/imager/abc/Bentota.jpg"
     assert "Turteam: Arve Mork" in e.description and "På forespørsel" in e.description
+
+
+SHEET = """Tidsmerke,Godkjent,Arrangør,Fylke,Tittel,Startdato,Starttid,Sluttdato,Sluttid,Sted,Adresse,Lenke,Bilde,Kategori,Beskrivelse,Karusell
+04.12.2026 10:00:00,Ja,Salem Menighet,Vestland,Julekonsert,12.12.2026,19:00,,21:00,Salem,Storgata 1,https://salem.no/jul,,Konsert,Velkommen!,Ja
+04.12.2026 10:05:00,,Ikke Godkjent,Oslo,Venter,13.12.2026,18:00,,,,,,,,,
+04.12.2026 10:06:00,ja,Leir AS,Agder,Vinterleir,2027-02-19,,2027-02-21,,,,,,Leir,,
+"""
+
+
+def test_google_sheet():
+    from importer.adapters import google_sheet
+    ev = google_sheet.parse(SHEET, "enkelt")
+    assert [e.title for e in ev] == ["Julekonsert", "Vinterleir"]
+    a, b = ev
+    assert a.organizer_id == "enkelt-salem-menighet" and a.organizer_name == "Salem Menighet" and a.region == "Vestland"
+    assert a.start == datetime(2026, 12, 12, 19, 0, tzinfo=a.start.tzinfo) and a.end.hour == 21 and a.paid
+    assert b.all_day and b.end.date() == date(2027, 2, 21) and not b.paid

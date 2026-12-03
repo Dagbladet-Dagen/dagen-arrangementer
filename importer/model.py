@@ -24,6 +24,9 @@ class Event:
     registration: bool = False
     price: str | None = None
     description: str | None = None
+    organizer_name: str | None = None   # for enkeltarrangementer fra skjema
+    region: str | None = None           # for enkeltarrangementer fra skjema
+    paid: bool = False                  # betalt plass i karusellen
     id: str = field(default="")
 
     def __post_init__(self) -> None:

@@ -1,11 +1,13 @@
 # Arrangører som hentes automatisk.
 # Ny arrangør: legg til en blokk med en adapter som passer kalenderen deres.
-# adapter: tribe | wp_posts_tid | webflow_list | norea | plussreiser
+# adapter: tribe | wp_posts_tid | webflow_list | norea | plussreiser | google_sheet
+# featured: true = arrangøren har Always on-avtale og vises i karusellen på dagen.no
 
 - id: dni
   name: Den Norske Israelsmisjon
   region: Hele landet
   website: https://www.israelsmisjonen.no/
+  featured: true
   adapter: tribe
   url: https://www.israelsmisjonen.no
 
@@ -13,6 +15,7 @@
   name: Bergens Indremisjon Betlehem
   region: Vestland
   website: https://www.betlehem.no/
+  featured: true
   adapter: webflow_list
   url: https://www.betlehem.no/hva-skjer/kalender
 
@@ -20,6 +23,7 @@
   name: Hemsedal Høyfjellsenter
   region: Buskerud
   website: https://fjells.no/
+  featured: true
   adapter: wp_posts_tid
   url: https://fjells.no
   category: 13
@@ -28,6 +32,7 @@
   name: Norea Mediemisjon
   region: Hele landet
   website: https://norea.no/
+  featured: true
   adapter: norea
   url: https://norea.no/moteversikt
 
@@ -35,5 +40,14 @@
   name: Plussreiser
   region: Hele landet
   website: https://plussreiser.no/
+  featured: true
   adapter: plussreiser
   url: https://plussreiser.no/reiser
+
+# Enkeltarrangementer som kunder bestiller selv via Google-skjema.
+# Lim inn CSV-adressen til det publiserte svarregnearket og sett enabled: true.
+- id: enkelt
+  name: Enkeltarrangementer
+  adapter: google_sheet
+  url: https://docs.google.com/spreadsheets/d/e/LIM-INN-ID/pub?output=csv
+  enabled: false

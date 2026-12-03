@@ -42,7 +42,24 @@ python -m importer.run --only dni # bare én kilde
 - Innebygd uten overskrift: legg til `?embed=1`. `&org=dni` viser én arrangør, `&limit=6` viser de seks neste.
 - I Labrador: et HTML-element med `<iframe src="…/?embed=1&limit=6">`, eller et skript som leser `events.json`.
 
+## Karusellen på forsiden av dagen.no
+
+`docs/karusell.html` erstatter Innocode-widgeten. Den viser arrangører med `featured: true` i `sources.yaml`
+(Always on-kunder) og betalte enkeltarrangementer, maks tre per arrangør, og hvert gjentatte arrangement bare én gang.
+Lenkene får `utm_source=dagen.no&utm_medium=arrangementskarusell`, så kundene kan se trafikken i sin egen statistikk.
+
+```html
+<iframe src="https://dagbladet-dagen.github.io/dagen-arrangementer/karusell.html?all=https%3A%2F%2Fdagbladet-dagen.github.io%2Fdagen-arrangementer%2F"
+        width="100%" height="480" scrolling="no" frameborder="0" title="Arrangementer"></iframe>
+```
+
+## Enkeltarrangementer kunden bestiller selv
+
+Et Google-skjema lagrer bestillingene i et regneark. Dagen skriver «Ja» i kolonnen «Godkjent» når bestillingen er lagt inn i
+Naviga, og «Ja» i «Karusell» hvis kunden har kjøpt plass i karusellen. Regnearket publiseres som CSV, og adressen legges i
+`sources.yaml` under `enkelt`. Se `importer/adapters/google_sheet.py` for kolonnenavnene.
+
 ## Ikke med i denne versjonen
 
 - Facebook-arrangementer. Meta gir ikke lenger tredjeparter tilgang til arrangementer fra sider.
-- Moderering, egen innlogging for arrangører og karusellen på forsiden av dagen.no.
+- Egen innlogging for arrangører. Moderering skjer i regnearket for enkeltarrangementer.
