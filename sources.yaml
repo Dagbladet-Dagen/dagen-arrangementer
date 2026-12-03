@@ -1,0 +1,39 @@
+# Arrangører som hentes automatisk.
+# Ny arrangør: legg til en blokk med en adapter som passer kalenderen deres.
+# adapter: tribe | wp_posts_tid | webflow_list | norea | plussreiser
+
+- id: dni
+  name: Den Norske Israelsmisjon
+  region: Hele landet
+  website: https://www.israelsmisjonen.no/
+  adapter: tribe
+  url: https://www.israelsmisjonen.no
+
+- id: betlehem
+  name: Bergens Indremisjon Betlehem
+  region: Vestland
+  website: https://www.betlehem.no/
+  adapter: webflow_list
+  url: https://www.betlehem.no/hva-skjer/kalender
+
+- id: hemsedal
+  name: Hemsedal Høyfjellsenter
+  region: Buskerud
+  website: https://fjells.no/
+  adapter: wp_posts_tid
+  url: https://fjells.no
+  category: 13
+
+- id: norea
+  name: Norea Mediemisjon
+  region: Hele landet
+  website: https://norea.no/
+  adapter: norea
+  url: https://norea.no/moteversikt
+
+- id: plussreiser
+  name: Plussreiser
+  region: Hele landet
+  website: https://plussreiser.no/
+  adapter: plussreiser
+  url: https://plussreiser.no/reiser

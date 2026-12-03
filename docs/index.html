@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dagen Arrangementer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,700&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+  :root { --red:#C8102E; --ink:#14181F; --muted:#5A5F66; --line:#E6E0D6; --bg:#FAF7F2; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--bg); }
+  body.embed { background: transparent; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px; }
+  h1 { font-family: 'Source Serif 4', serif; font-size: clamp(28px, 4vw, 44px); margin: 0 0 4px; }
+  .lead { color: var(--muted); margin: 0 0 20px; }
+  .filters { display:flex; flex-wrap:wrap; gap:12px; margin-bottom: 20px; }
+  .filters label { display:flex; flex-direction:column; gap:4px; font-size:12px; font-weight:600; letter-spacing:.06em; color:var(--muted); text-transform:uppercase; }
+  select, input { font: inherit; font-size: 15px; padding: 10px 12px; border:1px solid #D9D2C6; border-radius: 10px; background:#fff; min-width: 200px; color: var(--ink); }
+  h2.month { font-family:'Source Serif 4', serif; font-size: 24px; margin: 28px 0 12px; text-transform: capitalize; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+  a.card { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; color:inherit; text-decoration:none; }
+  a.card:hover { border-color: var(--red); }
+  a.card:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+  .img { aspect-ratio: 16/9; background: var(--ink) center/cover no-repeat; position: relative; }
+  .badge { position:absolute; left:12px; top:12px; background:#fff; color:var(--ink); border-radius:8px; padding:6px 10px; font-size:13px; font-weight:700; }
+  .body { padding: 14px 16px 16px; display:flex; flex-direction:column; gap:6px; }
+  .title { font-weight:700; font-size:17px; line-height:1.3; }
+  .meta { font-size:14px; color: var(--muted); }
+  .org { font-size:13px; font-weight:600; color: var(--red); }
+  .pill { align-self:flex-start; font-size:12px; font-weight:600; background:#FCE8EB; color:#9E0C24; padding:3px 8px; border-radius:6px; }
+  .empty, .status { color: var(--muted); padding: 24px 0; }
+  footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header id="head">
+    <h1>Arrangementer</h1>
+    <p class="lead">Møter, stevner, leirer og konferanser – hentet automatisk fra arrangørenes egne kalendere.</p>
+  </header>
+  <div class="filters">
+    <label>Arrangør <select id="f-org"><option value="">Alle arrangører</option></select></label>
+    <label>Hvor <select id="f-region"><option value="">Hele landet</option></select></label>
+    <label>Søk <input id="f-q" type="search" placeholder="Søk i arrangementer"></label>
+  </div>
+  <div id="list" aria-live="polite"><p class="status">Laster arrangementer …</p></div>
+  <footer id="foot"></footer>
+</main>
+<script>
+(async function () {
+  const params = new URLSearchParams(location.search);
+  if (params.get('embed') === '1') { document.body.classList.add('embed'); document.getElementById('head').hidden = true; }
+  const limit = parseInt(params.get('limit') || '0', 10);
+  const list = document.getElementById('list');
+  let data;
+  try {
+    data = await (await fetch('events.json', { cache: 'no-cache' })).json();
+  } catch (e) {
+    list.innerHTML = '<p class="status">Kunne ikke laste arrangementene akkurat nå.</p>';
+    return;
+  }
+  const orgs = Object.fromEntries(data.organizers.map(o => [o.id, o]));
+  const fOrg = document.getElementById('f-org'), fReg = document.getElementById('f-region'), fQ = document.getElementById('f-q');
+  data.organizers.slice().sort((a, b) => a.name.localeCompare(b.name, 'nb')).forEach(o => fOrg.add(new Option(o.name, o.id)));
+  [...new Set(data.organizers.map(o => o.region).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'nb')).forEach(r => fReg.add(new Option(r, r)));
+  if (params.get('org')) fOrg.value = params.get('org');
+
+  const dFmt = new Intl.DateTimeFormat('nb-NO', { weekday: 'short', day: 'numeric', month: 'short' });
+  const tFmt = new Intl.DateTimeFormat('nb-NO', { hour: '2-digit', minute: '2-digit' });
+  const mFmt = new Intl.DateTimeFormat('nb-NO', { month: 'long', year: 'numeric' });
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function when(e) {
+    const s = new Date(e.start), en = e.end ? new Date(e.end) : null;
+    if (e.all_day) {
+      return en && en.toDateString() !== s.toDateString() ? `${dFmt.format(s)} – ${dFmt.format(en)}` : dFmt.format(s);
+    }
+    return `${dFmt.format(s)} kl. ${tFmt.format(s)}` + (en && en.toDateString() !== s.toDateString() ? ` – ${dFmt.format(en)}` : '');
+  }
+
+  function render() {
+    const q = fQ.value.trim().toLowerCase();
+    let evs = data.events.filter(e =>
+      (!fOrg.value || e.organizer_id === fOrg.value) &&
+      (!fReg.value || orgs[e.organizer_id]?.region === fReg.value) &&
+      (!q || (e.title + ' ' + (e.venue || '') + ' ' + (e.address || '') + ' ' + orgs[e.organizer_id]?.name).toLowerCase().includes(q)));
+    if (limit) evs = evs.slice(0, limit);
+    if (!evs.length) { list.innerHTML = '<p class="empty">Ingen arrangementer passer søket.</p>'; return; }
+    let html = '', month = '';
+    for (const e of evs) {
+      const m = mFmt.format(new Date(e.start));
+      if (m !== month) { html += (month ? '</div>' : '') + `<h2 class="month">${esc(m)}</h2><div class="grid">`; month = m; }
+      const s = new Date(e.start);
+      const img = e.image ? ` style="background-image:url('${esc(e.image)}')"` : '';
+      const place = [e.venue, e.address].filter(Boolean).join(', ');
+      html += `<a class="card" href="${esc(e.url)}" target="_blank" rel="noopener">
+        <div class="img"${img}><span class="badge">${s.getDate()}. ${esc(new Intl.DateTimeFormat('nb-NO', { month: 'short' }).format(s))}</span></div>
+        <div class="body">
+          <span class="org">${esc(orgs[e.organizer_id]?.name)}</span>
+          <span class="title">${esc(e.title)}</span>
+          <span class="meta">${esc(when(e))}${place ? ' · ' + esc(place) : ''}</span>
+          ${e.registration ? '<span class="pill">Påmelding</span>' : ''}${e.category ? `<span class="meta">${esc(e.category)}</span>` : ''}
+        </div></a>`;
+    }
+    list.innerHTML = html + '</div>';
+  }
+  [fOrg, fReg].forEach(el => el.addEventListener('change', render));
+  fQ.addEventListener('input', render);
+  render();
+  const t = new Date(data.generated_at);
+  document.getElementById('foot').textContent = `${data.events.length} arrangementer fra ${data.organizers.length} arrangører · Sist oppdatert ${dFmt.format(t)} kl. ${tFmt.format(t)}`;
+})();
+</script>
+</body>
+</html>
