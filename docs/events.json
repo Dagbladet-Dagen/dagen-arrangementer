@@ -1,35 +1,40 @@
 {
- "generated_at": "2026-12-03T11:56:10+01:00",
+ "generated_at": "2026-12-03T12:55:00+01:00",
  "organizers": [
   {
    "id": "dni",
    "name": "Den Norske Israelsmisjon",
    "region": "Hele landet",
-   "website": "https://www.israelsmisjonen.no/"
+   "website": "https://www.israelsmisjonen.no/",
+   "featured": true
   },
   {
    "id": "betlehem",
    "name": "Bergens Indremisjon Betlehem",
    "region": "Vestland",
-   "website": "https://www.betlehem.no/"
+   "website": "https://www.betlehem.no/",
+   "featured": true
   },
   {
    "id": "hemsedal",
    "name": "Hemsedal Høyfjellsenter",
    "region": "Buskerud",
-   "website": "https://fjells.no/"
+   "website": "https://fjells.no/",
+   "featured": true
   },
   {
    "id": "norea",
    "name": "Norea Mediemisjon",
    "region": "Hele landet",
-   "website": "https://norea.no/"
+   "website": "https://norea.no/",
+   "featured": true
   },
   {
    "id": "plussreiser",
    "name": "Plussreiser",
    "region": "Hele landet",
-   "website": "https://plussreiser.no/"
+   "website": "https://plussreiser.no/",
+   "featured": true
   }
  ],
  "sources": [
@@ -79,6 +84,9 @@
    "registration": false,
    "price": "3290 kr",
    "description": "Tid: 3.–6. desember 2026 Alder: 20+ Pris: 3290,- Student: 2890,- Hvile. Tid med Gud. Lytt til ditt eget hjerte. Koble av – for å koble på! Velkommen til Retreat Og Han sa til dem: “kom med meg til et ensomt sted hvor vi kan være alene, og hvil litt!” For det var så mange som kom og gikk at de ikke engang fikk tid til å spise. Markus 6,31 Trenger du en hvilepause fra hverdagen hvor du slipper å…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-fbc78bbb6b"
   },
   {
@@ -95,11 +103,14 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-e9bd6d3022"
   },
   {
    "organizer_id": "betlehem",
-   "title": "Bibalo",
+   "title": "Bibalo AVLYST!",
    "start": "2026-12-03T17:30:00+01:00",
    "url": "https://www.betlehem.no/arrangementer/bibalo-n813o",
    "end": null,
@@ -111,6 +122,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-e7cb37aeac"
   },
   {
@@ -127,6 +141,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Felles Bibeltime Nærbø Bedehus Torsdag 3.desember 2026 kl.1900 Undervisning av Paul Odland fra Israelsmisjonen Markering av Hanukka-festen.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-a6896c2963"
   },
   {
@@ -143,6 +160,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-a61c0626e9"
   },
   {
@@ -159,6 +179,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-6e7fa2e95a"
   },
   {
@@ -175,6 +198,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Kretsens julemesse Lørdag 5 desember 2026 kl. 12.00 – ca. 16.30 på Normisjonshuset i Askim Dr. Randers gt 10 Her blir det salg, utlodninger Programøkter kl. 13 og 15.00 med sang og misjonsglimt. Bl.a deltar Jubelkoret fra Filadelfia Varteig.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-b27ac850af"
   },
   {
@@ -191,6 +217,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-031f16160e"
   },
   {
@@ -207,6 +236,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-f4903eb810"
   },
   {
@@ -223,6 +255,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-1504b67527"
   },
   {
@@ -239,6 +274,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte på Horneland bedehus Søndag 06.12.2026, kl. 19.30 Tale/misjonsinfo: Henry Nygård",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-fc9a04853d"
   },
   {
@@ -255,6 +293,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-41871d7a84"
   },
   {
@@ -271,6 +312,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Advent- og misjonsmøte i Sele bedehus Torsdag 10. desember 2026 kl. 1900 Tale av Paul Odland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-b775133b12"
   },
   {
@@ -287,6 +331,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-342c9d9e49"
   },
   {
@@ -303,6 +350,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-d0fbd39352"
   },
   {
@@ -319,6 +369,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-233fdf523b"
   },
   {
@@ -335,6 +388,9 @@
    "registration": true,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-31bc093dd9"
   },
   {
@@ -351,6 +407,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-1dd895a987"
   },
   {
@@ -367,6 +426,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte i Misjonssalen Grimstad Søndag 20.desember 2026 . kl. 11.00 Tale og info Oddvar Svalastog fritids forkynner i Israelsmisjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-a00c386a18"
   },
   {
@@ -383,6 +445,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-f38c46831c"
   },
   {
@@ -399,6 +464,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-836f76f4a4"
   },
   {
@@ -415,6 +483,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-84a16ca82f"
   },
   {
@@ -431,6 +502,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-79739eabf9"
   },
   {
@@ -447,6 +521,9 @@
    "registration": false,
    "price": "3650 kr",
    "description": "Tid: Mandag 28. desember 2026–fredag 1. januar 2027 Alder: 20-40 Pris: 3650,- Kort fortalt er du invitert til: godt fellesskap, god undervisning, god mat, god skikjøring, god relax, god badestamp – og til og med god pris! Velkommen til Nyttårstreff på Hemsedal Høyfjellssenter! Romjul og nyttår er en periode hvor det er strålende å være til fjells! På nyttårstreffet er det en gyllen mulighet til…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-529eda5446"
   },
   {
@@ -463,6 +540,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-e04dd636af"
   },
   {
@@ -479,6 +559,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-78f3248f8a"
   },
   {
@@ -495,6 +578,9 @@
    "registration": false,
    "price": null,
    "description": "Israelsmisjonsmøte Bru og Sokn bedehus Søndag 10 januar 2027 kl. 19.00 Tale av Leiv Roald Thu Info fra Israelsmisjonens arbeid Kollekt til Israelsmisjonen Velkommen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-2e635bc566"
   },
   {
@@ -511,6 +597,9 @@
    "registration": false,
    "price": "2650 kr",
    "description": "Tid: Torsdag 14. januar–søndag 17. januar Alder: 17-30 år (Født i 1997 – 2010) Pris: 2650,- Adrenalin, Jesus og ærlig brorskap. Kun for menn! Velkommen til ei eventyrlig langhelg - med brødre som også er underveis! Kjenner du på glede, frimodighet og spenning over å leve med Jesus i hverdagen? Er du kompisen, broren, kjæresten eller ektemannen du ønsker å være? Lengter du etter en langhelg…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-b8afa98ac7"
   },
   {
@@ -527,6 +616,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-febd4dbb5f"
   },
   {
@@ -543,6 +635,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Gudstjeneste i Bryne kyrkje Søndag 17. januar 2027 kl. 11.00 Tale av Tidsgiver i Israelsmisjonen Paul Odland Misjonsinfo Det blir takkoffer til DNI / Immanuelkyrkja.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-7d13495f10"
   },
   {
@@ -559,6 +654,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Misjonsamling Bryne Kyrkja Søndag 17. januar 2027 kl.19.00 Tale av tidsgiver i Israelsmisjonen Paul Odland Info fra arbeidet Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-c544a25e41"
   },
   {
@@ -575,6 +673,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-e8c2c1ff3f"
   },
   {
@@ -591,6 +692,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Møte Søndag 24. Januar 2027 kl.19.00 Møte i Ådland Bedehus Tale: Henry Nygård. Sang av Kvitsøy Karane Kollekt til Misjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-5d92f83023"
   },
   {
@@ -607,6 +711,9 @@
    "registration": false,
    "price": "3175 kr",
    "description": "Tid: 28. – 31. januar 2027 Alder: 20+ Pris: 3175,- Dypdykk i både bibel og vintergleder! Gå dypere i bibelen med FOKUS! Få en dypere forståelse av bibelen gjennom en langhelg, et gruppestudie av en bok eller et tema … mens du også nyter aktiviteter som vinteren har å by på. Bibelen har kraft til å «oppdra» hver og en av oss til å leve rett (2. Tim 3,16). Bibelen var også ment å bli lest, studert…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-5b6b238ddd"
   },
   {
@@ -623,6 +730,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-8c9fc84db0"
   },
   {
@@ -639,6 +749,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Bjelland Bedehus Torsdag 28. januar 2027 kl.19.00 Tale og info av Ellen Raen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-c1811b4326"
   },
   {
@@ -655,6 +768,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-fccd51d333"
   },
   {
@@ -671,6 +787,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Kleppe Bedehus Søndag 31. januar 2027 kl.19.00 Tale og info av Leiv Roald Thu Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-58ca07080d"
   },
   {
@@ -687,6 +806,9 @@
    "registration": false,
    "price": null,
    "description": "Kun 1 ledig rom! · Turteam: Arve Mork · På forespørsel",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-af188a4da2"
   },
   {
@@ -703,6 +825,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Norkirken Kristiansand Dato: Onsdag 3. februar 2027 kl. 19.00 Seminarholder: Tove Rustan Skaar Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-06a579ace1"
   },
   {
@@ -719,6 +844,9 @@
    "registration": false,
    "price": "2595 kr",
    "description": "Tid: 4.–7. februar 2027 Alder: 25+ Pris: 2595,- Kort sagt er venners venner tur: god mat, inkluderende fellesskap, inspirerende forkynnelse, lovsang, aktivitet og skiglede. Velkommen til Venners Venner Tur! Kjære venner, venners venner og kommende venner! Bli med på en hyggelig langhelg på Hemsedal Høyfjellssenter med tur, skimuligheter, god mat og hyggelig fellesskap. Alle er velkommen! Dette…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-1ac12022db"
   },
   {
@@ -735,6 +863,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-a6a12120d0"
   },
   {
@@ -751,6 +882,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-f63daa1dae"
   },
   {
@@ -767,6 +901,9 @@
    "registration": false,
    "price": "3275 kr",
    "description": "Tid: Torsdag 11. februar–søndag 14. februar Alder: 25+ Pris: 3275,- Solid undervisning, fellesskap og alle slags former for vintermoro. Kun for menn! Velkommen til Mann 2027! Mann har blitt en klassiker, og arrangeres nå for 18. året på rad. På Mann blandes solid undervisning og et ærlig fellesskap med spenstige vinteraktiviteter. Kombinasjonen har vist seg å være et godt utgangspunkt både for å…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-cf6b809cfe"
   },
   {
@@ -783,6 +920,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Bergen Frikirke Dato: Torsdag 11. februar 2027 kl. 19.00 Seminarholder: Helge Standal Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-95326af1cb"
   },
   {
@@ -799,6 +939,9 @@
    "registration": false,
    "price": null,
    "description": "Hjarteleg velkommen til damehelg på Stemnestaden leirsted! Program Fredag 12. februar 17.00: Innkvartering 18.00: Sabbatsmiddag 19.30: Sabbatskvelden fortset. Sofaprat, andakt og lovsong. Kaffi og kaker. Laurdag 13. februar 8.00: Morgonbøn for morgonfuglar 8.30-9.30: Frukost 10.00: Undervisning ved Synnøve Liten pause Misjonsinformasjon, kontakt med Israel: Synnøve 13.00: Lunsj 14.00:…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-ecc9374611"
   },
   {
@@ -815,6 +958,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-103cd57a99"
   },
   {
@@ -831,6 +977,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-9717215f28"
   },
   {
@@ -847,6 +996,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-accf45eafa"
   },
   {
@@ -863,6 +1015,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-9059ac4f3d"
   },
   {
@@ -879,6 +1034,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-84405e5bb9"
   },
   {
@@ -895,6 +1053,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-7262412f50"
   },
   {
@@ -911,6 +1072,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-9db195ba2d"
   },
   {
@@ -927,6 +1091,9 @@
    "registration": false,
    "price": null,
    "description": "Opplev det unike Afrika · Turteam: Elisabet Emblem og Anders Myrene · Fulltegnet",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-8ef40572da"
   },
   {
@@ -943,6 +1110,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-3be437c2af"
   },
   {
@@ -959,6 +1129,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Halden Normisjon Dato: Torsdag 18.februar 2027 kl. 19.00 Seminarholder: Svein Granerud Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-16cdbf7f92"
   },
   {
@@ -975,6 +1148,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-aa253b1b56"
   },
   {
@@ -991,6 +1167,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-f8784aec45"
   },
   {
@@ -1007,6 +1186,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-b2272acd77"
   },
   {
@@ -1023,6 +1205,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-9df0775193"
   },
   {
@@ -1039,6 +1224,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-e853c2dc14"
   },
   {
@@ -1055,6 +1243,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-dcab7183cb"
   },
   {
@@ -1071,6 +1262,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommnen til Møte Malmheim Bedehus Søndag 21.februar 2027 kl.11.00 Tale og info av tidsgiver i Israelsmisjonen Paul Odland Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-5c0038edc7"
   },
   {
@@ -1087,6 +1281,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-01166cbc3e"
   },
   {
@@ -1103,6 +1300,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommnen til Israelsmisjonsmøte Nærbø bedehus Søndag 21.februar 2027 kl.19.00 Tale av Arne Berge Info fra misjonen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-e18c8b5503"
   },
   {
@@ -1119,6 +1319,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonssamling Onsdag 24. februar 2027 kl. 18.00 i Sarpsborg. På og sammen med Lande Normisjon Kirkevn. 2.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-13bf6727a7"
   },
   {
@@ -1135,6 +1338,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Langeland Bedehus, Lista Onsdag 24. Februar 2027 kl.19.00 Tale av fritidsforkynner i Israelsmisjonen Ragnvald Leif Immerstein Info fra misjonen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-cc9e06fb93"
   },
   {
@@ -1151,6 +1357,9 @@
    "registration": false,
    "price": null,
    "description": "Skandinaviengalan 2027 · Turteam: Kjell Harald Otterlei og Morten Storøy",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-7d1fddc5f5"
   },
   {
@@ -1167,6 +1376,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-be6f8f3048"
   },
   {
@@ -1183,6 +1395,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommne til Årsmøte Lørdag 27.februar 2027 kl.13-15 Frøyland og Orstad kyrkje Innkalling og Årsmelding kommer ca to uker før til dere som er medlemmer. Sett av dagen nå.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-9b7d92a8cc"
   },
   {
@@ -1199,6 +1414,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Inspirasjonslørdag Frøyland og Orstad kyrkje Lørdag 27.februar 2027 kl.18.00 Tale av Evy Gunn Knotten Mer program kommer Sett av datoen nå",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-1951dc0377"
   },
   {
@@ -1215,6 +1433,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Gudstjeneste «Fokus på Israel» Misjonskirken Bryne Søndag 28.februar 2027 kl.11.00 Tale av Evy Gunn Knotten",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-2acc9e9413"
   },
   {
@@ -1231,6 +1452,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Åraksbø Grendehus Tirsdag 2. mars 2027 kl.19.00 Tale og info av Magne Kjetså Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-46d56d94eb"
   },
   {
@@ -1247,6 +1471,9 @@
    "registration": false,
    "price": null,
    "description": "Israelsmisjonemøte Aksdal Kyrkje Tirsdag 2.mars 2027 kl.19.00 Tale og info av Jan Arnstein Liknes Velkommen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-8f28517820"
   },
   {
@@ -1263,6 +1490,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-58bfb01c42"
   },
   {
@@ -1279,6 +1509,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-4412ab8792"
   },
   {
@@ -1295,6 +1528,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-b9638f4e94"
   },
   {
@@ -1311,6 +1547,9 @@
    "registration": false,
    "price": null,
    "description": "Landet hvor Mesteren vandret · Turteam: Jon Ultvedt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-fefc3a75e5"
   },
   {
@@ -1327,6 +1566,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Nomeland Bedehus Dato: Lørdag 13.mars 2027 kl. 13.00 Seminarholder: Paul Odland Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i kontinuitet…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-df54658d7d"
   },
   {
@@ -1343,6 +1585,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "norea-9784be8141"
   },
   {
@@ -1359,6 +1604,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Påskemåltid Lillesand Bedehus Tirsdag 16. mars 2027 kl.18.00 Av Ellen Raen info fra misjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-c0e0b31750"
   },
   {
@@ -1375,6 +1623,9 @@
    "registration": false,
    "price": null,
    "description": "Påsketur til Sør-Amerika · Turteam: Astrid og Per Byrknes · På forespørsel",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-f86bb1bffc"
   },
   {
@@ -1391,6 +1642,9 @@
    "registration": false,
    "price": null,
    "description": "En opplevelse for hele familien · Turteam: Evy-Gunn Knotten og Henrik Petersson og Oddfrid og Kjetil Morken",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-70cf0fcbf5"
   },
   {
@@ -1407,6 +1661,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Høvåg bedehus Dato: Torsdag 18.mars 2027 kl. 19.00 Seminarholder: Tove Rustan Skaar Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-c778a6c182"
   },
   {
@@ -1423,6 +1680,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Påskemåltid Vegårdshei Normisjon Torsdag 18. mars 2027 kl.19.00 Av Ellen Raen info fra misjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-dafb2bd338"
   },
   {
@@ -1439,6 +1699,9 @@
    "registration": false,
    "price": "4650 kr",
    "description": "Tid: 19. mars–24. mars 2027 Alder: 20-40 Pris: 4650,- Kort sagt er påsketreff: god mat, inkluderende fellesskap, inspirerende forkynnelse, lovsang, påskesol, og skiglede. Velkommen til Påsketreff! Dette arrangementet er en anerkjent klassiker som har blitt arrangert siden 2006, og er kjent for å ha den lengste ventelisten. I påsken inviterer vi deg til inspirerende samlinger morgen og kveld, med…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-84c9ee268a"
   },
   {
@@ -1455,6 +1718,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-040fcc2707"
   },
   {
@@ -1471,6 +1737,9 @@
    "registration": false,
    "price": null,
    "description": "Et møte med solens øy i Det indiske hav · Turteam: Judit og Andre Nordanger",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-a77d59d24d"
   },
   {
@@ -1487,6 +1756,9 @@
    "registration": false,
    "price": null,
    "description": "Sjømannskirken på Costa del Sol · Turteam: Ragnhild og Stein Kåre Ulvestad · Få plasser igjen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-6911e646a2"
   },
   {
@@ -1503,6 +1775,9 @@
    "registration": false,
    "price": null,
    "description": "Tid: 24.–28. mars Alder: Alle Priser: Voksne 3650,- 13-17 år: 2750,- 7-12 år: 1895,- 3-6 år: 1395,- 0-2 år: Gratis Oppreid (vanlig) seng under 3 år: 125,- Påmeldingsavgift: 40 % av totalprisen Dette er leiren for deg som ønsker å feire selve påsken sammen med familien – og sammen med andre familier – i indrefilèten av vinter-Norge, snøsikre Hemsedal. Velkommen til Familiepåske på Hemsedal…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-586b98ccbc"
   },
   {
@@ -1519,6 +1794,9 @@
    "registration": false,
    "price": null,
    "description": "Misjon, natur og fellesskap · Turteam: Bjørn og Johanne Leinebø",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-e295b6aefa"
   },
   {
@@ -1535,6 +1813,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Påskemåltid for hele familien Østsida Frikirke Mandag 29. mars 2027 kl.17.00 Av Ellen Raen info fra misjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-db2011260e"
   },
   {
@@ -1551,6 +1832,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Påskemåltid Kristiansand Frikirke Mandag 29. mars 2027 kl.17.00 Av Knut Helge Høyland info fra misjonen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-251b372ca5"
   },
   {
@@ -1567,6 +1851,9 @@
    "registration": false,
    "price": null,
    "description": "Opplev Israels natur og folk · Turteam: Geir og Elin L. Fagerbakke og Mette V. og Roger Sørensen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-43c020b3ab"
   },
   {
@@ -1583,6 +1870,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-425a8a6d5e"
   },
   {
@@ -1599,6 +1889,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-7c64717968"
   },
   {
@@ -1615,6 +1908,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Kristiandsand Frikirke Dato: Søndag 4 april 2027 kl. 11.00 Tale Gudstjeneste og Seminarholder: Tarjei Cyvin Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-d98e2f91ad"
   },
   {
@@ -1631,6 +1927,9 @@
    "registration": false,
    "price": "6590 kr",
    "description": "Velkommen til Unge Par Weekend! Tid: 9.–11. april 2027 Alder: 18+ Pris: 6590,- Enten dere vil ha “maks utelling” av parforholdet, eller er blant de mange som har “våknet opp” av forelskelsens rus og oppdaget at alt ikke var så lett, er dere velkommen til samlivskurs. Unge Par Weekend blir nå arrangert for 33. gang her på Hemsedal Høyfjellssenter, et populært kurs som har gitt par i ulike aldre…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-7b438d18cf"
   },
   {
@@ -1647,6 +1946,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-635c65a450"
   },
   {
@@ -1663,6 +1965,9 @@
    "registration": false,
    "price": null,
    "description": "Med bibelundervisning inn i den profetiske kontekst · Turteam: Gordon Tobiassen og Leif S. Jacobsen · Fulltegnet",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-db607225b7"
   },
   {
@@ -1679,6 +1984,9 @@
    "registration": false,
    "price": null,
    "description": "Sted: Ryenberget Menighet Dato: Torsdag 15. april 2027 kl. 19.00 Seminarholder: Rolf Gunnar Heitmann Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-e674936857"
   },
   {
@@ -1695,6 +2003,9 @@
    "registration": false,
    "price": "6590 kr",
    "description": "Tid : 16.–18. april 2027 Alder: 20+ Pris: 6590,- (pr. par) Forhold er som blomster – du kan ikke forvente at de vokser og blomstrer uten jevnlig «vanning». Velkommen til Par Weekend – Love & Respect! Velkommen til Par Weekend – Love and Respect: En flott helg hvor både dere som er nyforlovet og dere som har vært gift i 40 år kan komme og investere i forholdet – og se konkrete resultat! Kurset…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-66999f7824"
   },
   {
@@ -1711,6 +2022,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-a35d207e53"
   },
   {
@@ -1727,6 +2041,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Vikeland Bedehus Søndag 18.april 2027 kl.19,00 Tale og info for Israelsmisjonen Oddvar Søvik Tema: «Jødenes plass i frelseshistorien» Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-726d4185ec"
   },
   {
@@ -1743,6 +2060,9 @@
    "registration": false,
    "price": null,
    "description": "Fra Athen til Thessaloniki · Turteam: Torgeir Lauvås",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-e2b8c0aa3e"
   },
   {
@@ -1759,6 +2079,9 @@
    "registration": false,
    "price": "8900 kr",
    "description": "Velkommen til Hjertefokus på Hemsedal Høyfjellssenter! “I løpet av uken på Hjertefokus møtte Gud meg på en ny måte som far” Anbefales for alle kristne! Mange av oss har travle hverdager. Vi møter mange forskjellige mennesker og daglige krav om å strekke til både faglig og sosialt. Evnen til å møte utfordringene på en god måte avhenger i mange tilfeller av hvordan vi har det med oss selv.…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-e455767c72"
   },
   {
@@ -1775,6 +2098,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-658407c9fc"
   },
   {
@@ -1791,6 +2117,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Kleppe Bedehus Søndag 25.april 2027 kl.19.00 Tale og info av fritidsforkynner i Israelsmisjonen Håvard Kleppe Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-fa90280cd4"
   },
   {
@@ -1807,6 +2136,9 @@
    "registration": false,
    "price": null,
    "description": "Bibelens fortellinger møter Landets levende historier · Turteam: Reidun Bugge",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-650ba8429f"
   },
   {
@@ -1823,6 +2155,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-afbc0ab18b"
   },
   {
@@ -1839,6 +2174,9 @@
    "registration": false,
    "price": null,
    "description": "Tolv dager - tusen minner · Turteam: Ragnar Ringvoll",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-ba045690d5"
   },
   {
@@ -1855,6 +2193,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Spangereid Bedehus Søndag 2. mai 2027 kl. 19.00 Tale av Torbjørn Ougland Info fra misjonen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-c1926b867c"
   },
   {
@@ -1871,6 +2212,9 @@
    "registration": false,
    "price": null,
    "description": "Velkommen til Israelsmisjonsmøte Aksdal Kirke Tirsdag 4. mai 2027 kl.19.00 Tale og info av tidsgiver i Israelsmisjonen Paul Odland Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "dni-999dadb70f"
   },
   {
@@ -1887,6 +2231,9 @@
    "registration": false,
    "price": null,
    "description": "Sang over grenser 2027 · Turteam: Klaus Muff og Svein Bjarne Aase",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-0940108865"
   },
   {
@@ -1903,6 +2250,9 @@
    "registration": false,
    "price": null,
    "description": "Sang over grenser 2027 · Turteam: Gudrun Longva og Morten Storøy",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-eaf24fda4f"
   },
   {
@@ -1919,6 +2269,9 @@
    "registration": false,
    "price": null,
    "description": "Sang over grenser 2027 · Turteam: Inge Hill og Bjørn Ove Rønsåsbjørg",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-c20606b1ea"
   },
   {
@@ -1935,6 +2288,9 @@
    "registration": false,
    "price": null,
    "description": "Sang over grenser 2027",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-ddf51befb9"
   },
   {
@@ -1951,6 +2307,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-5f828137d2"
   },
   {
@@ -1967,6 +2326,9 @@
    "registration": false,
    "price": null,
    "description": "I fotsporene til Paulus og Johannes · Turteam: Odd Rannestad og Geir Sandvik",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-4e89b1b096"
   },
   {
@@ -1983,6 +2345,9 @@
    "registration": false,
    "price": null,
    "description": "USA: Nashville & Gatlinburg · Turteam: Aud og Johan Halsne, Kjell Nordbø og Sissel Stokset · Fulltegnet",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-450cb01e2c"
   },
   {
@@ -1999,6 +2364,9 @@
    "registration": false,
    "price": null,
    "description": "Kultur- og misjonsreise til Ungarns hovedstad · Turteam: Benedicte Heitmann og Rolf Gunnar Heitmann",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-2baf57d051"
   },
   {
@@ -2015,6 +2383,9 @@
    "registration": false,
    "price": null,
    "description": "Europas vakreste sykkeltur · Turteam: Helge Simonnes og Kjell Harald Otterlei",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-44cce001d5"
   },
   {
@@ -2031,6 +2402,9 @@
    "registration": false,
    "price": null,
    "description": "Natur, musikk og fellesskap · Turteam: Vanja og Svein i Prestgarði · Få plasser igjen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-49abbf9290"
   },
   {
@@ -2047,6 +2421,9 @@
    "registration": false,
    "price": null,
    "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "betlehem-5f97b745d5"
   },
   {
@@ -2063,6 +2440,9 @@
    "registration": false,
    "price": " kr",
    "description": "Tid: 10.–13. juni 2027 Alder: Alle Pris: Gratis Dugnad med påfyll! Her kan du være med å bygge Guds rike ved å sette i stand Hemsedal Høyfjellssenter. Velkommen til Sommerdugnad! Ansatte og styrene ved Hemsedal Høyfjellssenter inviterer til Sommerdugnad! Sommerdugnaden vil ha en lignende rytme som mange av våre andre arrangement med fellesskap, samlinger, god mat og undervisning i tillegg til de…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-7e3f0027f5"
   },
   {
@@ -2079,6 +2459,9 @@
    "registration": false,
    "price": null,
    "description": "Busstur til Sverige · Kommer snart",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-365861c9f8"
   },
   {
@@ -2095,6 +2478,9 @@
    "registration": false,
    "price": null,
    "description": "Eventyrøya i Østersjøen · Turteam: Ragnar Ringvoll og Svein Bjarne Aase · Kommer snart",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-bd84888325"
   },
   {
@@ -2111,6 +2497,9 @@
    "registration": false,
    "price": null,
    "description": "En opplevelse for hele familien · Turteam: Evy-Gunn Knotten og Henrik Petersson og Oddfrid og Kjetil Morken · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-1515311ebc"
   },
   {
@@ -2127,6 +2516,9 @@
    "registration": false,
    "price": null,
    "description": "Sykkeltur med · Turteam: Kurt André Henriksen og Kørner Høie · Fulltegnet",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-aa6575b98d"
   },
   {
@@ -2143,6 +2535,9 @@
    "registration": false,
    "price": " kr",
    "description": "Tid: 25. juni–6. juli 2027 Sted: Israel Alder: 15–19 år Pris: Kommer 11 viktige døgn i Israel! For deg som ønsker å bli satt i bevegelse for Jesus! VELKOMMEN TIL MOMENTUM ISRAEL! Fjellbibelskolen har gleden av å invitere til MOMENTUM ISRAEL! Momentum arrangeres for fjerde gang. Til nå har basen vært Hemsedal, med teamturer til Nord-Afrika i høstferien, men i 2027 skjer alt i Israel. Lengter du…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-892ecd58f7"
   },
   {
@@ -2159,6 +2554,9 @@
    "registration": false,
    "price": null,
    "description": "Passau –Bratislava – Budapest – Wien - Passau · Turteam: Lillian Hunemo og Arvid Hunemo",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-45cc856baf"
   },
   {
@@ -2175,6 +2573,9 @@
    "registration": false,
    "price": null,
    "description": "Oppdag og opplev Bibelens land med JOFFI · Turteam: Markus Drange Loka, Elisabeth Nesje og Taina Larsen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-3f6586d57f"
   },
   {
@@ -2191,6 +2592,9 @@
    "registration": false,
    "price": "15000 kr",
    "description": "Tid: 9. juli–1. august 2027 Alder: 20–40 år Pris: 15 000,- (+ påmeldingsavgift 4500,-) – for deg som ønsker å vokse, bli utfordret og følge Jesus. Velkommen til Opptur - en 3 ukers fjellbibelskole Klar for en sommer utenom det vanlige? Gjennom 3 uker med fjellbibelskole – som troende, brennende, undrende eller spørrende, aktiv eller bedagelig – kan du bli utfordret, strukket og vokse i troen. Er…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-2ccfcf3f75"
   },
   {
@@ -2207,6 +2611,9 @@
    "registration": false,
    "price": null,
    "description": "Historiske Trøndelag · Turteam: Benedicte Heitmann og Rolf Gunnar Heitmann · Kommer snart",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-abf22e6892"
   },
   {
@@ -2223,6 +2630,9 @@
    "registration": false,
    "price": "2790 kr",
    "description": "Tid: 5.–8. august 2027 Alder: 20+ Pris: 2790,- Eksklusivt – dette er ei langhelg bare for tidligere fjellbibelskolestudenter og stab. Uansett hvilket år du var med er du velkommen til å treffe igjen gamle bibelskolevenner – og få nye! Velkommen til Påfyll! Målet vårt er at Påfyll skal leve opp til navnet: å inspirere og utfordre gjennom solid undervisning som en verdig avslutning på sommeren,…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-3997ee7144"
   },
   {
@@ -2239,6 +2649,9 @@
    "registration": false,
    "price": null,
    "description": "Vandreturer i Kitzhbüheler alpene · Turteam: Aud og Johan Halsne",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-f5e05fcb06"
   },
   {
@@ -2255,6 +2668,9 @@
    "registration": false,
    "price": "6990 kr",
    "description": "Tid: Søndag 15.–fredag 20. august 2027 Alder: 60+ Pris (dobbeltrom): 6990,- per pers Enkeltromstillegg : Hotell: 1600,- (noen få rom) Hytte: 800,- Natur, fellesskap og forkynnelse! Velkommen til fjelluke for seniorer I! Sensommeren i Hemsedal byr på en rekke flotte turmål! Derfor inviterer vi DEG til en leir fylt med flotte naturopplevelser, godt fellesskap, bibeltimer og fine kveldssamlinger.…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-958eb61887"
   },
   {
@@ -2271,6 +2687,9 @@
    "registration": false,
    "price": null,
    "description": "Pilegrimstur i Hellig Olavs fotspor · Turteam: Kjell Harald Otterlei",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-6ab911751b"
   },
   {
@@ -2287,6 +2706,9 @@
    "registration": false,
    "price": null,
    "description": "Saarburg - Koblenz · Turteam: Kari og Helge Standal",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-603f94c95d"
   },
   {
@@ -2303,6 +2725,9 @@
    "registration": false,
    "price": "6990 kr",
    "description": "Tid: Søndag 22.–fredag 27. august 2026 Alder: 60+ Pris (dobbeltrom): 6990,- per pers Enkeltromstillegg : Hotell: 1600,- (noen få rom) Hytte: 800,- Natur, fellesskap og forkynnelse! Velkommen til fjelluke for seniorer II! Sensommeren i Hemsedal byr på en rekke flotte turmål! Derfor inviterer vi DEG til en leir fylt med flotte naturopplevelser, godt fellesskap, bibeltimer og fine kveldssamlinger.…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-31e8934959"
   },
   {
@@ -2319,6 +2744,9 @@
    "registration": false,
    "price": null,
    "description": "Fjord, fjell og sangglede · Turteam: Ragnar Ringvoll og Oddgeir Vigrestad",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-8f488156d7"
   },
   {
@@ -2335,6 +2763,9 @@
    "registration": false,
    "price": null,
    "description": "10 - års jubileum",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-b4d8c7d54e"
   },
   {
@@ -2351,6 +2782,9 @@
    "registration": false,
    "price": null,
    "description": "Como, Maggiore og Orta · Turteam: Jan Arild Holbek og Ola Westad",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-9ebd6911f2"
   },
   {
@@ -2367,6 +2801,9 @@
    "registration": false,
    "price": null,
    "description": "Fransk landskap og historie på to hjul · Turteam: Kjell Harald Otterlei og Geir Sandvik",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-dc4bcce67a"
   },
   {
@@ -2383,6 +2820,9 @@
    "registration": false,
    "price": null,
    "description": "Santa Susanna · Turteam: Arild Ove Halås og Randi Fagerhol Lauvås",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-6fba869f97"
   },
   {
@@ -2399,6 +2839,9 @@
    "registration": false,
    "price": "43.000 kr",
    "description": "Tid: 5. september–26. november 2027 Alder: 20–40 år Pris: 43.000,- (+ påmeldingsavgift 4990,-) Søknadsfrist: Fortløpende opptak fra 1. desember 2026 Maks deltagere: 36 personer Velkommen til TimeOut 2027! – for deg som ønsker å gå dypere i Bibelen, vokse i kjennskap til Gud og vokse som Jesu etterfølger. Ta et steg til siden. Tok du aldri bibelskole, men skulle ønske du gjorde det? Eller lengter…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "hemsedal-430182144e"
   },
   {
@@ -2415,6 +2858,9 @@
    "registration": false,
    "price": null,
    "description": "Costa Blanca · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-292bb893b7"
   },
   {
@@ -2431,6 +2877,9 @@
    "registration": false,
    "price": null,
    "description": "Oppdag og opplev Bibelens land · Turteam: Jørgen W. Tønnessen · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-6b4819d6f2"
   },
   {
@@ -2447,6 +2896,9 @@
    "registration": false,
    "price": null,
    "description": "Bibelferie · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-a4ddeb898f"
   },
   {
@@ -2463,6 +2915,9 @@
    "registration": false,
    "price": null,
    "description": "Sjarmerende småbyer og verdensarvsteder · Turteam: Jan Arild Holbek og Ola Westad",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-5426ca6b2c"
   },
   {
@@ -2479,6 +2934,9 @@
    "registration": false,
    "price": null,
    "description": "Rundreise i Bibelens land · Turteam: Aud Kindervåg Halsne og Johan Halsne · Under planlegging",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-62d5c31768"
   },
   {
@@ -2495,6 +2953,9 @@
    "registration": false,
    "price": null,
    "description": "Opplev de bibelske stedene · Turteam: Jon Erling Henriksen og Jon Brammer",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-49eab2cbaf"
   },
   {
@@ -2511,6 +2972,9 @@
    "registration": false,
    "price": null,
    "description": "Kom la oss gå opp til Jerusalem · Turteam: Evy-Gunn Knotten og Kjetil Morken · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-9737f4ade4"
   },
   {
@@ -2527,6 +2991,9 @@
    "registration": false,
    "price": null,
    "description": "Cape Town, Zululand, Durban · Turteam: Kurt André Henriksen og Arve Mork · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-bcfc514542"
   },
   {
@@ -2543,6 +3010,9 @@
    "registration": false,
    "price": null,
    "description": "Rundreise med Frøytland · Turteam: Ariel Frøytland og Wenche Frøytland · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-639287c081"
   },
   {
@@ -2559,6 +3029,9 @@
    "registration": false,
    "price": null,
    "description": "Rundreise med Holm og Tveten · Turteam: Olaf Holm og Per Tveten · Under produksjon",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
    "id": "plussreiser-9f02653e57"
   }
  ]
