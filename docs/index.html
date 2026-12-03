@@ -3,113 +3,397 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dagen Arrangementer</title>
+<title>Dagen Arrangementer – møter, stevner, leirer og konferanser</title>
+<link rel="icon" href="merke.svg" type="image/svg+xml">
+<meta property="og:title" content="Dagen Arrangementer – se hva som skjer">
+<meta name="description" content="Møter, gudstjenester, konferanser, retreater, leirer og reiser fra menigheter og misjonsorganisasjoner i hele Norge.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
 <style>
-  :root { --red:#C8102E; --ink:#14181F; --muted:#5A5F66; --line:#E6E0D6; --bg:#FAF7F2; }
-  * { box-sizing: border-box; }
-  body { margin:0; font-family: Inter, system-ui, sans-serif; color: var(--ink); background: var(--bg); }
-  body.embed { background: transparent; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 24px; }
-  h1 { font-family: 'Source Serif 4', serif; font-size: clamp(28px, 4vw, 44px); margin: 0 0 4px; }
-  .lead { color: var(--muted); margin: 0 0 20px; }
-  .filters { display:flex; flex-wrap:wrap; gap:12px; margin-bottom: 20px; }
-  .filters label { display:flex; flex-direction:column; gap:4px; font-size:12px; font-weight:600; letter-spacing:.06em; color:var(--muted); text-transform:uppercase; }
-  select, input { font: inherit; font-size: 15px; padding: 10px 12px; border:1px solid #D9D2C6; border-radius: 10px; background:#fff; min-width: 200px; color: var(--ink); }
-  h2.month { font-family:'Source Serif 4', serif; font-size: 24px; margin: 28px 0 12px; text-transform: capitalize; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
-  a.card { display:flex; flex-direction:column; background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; color:inherit; text-decoration:none; }
-  a.card:hover { border-color: var(--red); }
-  a.card:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
-  .img { aspect-ratio: 16/9; background: var(--ink) center/cover no-repeat; position: relative; }
-  .badge { position:absolute; left:12px; top:12px; background:#fff; color:var(--ink); border-radius:8px; padding:6px 10px; font-size:13px; font-weight:700; }
-  .body { padding: 14px 16px 16px; display:flex; flex-direction:column; gap:6px; }
-  .title { font-weight:700; font-size:17px; line-height:1.3; }
-  .meta { font-size:14px; color: var(--muted); }
-  .org { font-size:13px; font-weight:600; color: var(--red); }
-  .pill { align-self:flex-start; font-size:12px; font-weight:600; background:#FCE8EB; color:#9E0C24; padding:3px 8px; border-radius:6px; }
-  .empty, .status { color: var(--muted); padding: 24px 0; }
-  footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  :root {
+    --red:#C4151C; --red-dark:#8E0F14; --ink:#1B1B1B; --text:#333; --muted:#5F6368;
+    --bg:#F5F5F5; --card:#fff; --line:#E3E3E3; --cream:#FBF7F1;
+    --serif: Merriweather, Georgia, serif; --sans: 'Schibsted Grotesk', Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:var(--sans); font-size:16px; line-height:1.5; }
+  a { color:inherit; }
+  img { display:block; max-width:100%; }
+  :focus-visible { outline:3px solid var(--red); outline-offset:3px; }
+  .wrap { max-width:1180px; margin:0 auto; padding:0 24px; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+
+  /* Topplinje som på dagen.no */
+  .top { background:var(--red); color:#fff; position:sticky; top:0; z-index:30; box-shadow:0 1px 0 rgba(0,0,0,.08); }
+  .top .wrap { display:flex; align-items:center; justify-content:space-between; height:56px; gap:16px; }
+  .brand { display:flex; align-items:center; text-decoration:none; }
+  .brand img { height:40px; width:auto; }
+  .top nav { display:flex; gap:22px; font-weight:600; font-size:15px; }
+  .top nav a { text-decoration:none; color:#fff; opacity:.92; }
+  .top nav a:hover { opacity:1; text-decoration:underline; text-underline-offset:4px; }
+
+  /* Hero med parallakse */
+  .hero { position:relative; overflow:hidden; background:var(--red-dark); color:#fff; min-height:620px; display:flex; align-items:center; isolation:isolate; }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-2; background:
+      radial-gradient(1200px 600px at 15% 20%, #D4252B 0%, transparent 60%),
+      radial-gradient(900px 700px at 90% 90%, #5E0A0E 0%, transparent 60%), var(--red-dark); }
+  .layer { position:absolute; inset:-20% -5%; z-index:-1; pointer-events:none; will-change:transform; }
+  .tile { position:absolute; border-radius:14px; overflow:hidden; box-shadow:0 20px 50px rgba(0,0,0,.35); background:#000; }
+  .tile img { width:100%; height:100%; object-fit:cover; opacity:.78; }
+  .layer.l1 .tile { width:200px; height:140px; } .layer.l2 .tile { width:260px; height:180px; } .layer.l3 .tile { width:150px; height:105px; filter:blur(1px); }
+  .hero .veil { position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg, rgba(94,10,14,.96) 0%, rgba(142,15,20,.86) 45%, rgba(142,15,20,.25) 100%); }
+  .hero .wrap { width:100%; padding-top:72px; padding-bottom:88px; }
+  .kicker { display:inline-flex; align-items:center; gap:10px; font-weight:700; font-size:13px; letter-spacing:.18em; text-transform:uppercase; color:#FFD7D4; }
+  .kicker::before { content:""; width:32px; height:2px; background:#FFD7D4; }
+  .hero h1 { font-family:var(--serif); font-weight:900; font-size:clamp(38px, 6vw, 76px); line-height:1.04; margin:18px 0 20px; max-width:760px; letter-spacing:-.01em; text-wrap:balance; }
+  .hero h1 em { font-style:italic; font-weight:400; color:#FFE1DE; }
+  .hero p.lead { font-size:clamp(17px, 2vw, 20px); max-width:560px; color:#F7E3E1; margin:0 0 30px; }
+  .search { display:flex; max-width:560px; background:#fff; border-radius:999px; padding:6px; box-shadow:0 18px 40px rgba(0,0,0,.25); }
+  .search input { flex:1; border:0; background:transparent; font:inherit; font-size:17px; padding:12px 18px; color:var(--ink); min-width:0; }
+  .search input:focus { outline:none; }
+  .search button { border:0; background:var(--red); color:#fff; font:inherit; font-weight:700; padding:0 24px; border-radius:999px; cursor:pointer; }
+  .stats { display:flex; gap:36px; margin-top:34px; flex-wrap:wrap; }
+  .stats div { display:flex; flex-direction:column; }
+  .stats b { font-family:var(--serif); font-size:34px; font-weight:900; line-height:1; }
+  .stats span { font-size:14px; color:#F2CFCC; margin-top:6px; }
+
+  /* Filterlinje */
+  .filters { position:sticky; top:56px; z-index:20; background:rgba(245,245,245,.94); backdrop-filter:saturate(1.4) blur(10px); border-bottom:1px solid var(--line); }
+  .filters .wrap { display:flex; gap:10px; align-items:center; padding-top:12px; padding-bottom:12px; overflow-x:auto; scrollbar-width:none; }
+  .filters .wrap::-webkit-scrollbar { display:none; }
+  .chip { flex:none; border:1px solid #CFCFCF; background:#fff; color:var(--ink); font:inherit; font-size:14px; font-weight:600; padding:8px 16px; border-radius:999px; cursor:pointer; white-space:nowrap; }
+  .chip[aria-pressed="true"] { background:var(--ink); border-color:var(--ink); color:#fff; }
+  .filters select { flex:none; font:inherit; font-size:14px; font-weight:600; padding:8px 12px; border-radius:999px; border:1px solid #CFCFCF; background:#fff; color:var(--ink); }
+  .sep { flex:none; width:1px; height:24px; background:#CFCFCF; margin:0 4px; }
+
+  /* Seksjoner */
+  section { padding:64px 0 0; }
+  .sec-head { display:flex; align-items:end; justify-content:space-between; gap:16px; margin-bottom:24px; border-top:3px solid var(--ink); padding-top:14px; }
+  .sec-head h2 { font-family:var(--serif); font-weight:900; font-size:clamp(26px, 3vw, 36px); margin:0; color:var(--ink); line-height:1.15; }
+  .sec-head p { margin:0; color:var(--muted); }
+
+  /* Uthevede (neste dager) */
+  .rail { display:grid; grid-auto-flow:column; grid-auto-columns:minmax(300px, 1fr); gap:20px; overflow-x:auto; scroll-snap-type:x mandatory; padding-bottom:8px; scrollbar-width:thin; }
+  .feat { scroll-snap-align:start; position:relative; border-radius:18px; overflow:hidden; min-height:360px; color:#fff; text-decoration:none; display:flex; align-items:flex-end; background:#222; }
+  .feat img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .6s ease; }
+  .feat:hover img { transform:scale(1.05); }
+  .feat::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 30%, rgba(0,0,0,.85) 100%); }
+  .feat .in { position:relative; z-index:1; padding:22px; display:flex; flex-direction:column; gap:8px; }
+  .feat .when { align-self:flex-start; background:var(--red); padding:5px 10px; border-radius:6px; font-weight:700; font-size:13px; letter-spacing:.04em; text-transform:uppercase; }
+  .feat h3 { font-family:var(--serif); font-size:24px; line-height:1.2; margin:0; }
+  .feat .org { font-size:14px; opacity:.9; }
+
+  /* Liste per måned */
+  .month { margin-bottom:44px; }
+  .month h3 { position:sticky; top:120px; z-index:5; box-shadow:0 8px 8px -8px rgba(0,0,0,.08); margin:0 0 16px; padding:10px 0; background:var(--bg); font-family:var(--serif); font-size:22px; font-weight:900; color:var(--red); text-transform:capitalize; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(460px, 1fr)); gap:18px; }
+  .ev { display:grid; grid-template-columns:84px 1fr 168px; gap:0; background:var(--card); border-radius:14px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 1px 2px rgba(0,0,0,.05); transition:transform .25s ease, box-shadow .25s ease; height:136px; }
+  .ev:hover { transform:translateY(-3px); box-shadow:0 14px 30px rgba(0,0,0,.10); }
+  .ev .d { background:var(--cream); display:flex; flex-direction:column; align-items:center; justify-content:center; border-right:1px solid #EFE6DA; }
+  .ev .d b { font-family:var(--serif); font-size:30px; font-weight:900; color:var(--red); line-height:1; }
+  .ev .d span { font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:4px; }
+  .ev .t { padding:14px 16px; display:flex; flex-direction:column; gap:4px; min-width:0; }
+  .ev .t .o { font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--red); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ev .t h4 { margin:0; font-family:var(--serif); font-size:17px; line-height:1.3; color:var(--ink); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+  .ev .t .m { font-size:13px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .ev .t .tag { align-self:flex-start; font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; background:#FCE6E7; color:var(--red-dark); padding:2px 7px; border-radius:4px; margin-top:2px; }
+  .ev .p { position:relative; overflow:hidden; background:#EEE; }
+  .ev .p img { width:100%; height:100%; object-fit:cover; transition:transform .5s ease; }
+  .ev:hover .p img { transform:scale(1.06); }
+  .ev .p.none { background:linear-gradient(135deg, var(--red), var(--red-dark)); }
+  .empty { padding:40px 0; color:var(--muted); font-size:18px; }
+  .more { display:block; margin:8px auto 0; }
+
+  /* Arrangørene */
+  .orgs { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:16px; }
+  .orgc { background:#fff; border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:6px; border:1px solid var(--line); text-align:left; font:inherit; cursor:pointer; transition:border-color .2s; }
+  .orgc:hover { border-color:var(--red); }
+  .orgc small { font-weight:700; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--red); }
+  .orgc b { font-family:var(--serif); font-size:19px; color:var(--ink); }
+  .orgc span { color:var(--muted); font-size:14px; }
+
+  /* CTA med parallakse */
+  .cta { position:relative; overflow:hidden; margin-top:80px; color:#fff; isolation:isolate; }
+  .cta .bg { position:absolute; inset:-25% 0; z-index:-1; background:
+      linear-gradient(120deg, rgba(27,27,27,.94), rgba(27,27,27,.78)),
+      repeating-linear-gradient(45deg, #2a2a2a 0 2px, transparent 2px 14px), #1B1B1B; will-change:transform; }
+  .cta .wrap { display:grid; grid-template-columns:1.3fr 1fr; gap:48px; padding-top:80px; padding-bottom:80px; align-items:center; }
+  .cta h2 { font-family:var(--serif); font-weight:900; font-size:clamp(30px, 4vw, 48px); line-height:1.1; margin:12px 0 18px; text-wrap:balance; }
+  .cta p { color:#D6D6D6; font-size:18px; margin:0 0 12px; }
+  .cta ul { list-style:none; padding:0; margin:20px 0 0; display:grid; gap:12px; }
+  .cta li { display:flex; gap:12px; align-items:flex-start; color:#EDEDED; }
+  .cta li::before { content:""; flex:none; width:10px; height:10px; margin-top:8px; border-radius:50%; background:var(--red); }
+  .contact { background:#fff; color:var(--ink); border-radius:18px; padding:28px; display:flex; flex-direction:column; gap:6px; box-shadow:0 30px 60px rgba(0,0,0,.35); }
+  .contact .price { font-family:var(--serif); font-weight:900; font-size:40px; color:var(--red); line-height:1; }
+  .contact .pricen { color:var(--muted); font-size:14px; margin-bottom:14px; }
+  .contact b { font-size:18px; }
+  .contact a { color:var(--ink); font-weight:600; }
+  .btn { display:inline-flex; justify-content:center; background:var(--red); color:#fff !important; text-decoration:none; font-weight:700; padding:14px 22px; border-radius:999px; margin-top:14px; border:0; font:inherit; cursor:pointer; }
+  .btn.ghost { background:#fff; color:var(--ink) !important; border:1px solid #CFCFCF; }
+
+  footer { background:#fff; border-top:1px solid var(--line); padding:36px 0 48px; font-size:14px; color:var(--muted); }
+  footer .wrap { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:24px; }
+  footer b { color:var(--ink); }
+
+  /* Innfasing */
+  .reveal { opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce) { .reveal { opacity:1; transform:none; transition:none; } .layer, .cta .bg { transform:none !important; } html { scroll-behavior:auto; } }
+
+  @media (max-width: 860px) {
+    .top nav { display:none; }
+    .hero { min-height:520px; }
+    .cta .wrap { grid-template-columns:1fr; }
+    .month h3 { top:112px; }
+  }
+  @media (max-width: 560px) { .grid { grid-template-columns:1fr; } .ev { grid-template-columns:64px 1fr 96px; height:auto; min-height:120px; } .stats { gap:20px 28px; } .kicker { font-size:11px; } }
+
+  /* Innebygd visning (?embed=1) */
+  body.embed { background:transparent; }
+  body.embed .top, body.embed .hero, body.embed .filters, body.embed #neste, body.embed #arrangorer, body.embed .cta, body.embed footer { display:none; }
+  body.embed section { padding-top:0; }
+  body.embed .month h3 { position:static; }
 </style>
 </head>
 <body>
-<main class="wrap">
-  <header id="head">
-    <h1>Arrangementer</h1>
-    <p class="lead">Møter, stevner, leirer og konferanser – hentet automatisk fra arrangørenes egne kalendere.</p>
-  </header>
-  <div class="filters">
-    <label>Arrangør <select id="f-org"><option value="">Alle arrangører</option></select></label>
-    <label>Hvor <select id="f-region"><option value="">Hele landet</option></select></label>
-    <label>Søk <input id="f-q" type="search" placeholder="Søk i arrangementer"></label>
+<a class="sr" href="#kalender">Hopp til kalenderen</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo-hvit.svg" alt="Dagen Arrangementer – se hva som skjer" width="232" height="40"></a>
+    <nav aria-label="Hovedmeny"><a href="#neste">Snart</a><a href="#kalender">Kalender</a><a href="#arrangorer">Arrangører</a><a href="#bli-med">Bli med</a></nav>
   </div>
-  <div id="list" aria-live="polite"><p class="status">Laster arrangementer …</p></div>
-  <footer id="foot"></footer>
+</header>
+
+<div class="hero" id="hero">
+  <div class="layer l3" data-speed="0.15" aria-hidden="true"></div>
+  <div class="layer l1" data-speed="0.32" aria-hidden="true"></div>
+  <div class="layer l2" data-speed="0.55" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="kicker">Dagen Arrangementer – se hva som skjer</span>
+    <h1>Det skjer noe nesten hver dag <em>– finn ditt neste møte</em></h1>
+    <p class="lead">Møter, gudstjenester, konferanser, retreater, leirer og reiser fra menigheter og misjonsorganisasjoner i hele Norge.</p>
+    <form class="search" role="search" id="searchform">
+      <label class="sr" for="q">Søk i arrangementer</label>
+      <input id="q" type="search" placeholder="Søk etter sted, arrangør eller tema" autocomplete="off">
+      <button type="submit">Søk</button>
+    </form>
+    <div class="stats"><div><b id="s-ev">–</b><span>kommende arrangementer</span></div><div><b id="s-org">–</b><span>arrangører</span></div><div><b id="s-week">–</b><span>de neste 7 dagene</span></div></div>
+  </div>
+</div>
+
+<div class="filters">
+  <div class="wrap" id="chips" role="toolbar" aria-label="Filtrer arrangementer">
+    <button class="chip" data-when="all" aria-pressed="true">Alle</button>
+    <button class="chip" data-when="week" aria-pressed="false">Neste 7 dager</button>
+    <button class="chip" data-when="weekend" aria-pressed="false">Helgen</button>
+    <button class="chip" data-when="multi" aria-pressed="false">Leirer og reiser</button>
+    <span class="sep" aria-hidden="true"></span>
+    <label class="sr" for="f-org">Arrangør</label>
+    <select id="f-org"><option value="">Alle arrangører</option></select>
+    <label class="sr" for="f-region">Hvor</label>
+    <select id="f-region"><option value="">Hele landet</option></select>
+  </div>
+</div>
+
+<main>
+  <section id="neste" class="wrap">
+    <div class="sec-head reveal"><h2>Snart</h2><p>Et utvalg av det som skjer de nærmeste dagene</p></div>
+    <div class="rail" id="rail"></div>
+  </section>
+
+  <section id="kalender" class="wrap">
+    <div class="sec-head reveal"><h2>Kalender</h2><p id="count" aria-live="polite"></p></div>
+    <div id="list"><p class="empty">Laster arrangementer …</p></div>
+    <button class="btn ghost more" id="more" hidden>Vis flere arrangementer</button>
+  </section>
+
+  <section id="arrangorer" class="wrap">
+    <div class="sec-head reveal"><h2>Arrangørene</h2><p>Trykk for å se alt fra én arrangør</p></div>
+    <div class="orgs" id="orgs"></div>
+  </section>
+
+  <div class="cta" id="bli-med">
+    <div class="bg" data-speed="0.25" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="reveal">
+        <span class="kicker">For arrangører</span>
+        <h2>Har dere en møtekalender? Vi får møtene ut til Dagens lesere.</h2>
+        <p>Vi henter arrangementene automatisk fra nettsiden deres. Dere trenger ikke legge inn noe to ganger.</p>
+        <ul>
+          <li>Alle møtene samlet her, med bilde og lenke til påmelding</li>
+          <li>Plass i arrangementskarusellen på forsiden av dagen.no</li>
+          <li>Synlig i annonsørinnhold på dagen.no</li>
+        </ul>
+      </div>
+      <div class="contact reveal">
+        <span class="price">550 kr</span>
+        <span class="pricen">per måned eks. mva. · faktureres halvårlig · løpende avtale</span>
+        <b>Andreas Sørås</b>
+        <span>Salgssjef</span>
+        <a href="tel:+4745431221">454 31 221</a>
+        <a href="mailto:andreas@dagen.no?subject=Dagen%20Arrangementer">andreas@dagen.no</a>
+        <a class="btn" href="mailto:andreas@dagen.no?subject=Bli%20med%20i%20Dagen%20Arrangementer">Bli med i kalenderen</a>
+      </div>
+    </div>
+  </div>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dagen Arrangementer</b><br>Arrangementene hentes fra arrangørenes egne kalendere. Ta kontakt med arrangøren ved spørsmål om et arrangement.</div>
+    <div>Dette er annonsørinnhold. Dagens redaksjon har ikke vært involvert i utarbeidelsen av innholdet.</div>
+    <div><b>Dagbladet Dagen AS</b><br>Fjøsangerveien 45, 5054 Bergen<br><a href="mailto:annonse@dagen.no">annonse@dagen.no</a> · <span id="updated"></span></div>
+  </div>
+</footer>
+
 <script>
 (async function () {
-  const params = new URLSearchParams(location.search);
-  if (params.get('embed') === '1') { document.body.classList.add('embed'); document.getElementById('head').hidden = true; }
-  const limit = parseInt(params.get('limit') || '0', 10);
-  const list = document.getElementById('list');
-  let data;
-  try {
-    data = await (await fetch('events.json', { cache: 'no-cache' })).json();
-  } catch (e) {
-    list.innerHTML = '<p class="status">Kunne ikke laste arrangementene akkurat nå.</p>';
-    return;
-  }
-  const orgs = Object.fromEntries(data.organizers.map(o => [o.id, o]));
-  const fOrg = document.getElementById('f-org'), fReg = document.getElementById('f-region'), fQ = document.getElementById('f-q');
-  data.organizers.slice().sort((a, b) => a.name.localeCompare(b.name, 'nb')).forEach(o => fOrg.add(new Option(o.name, o.id)));
-  [...new Set(data.organizers.map(o => o.region).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'nb')).forEach(r => fReg.add(new Option(r, r)));
-  if (params.get('org')) fOrg.value = params.get('org');
-
-  const dFmt = new Intl.DateTimeFormat('nb-NO', { weekday: 'short', day: 'numeric', month: 'short' });
-  const tFmt = new Intl.DateTimeFormat('nb-NO', { hour: '2-digit', minute: '2-digit' });
-  const mFmt = new Intl.DateTimeFormat('nb-NO', { month: 'long', year: 'numeric' });
+  const P = new URLSearchParams(location.search);
+  if (P.get('embed') === '1') document.body.classList.add('embed');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const fmt = o => new Intl.DateTimeFormat('nb-NO', o);
+  const fDay = fmt({ weekday: 'short' }), fDate = fmt({ weekday: 'long', day: 'numeric', month: 'long' }), fShort = fmt({ day: 'numeric', month: 'short' });
+  const fMonth = fmt({ month: 'long', year: 'numeric' }), fTime = fmt({ hour: '2-digit', minute: '2-digit' });
 
-  function when(e) {
-    const s = new Date(e.start), en = e.end ? new Date(e.end) : null;
-    if (e.all_day) {
-      return en && en.toDateString() !== s.toDateString() ? `${dFmt.format(s)} – ${dFmt.format(en)}` : dFmt.format(s);
+  let data;
+  try { data = await (await fetch('events.json', { cache: 'no-cache' })).json(); }
+  catch (e) { $('list').innerHTML = '<p class="empty">Kunne ikke laste arrangementene akkurat nå. Prøv igjen om litt.</p>'; return; }
+
+  const now = new Date();
+  const orgs = Object.fromEntries(data.organizers.map(o => [o.id, o]));
+  const events = data.events.filter(e => new Date(e.end || e.start) >= now);
+  const orgName = e => orgs[e.organizer_id]?.name || e.organizer_name || '';
+  const region = e => orgs[e.organizer_id]?.region || e.region || '';
+  const isMulti = e => e.end && new Date(e.end).toDateString() !== new Date(e.start).toDateString();
+
+  // Tall i hero
+  const week = new Date(now.getTime() + 7 * 864e5);
+  $('s-ev').textContent = events.length;
+  $('s-org').textContent = new Set(events.map(e => e.organizer_id)).size;
+  $('s-week').textContent = events.filter(e => new Date(e.start) <= week).length;
+  if (data.generated_at) { const g = new Date(data.generated_at); $('updated').textContent = 'Oppdatert ' + fShort.format(g) + ' kl. ' + fTime.format(g); }
+
+  // Parallakse: bilder fra arrangementene i tre lag
+  const imgs = [...new Set(events.filter(e => e.image).map(e => e.image))].slice(0, 18);
+  const spots = [[62,8],[80,30],[56,52],[74,70],[90,6],[66,88],[86,54],[52,24],[95,78],[46,74],[70,46],[84,92]];
+  document.querySelectorAll('.layer').forEach((layer, li) => {
+    const take = imgs.filter((_, i) => i % 3 === li);
+    layer.innerHTML = take.map((src, i) => {
+      const [x, y] = spots[(i * 3 + li * 5) % spots.length];
+      const rot = ((i + li) % 2 ? 1 : -1) * (2 + (i % 3));
+      return `<div class="tile" style="left:${x}%;top:${y}%;transform:rotate(${rot}deg)"><img src="${esc(src)}" alt="" loading="lazy"></div>`;
+    }).join('');
+  });
+  const movers = [...document.querySelectorAll('[data-speed]')];
+  let ticking = false;
+  function parallax() {
+    ticking = false;
+    const y = scrollY;
+    for (const el of movers) {
+      const r = el.parentElement.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > innerHeight) continue;
+      const offset = (r.top + r.height / 2 - innerHeight / 2) * -parseFloat(el.dataset.speed);
+      el.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0)`;
     }
-    return `${dFmt.format(s)} kl. ${tFmt.format(s)}` + (en && en.toDateString() !== s.toDateString() ? ` – ${dFmt.format(en)}` : '');
+  }
+  if (!reduce) { addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true }); parallax(); }
+
+  // Snart: én per arrangør, de nærmeste, med bilde
+  const seenOrg = new Set(), rail = [];
+  for (const e of events) {
+    if (!e.image || seenOrg.has(e.organizer_id)) continue;
+    seenOrg.add(e.organizer_id); rail.push(e);
+    if (rail.length >= 6) break;
+  }
+  $('rail').innerHTML = rail.map(e => {
+    const s = new Date(e.start);
+    const when = s < now && isMulti(e) ? 'Pågår nå' : fDate.format(s);
+    return `<a class="feat reveal" href="${esc(e.url)}" target="_blank" rel="noopener">
+      <img src="${esc(e.image)}" alt="" loading="lazy">
+      <div class="in"><span class="when">${esc(when)}</span><h3>${esc(e.title)}</h3><span class="org">${esc(orgName(e))}</span></div></a>`;
+  }).join('');
+
+  // Filtre
+  const fOrg = $('f-org'), fReg = $('f-region'), q = $('q');
+  data.organizers.filter(o => events.some(e => e.organizer_id === o.id)).sort((a, b) => a.name.localeCompare(b.name, 'nb'))
+    .forEach(o => fOrg.add(new Option(o.name, o.id)));
+  [...new Set(events.map(region).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'nb')).forEach(r => fReg.add(new Option(r, r)));
+  if (P.get('org')) fOrg.value = P.get('org');
+  let when = 'all', shown = 60;
+
+  function matches(e) {
+    const s = new Date(e.start);
+    if (fOrg.value && e.organizer_id !== fOrg.value) return false;
+    if (fReg.value && region(e) !== fReg.value) return false;
+    if (when === 'week' && s > week) return false;
+    if (when === 'weekend') {
+      const sat = new Date(now); sat.setDate(now.getDate() + ((6 - now.getDay() + 7) % 7)); sat.setHours(0, 0, 0, 0);
+      const fri = new Date(sat.getTime() - 864e5), sunEnd = new Date(sat.getTime() + 2 * 864e5);
+      const end = new Date(e.end || e.start);
+      if (!(s < sunEnd && end >= fri)) return false;
+    }
+    if (when === 'multi' && !isMulti(e)) return false;
+    const term = q.value.trim().toLowerCase();
+    if (term && !(e.title + ' ' + orgName(e) + ' ' + (e.venue || '') + ' ' + (e.address || '') + ' ' + region(e) + ' ' + (e.category || '')).toLowerCase().includes(term)) return false;
+    return true;
+  }
+
+  function card(e) {
+    const s = new Date(e.start), en = e.end ? new Date(e.end) : null;
+    let meta = e.all_day ? '' : 'kl. ' + fTime.format(s);
+    if (isMulti(e)) meta = fShort.format(s) + ' – ' + fShort.format(en);
+    const place = [e.venue, e.address].filter(Boolean).join(', ');
+    const tag = e.registration ? 'Påmelding' : (e.category || '');
+    return `<a class="ev" href="${esc(e.url)}" target="_blank" rel="noopener">
+      <div class="d"><b>${s.getDate()}</b><span>${esc(fDay.format(s).replace('.', ''))}</span></div>
+      <div class="t"><span class="o">${esc(orgName(e))}</span><h4>${esc(e.title)}</h4>
+        <span class="m">${esc([meta, place].filter(Boolean).join(' · '))}</span>${tag ? `<span class="tag">${esc(tag)}</span>` : ''}</div>
+      <div class="p${e.image ? '' : ' none'}">${e.image ? `<img src="${esc(e.image)}" alt="" loading="lazy">` : ''}</div></a>`;
   }
 
   function render() {
-    const q = fQ.value.trim().toLowerCase();
-    let evs = data.events.filter(e =>
-      (!fOrg.value || e.organizer_id === fOrg.value) &&
-      (!fReg.value || orgs[e.organizer_id]?.region === fReg.value) &&
-      (!q || (e.title + ' ' + (e.venue || '') + ' ' + (e.address || '') + ' ' + orgs[e.organizer_id]?.name).toLowerCase().includes(q)));
-    if (limit) evs = evs.slice(0, limit);
-    if (!evs.length) { list.innerHTML = '<p class="empty">Ingen arrangementer passer søket.</p>'; return; }
+    const list = events.filter(matches);
+    $('count').textContent = list.length === 1 ? '1 arrangement' : list.length + ' arrangementer';
+    if (!list.length) { $('list').innerHTML = '<p class="empty">Ingen arrangementer passer søket. Prøv et annet ord eller fjern et filter.</p>'; $('more').hidden = true; return; }
     let html = '', month = '';
-    for (const e of evs) {
-      const m = mFmt.format(new Date(e.start));
-      if (m !== month) { html += (month ? '</div>' : '') + `<h2 class="month">${esc(m)}</h2><div class="grid">`; month = m; }
-      const s = new Date(e.start);
-      const img = e.image ? ` style="background-image:url('${esc(e.image)}')"` : '';
-      const place = [e.venue, e.address].filter(Boolean).join(', ');
-      html += `<a class="card" href="${esc(e.url)}" target="_blank" rel="noopener">
-        <div class="img"${img}><span class="badge">${s.getDate()}. ${esc(new Intl.DateTimeFormat('nb-NO', { month: 'short' }).format(s))}</span></div>
-        <div class="body">
-          <span class="org">${esc(orgs[e.organizer_id]?.name)}</span>
-          <span class="title">${esc(e.title)}</span>
-          <span class="meta">${esc(when(e))}${place ? ' · ' + esc(place) : ''}</span>
-          ${e.registration ? '<span class="pill">Påmelding</span>' : ''}${e.category ? `<span class="meta">${esc(e.category)}</span>` : ''}
-        </div></a>`;
-    }
-    list.innerHTML = html + '</div>';
+    list.slice(0, shown).forEach(e => {
+      const m = fMonth.format(new Date(e.start));
+      if (m !== month) { html += (month ? '</div></div>' : '') + `<div class="month"><h3>${esc(m)}</h3><div class="grid">`; month = m; }
+      html += card(e);
+    });
+    $('list').innerHTML = html + '</div></div>';
+    $('more').hidden = list.length <= shown;
   }
-  [fOrg, fReg].forEach(el => el.addEventListener('change', render));
-  fQ.addEventListener('input', render);
+  $('more').onclick = () => { shown += 60; render(); };
+  document.querySelectorAll('.chip').forEach(c => c.onclick = () => {
+    document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c));
+    when = c.dataset.when; shown = 60; render();
+  });
+  [fOrg, fReg].forEach(el => el.onchange = () => { shown = 60; render(); });
+  q.oninput = () => { shown = 60; render(); };
+  $('searchform').onsubmit = ev => { ev.preventDefault(); render(); $('kalender').scrollIntoView(); };
+
+  // Arrangørene
+  const counts = {};
+  events.forEach(e => counts[e.organizer_id] = (counts[e.organizer_id] || 0) + 1);
+  $('orgs').innerHTML = Object.entries(counts).sort((a, b) => b[1] - a[1]).map(([id, n]) => {
+    const o = orgs[id] || { name: id };
+    return `<button class="orgc reveal" data-org="${esc(id)}"><small>${esc(o.region || 'Hele landet')}</small><b>${esc(o.name)}</b><span>${n} kommende arrangementer</span></button>`;
+  }).join('');
+  document.querySelectorAll('.orgc').forEach(b => b.onclick = () => { fOrg.value = b.dataset.org; shown = 60; render(); $('kalender').scrollIntoView(); });
+
   render();
-  const t = new Date(data.generated_at);
-  document.getElementById('foot').textContent = `${data.events.length} arrangementer fra ${data.organizers.length} arrangører · Sist oppdatert ${dFmt.format(t)} kl. ${tFmt.format(t)}`;
+
+  // Innfasing ved scrolling
+  if ('IntersectionObserver' in window && !reduce) {
+    const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  } else document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
 })();
 </script>
 </body>
