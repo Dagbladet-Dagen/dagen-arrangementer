@@ -135,7 +135,8 @@ def main(argv: list[str] | None = None) -> int:
     old_path = out / "events.json"
     if old_path.exists():
         old = json.loads(old_path.read_text(encoding="utf-8"))
-        if {k: old.get(k) for k in ("organizers", "sources", "events")} == {k: payload[k] for k in ("organizers", "sources", "events")}:
+        same = {k: old.get(k) for k in ("organizers", "sources", "events")} == {k: payload[k] for k in ("organizers", "sources", "events")}
+        if same and all((out / "ics" / f"{oid}.ics").exists() for oid in organizers):
             print("Ingen endringer siden forrige kjøring.")
             return 0 if all(s["ok"] for s in status) else 1
     old_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
