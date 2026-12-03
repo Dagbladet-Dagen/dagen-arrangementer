@@ -55,6 +55,8 @@ Lenkene får `utm_source=dagen.no&utm_medium=arrangementskarusell`, så kundene 
 
 ## Enkeltarrangementer kunden bestiller selv
 
+Skjema for kunder: https://docs.google.com/forms/d/e/1FAIpQLSdpT9RNqXKoR1OTYccwuadw5_82f_4BFuPFUnuT1wgEftinfA/viewform (350 kr eks. mva., inkluderer plass i karusellen).
+
 Et Google-skjema lagrer bestillingene i et regneark. Dagen skriver «Ja» i kolonnen «Godkjent» når bestillingen er lagt inn i
 Naviga, og «Ja» i «Karusell» hvis kunden har kjøpt plass i karusellen. Regnearket publiseres som CSV, og adressen legges i
 `sources.yaml` under `enkelt`. Se `importer/adapters/google_sheet.py` for kolonnenavnene.

@@ -45,9 +45,9 @@
   url: https://plussreiser.no/reiser
 
 # Enkeltarrangementer som kunder bestiller selv via Google-skjema.
-# Lim inn CSV-adressen til det publiserte svarregnearket og sett enabled: true.
+# Skjema: https://docs.google.com/forms/d/e/1FAIpQLSdpT9RNqXKoR1OTYccwuadw5_82f_4BFuPFUnuT1wgEftinfA/viewform
+# Regnearket «Bestill arrangement i Dagen Arrangementer (Responses)», fanen «Publisert».
 - id: enkelt
   name: Enkeltarrangementer
   adapter: google_sheet
-  url: https://docs.google.com/spreadsheets/d/e/LIM-INN-ID/pub?output=csv
-  enabled: false
+  url: https://docs.google.com/spreadsheets/d/e/2PACX-1vSupMaW43iTYwwJkG_r3VA6H4Z5ozVOoO-GEeILO1slgHYhefzlcXoP49R56qaQ4SsNiRXA0Dl666tQ/pub?gid=1551312292&single=true&output=csv

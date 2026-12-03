@@ -2,7 +2,8 @@
 
 Skjemaet lagrer svarene i et Google-regneark. Dagen fyller ut kolonnen
 «Godkjent» med «Ja» når bestillingen er registrert i Naviga. Bare godkjente
-rader tas med. Regnearket publiseres som CSV (Fil → Del → Publiser på nettet).
+rader tas med. Bare fanen «Publisert» (uten kontaktinfo og fakturaopplysninger)
+publiseres som CSV (Fil → Del → Publiser på nettet).
 
 Kolonner (overskriftene må hete slik, rekkefølgen spiller ingen rolle):
     Godkjent, Arrangør, Fylke, Tittel, Startdato, Starttid, Sluttdato, Sluttid,
@@ -80,7 +81,8 @@ def parse(csv_text: str, source_id: str) -> list[Event]:
             address=_get(row, "Adresse") or None,
             category=_get(row, "Kategori") or None,
             description=_get(row, "Beskrivelse")[:400] or None,
-            paid=_get(row, "Karusell").lower() in YES,
+            # Enkeltarrangement (350 kr) inkluderer plass i karusellen, med mindre «Karusell» er «Nei»
+            paid=_get(row, "Karusell").lower() not in {"nei", "no"},
         ))
     return events
 

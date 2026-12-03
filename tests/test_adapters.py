@@ -126,7 +126,7 @@ def test_plussreiser():
 SHEET = """Tidsmerke,Godkjent,Arrangør,Fylke,Tittel,Startdato,Starttid,Sluttdato,Sluttid,Sted,Adresse,Lenke,Bilde,Kategori,Beskrivelse,Karusell
 04.12.2026 10:00:00,Ja,Salem Menighet,Vestland,Julekonsert,12.12.2026,19:00,,21:00,Salem,Storgata 1,https://salem.no/jul,,Konsert,Velkommen!,Ja
 04.12.2026 10:05:00,,Ikke Godkjent,Oslo,Venter,13.12.2026,18:00,,,,,,,,,
-04.12.2026 10:06:00,ja,Leir AS,Agder,Vinterleir,2027-02-19,,2027-02-21,,,,,,Leir,,
+04.12.2026 10:06:00,ja,Leir AS,Agder,Vinterleir,2027-02-19,,2027-02-21,,,,,,Leir,,Nei
 """
 
 
