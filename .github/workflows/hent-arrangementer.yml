@@ -2,7 +2,8 @@ name: Hent arrangementer
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # hver natt ca. kl. 04:17 norsk vintertid
+    - cron: "17 3 * * *"     # full henting hver natt ca. kl. 04:17
+    - cron: "47 6-20 * * *"  # hver time på dagtid, så godkjente bestillinger kommer raskt ut
   workflow_dispatch: {}     # kan også startes for hånd under «Actions»
   push:
     paths: ["sources.yaml", "importer/**"]
