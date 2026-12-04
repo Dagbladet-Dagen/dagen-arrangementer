@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T09:12:34+01:00",
+ "generated_at": "2026-12-04T14:47:36+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -2152,7 +2152,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Tolv dager - tusen minner · Turteam: Ragnar Ringvoll",
+   "description": "Tolv dager - tusen minner · Turteam: Ragnar Ringvoll · Få plasser igjen",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -2903,10 +2903,10 @@
    "organizer_id": "plussreiser",
    "title": "Israels høytider og høydepunkter",
    "start": "2027-10-03T00:00:00+02:00",
-   "url": "https://plussreiser.no/reiser/landet-der-mesteren-vandret",
+   "url": "https://plussreiser.no/reiser/halsne---rundreise-27",
    "end": "2027-10-10T00:00:00+02:00",
    "all_day": true,
-   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/687551/Mt.-beatitude-2-mindre-pix_13c6df1b53470ef2d070e2ee367ab942.jpg",
+   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/406123/Jaffa-mot-Tel-Aviv_a08f6e607a9eb5531522fa587a1059d7.jpg",
    "venue": null,
    "address": null,
    "category": "Reise",
@@ -2916,7 +2916,7 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-62d5c31768"
+   "id": "plussreiser-4a8486d48e"
   },
   {
    "organizer_id": "plussreiser",
