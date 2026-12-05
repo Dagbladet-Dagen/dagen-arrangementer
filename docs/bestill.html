@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bestill et arrangement – Dagen Arrangementer</title>
+<meta name="description" content="Få arrangementet ditt ut til Dagens lesere. 350 kr eks. mva. per arrangement, med plass i arrangementskalenderen og karusellen på forsiden av dagen.no.">
+<link rel="icon" href="merke.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="stil.css">
+<style>
+  .bhero { position:relative; overflow:hidden; color:#fff; isolation:isolate; background:var(--red-dark); }
+  .bhero::before { content:""; position:absolute; inset:0; z-index:-2; background:
+      radial-gradient(1100px 560px at 12% 10%, #D4252B 0%, transparent 60%),
+      radial-gradient(900px 700px at 95% 100%, #5E0A0E 0%, transparent 60%), var(--red-dark); }
+  .bhero .bg { position:absolute; inset:-30% -5%; z-index:-1; pointer-events:none; will-change:transform; opacity:.55;
+      background:repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2px, transparent 2px 22px); }
+  .bhero .wrap { padding-top:64px; padding-bottom:96px; display:grid; grid-template-columns:1.25fr 1fr; gap:48px; align-items:end; }
+  .bhero h1 { font-family:var(--serif); font-weight:900; font-size:clamp(36px, 5.4vw, 68px); line-height:1.02; letter-spacing:-.025em; margin:16px 0 18px; text-wrap:balance; }
+  .bhero h1 em { font-style:normal; color:#FFC2BC; }
+  .bhero p { font-size:19px; color:#F7E3E1; margin:0; max-width:560px; }
+  .steps { list-style:none; margin:0; padding:0; display:grid; gap:12px; counter-reset:s; }
+  .steps li { counter-increment:s; display:grid; grid-template-columns:40px 1fr; gap:14px; align-items:center; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.14); border-radius:14px; padding:12px 16px; backdrop-filter:blur(4px); }
+  .steps li::before { content:counter(s); width:40px; height:40px; border-radius:50%; background:#fff; color:var(--red); font-weight:900; font-size:18px; display:flex; align-items:center; justify-content:center; }
+  .steps b { display:block; font-size:16px; } .steps span { font-size:14px; color:#F2CFCC; }
+
+  .order { display:grid; grid-template-columns:minmax(0, 1.45fr) minmax(320px, 1fr); gap:36px; margin-top:-56px; position:relative; z-index:2; align-items:start; padding-bottom:40px; }
+  .fcard { background:#fff; border-radius:20px; box-shadow:0 20px 50px rgba(0,0,0,.08); padding:8px 32px 32px; }
+  fieldset { border:0; margin:0; padding:28px 0 6px; border-bottom:1px solid var(--line); }
+  fieldset:last-of-type { border-bottom:0; }
+  legend { display:flex; align-items:center; gap:12px; font-family:var(--serif); font-weight:900; font-size:22px; color:var(--ink); padding:0; margin-bottom:18px; }
+  legend i { font-style:normal; width:32px; height:32px; border-radius:50%; background:var(--red); color:#fff; font-size:15px; display:inline-flex; align-items:center; justify-content:center; }
+  .row { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+  .row.three { grid-template-columns:repeat(4, minmax(0,1fr)); }
+  .f { display:flex; flex-direction:column; gap:6px; margin-bottom:16px; min-width:0; }
+  .f.wide { grid-column:1 / -1; }
+  .f label, .f .lbl { font-weight:700; font-size:14px; color:var(--ink); }
+  .f label small, .f .lbl small { font-weight:500; color:var(--muted); }
+  .f .req { color:var(--red); }
+  .f input, .f select, .f textarea { font:inherit; font-size:16px; color:var(--ink); background:#FAFAFA; border:1.5px solid #DADADA; border-radius:12px; padding:12px 14px; width:100%; transition:border-color .15s, background .15s, box-shadow .15s; }
+  .f textarea { min-height:120px; resize:vertical; }
+  .f input:focus, .f select:focus, .f textarea:focus { outline:none; border-color:var(--red); background:#fff; box-shadow:0 0 0 4px rgba(196,21,28,.12); }
+  .f .hint { font-size:13px; color:var(--muted); }
+  .f.bad input, .f.bad select, .f.bad textarea { border-color:var(--red); background:#FFF6F6; }
+  .f .err { display:none; font-size:13px; font-weight:600; color:var(--red); }
+  .f.bad .err { display:block; }
+  .chips { display:flex; flex-wrap:wrap; gap:8px; position:relative; }
+  .chips input { position:absolute; left:0; top:0; width:1px; height:1px; margin:0; opacity:0; pointer-events:none; }
+  .chips label { border:1.5px solid #D5D5D5; background:#fff; padding:9px 16px; border-radius:999px; font-weight:600; font-size:14px; cursor:pointer; transition:all .15s; }
+  .chips label:hover { border-color:var(--red); }
+  .chips input:checked + label { background:var(--ink); border-color:var(--ink); color:#fff; }
+  .chips input:focus-visible + label { outline:3px solid var(--red); outline-offset:2px; }
+  .confirm { display:flex; gap:14px; align-items:flex-start; background:var(--cream); border:1px solid #EFE6DA; border-radius:14px; padding:16px 18px; cursor:pointer; font-size:15px; }
+  .confirm input { width:22px; height:22px; accent-color:var(--red); margin-top:1px; flex:none; }
+  .f.bad .confirm { border-color:var(--red); }
+  .submit { display:flex; align-items:center; gap:18px; flex-wrap:wrap; margin-top:20px; }
+  .submit .btn { margin:0; font-size:17px; padding:16px 30px; }
+  .submit .btn[disabled] { opacity:.6; cursor:progress; }
+  .submit small { color:var(--muted); }
+
+  .side { position:sticky; top:84px; display:flex; flex-direction:column; gap:18px; }
+  .pv { background:#fff; border-radius:20px; box-shadow:0 20px 50px rgba(0,0,0,.08); overflow:hidden; }
+  .pv > h3 { margin:0; padding:18px 22px 0; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+  .pv .stage { padding:16px 22px 22px; display:grid; gap:14px; }
+  .pv .feat { min-height:250px; border-radius:16px; }
+  .pv .feat .noimg { position:absolute; inset:0; background:linear-gradient(135deg, var(--red), var(--red-dark)); }
+  .pv .ev { grid-template-columns:72px 1fr 110px; height:112px; box-shadow:0 0 0 1px var(--line); }
+  .pv .ev:hover { transform:none; }
+  .pv .cap { font-size:13px; color:var(--muted); margin:-6px 0 0; }
+  .sum { background:var(--ink); color:#fff; border-radius:20px; padding:24px; }
+  .sum .price { font-family:var(--serif); font-weight:900; font-size:44px; line-height:1; }
+  .sum .price small { font-size:16px; font-weight:600; color:#BDBDBD; }
+  .sum ul { list-style:none; padding:0; margin:16px 0 0; display:grid; gap:10px; font-size:15px; color:#E4E4E4; }
+  .sum li { display:flex; gap:10px; } .sum li::before { content:"✓"; color:#FF8A8F; font-weight:900; }
+  .sum p { margin:16px 0 0; font-size:14px; color:#BDBDBD; } .sum a { color:#fff; font-weight:600; }
+
+  .done { display:none; text-align:center; padding:56px 24px; }
+  .done .tick { width:84px; height:84px; margin:0 auto 18px; border-radius:50%; background:var(--red); color:#fff; display:flex; align-items:center; justify-content:center; font-size:44px; font-weight:900; animation:pop .5s cubic-bezier(.2,1.6,.4,1); }
+  .done h2 { font-family:var(--serif); font-weight:900; font-size:34px; margin:0 0 10px; color:var(--ink); }
+  .done p { color:var(--muted); font-size:17px; max-width:520px; margin:0 auto 6px; }
+  .sent .done { display:block; } .sent form { display:none; }
+  @keyframes pop { from { transform:scale(.3); opacity:0; } to { transform:none; opacity:1; } }
+  .fail { display:none; background:#FFF0F0; border:1px solid #F3C2C4; color:var(--red-dark); border-radius:12px; padding:12px 16px; margin-top:16px; font-size:15px; }
+  .fail.on { display:block; }
+
+  @media (max-width: 960px) {
+    .bhero .wrap { grid-template-columns:1fr; padding-bottom:88px; }
+    .order { grid-template-columns:1fr; }
+    .side { position:static; }
+    .pv .stage { grid-template-columns:1fr; }
+  }
+  @media (max-width: 600px) {
+    .fcard { padding:4px 18px 24px; }
+    .row, .row.three { grid-template-columns:1fr 1fr; }
+    .row .f.wide-m { grid-column:1 / -1; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo-hvit.svg" alt="Dagen Arrangementer – se hva som skjer" width="232" height="40"></a>
+    <nav aria-label="Hovedmeny"><a href="./#kalender">Kalender</a><a href="./#arrangorer">Arrangører</a><a href="bestill.html" aria-current="page">Bestill arrangement</a></nav>
+  </div>
+</header>
+
+<div class="bhero">
+  <div class="bg" data-speed="0.25" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="kicker">For arrangører</span>
+      <h1>Få arrangementet ut til <em>Dagens lesere</em></h1>
+      <p>Fyll ut skjemaet, så legger vi arrangementet inn i arrangementskalenderen og i karusellen på forsiden av dagen.no – helt fram til det er over.</p>
+    </div>
+    <ol class="steps">
+      <li><div><b>Fortell om arrangementet</b><span>Tittel, tid, sted og lenke til påmelding</span></div></li>
+      <li><div><b>Vi sjekker og publiserer</b><span>Normalt innen én arbeidsdag</span></div></li>
+      <li><div><b>Faktura kommer etterpå</b><span>350 kr eks. mva. per arrangement</span></div></li>
+    </ol>
+  </div>
+</div>
+
+<main class="wrap order" id="top">
+  <div class="fcard" id="fcard">
+    <form id="form" novalidate>
+      <fieldset>
+        <legend><i>1</i>Arrangementet</legend>
+        <div class="f"><label for="arr">Arrangør <span class="req">*</span></label><input id="arr" name="arr" autocomplete="organization" required placeholder="F.eks. Betlehem Bergen"><span class="err">Skriv hvem som arrangerer.</span></div>
+        <div class="f"><label for="tittel">Tittel på arrangementet <span class="req">*</span></label><input id="tittel" name="tittel" required maxlength="120" placeholder="F.eks. Julekonsert med Betlehem-koret"><span class="err">Skriv en tittel.</span></div>
+        <div class="f"><span class="lbl" id="kat-l">Kategori <span class="req">*</span></span>
+          <div class="chips" role="radiogroup" aria-labelledby="kat-l" id="kat"></div><span class="err">Velg en kategori.</span></div>
+        <div class="f"><label for="besk">Kort beskrivelse <small>(valgfritt)</small></label><textarea id="besk" name="besk" maxlength="1200" placeholder="Hva skjer, hvem er det for, og hvem medvirker?"></textarea><span class="hint"><span id="besk-n">0</span> / 1200 tegn</span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><i>2</i>Tid og sted</legend>
+        <div class="row three">
+          <div class="f wide-m"><label for="sdato">Startdato <span class="req">*</span></label><input type="date" id="sdato" name="sdato" required><span class="err">Velg dato.</span></div>
+          <div class="f"><label for="stid">Starttid</label><input type="time" id="stid" name="stid"></div>
+          <div class="f wide-m"><label for="edato">Sluttdato</label><input type="date" id="edato" name="edato"><span class="err">Kan ikke være før startdato.</span></div>
+          <div class="f"><label for="etid">Sluttid</label><input type="time" id="etid" name="etid"></div>
+        </div>
+        <div class="row">
+          <div class="f"><label for="sted">Sted</label><input id="sted" name="sted" placeholder="F.eks. Betlehem"></div>
+          <div class="f"><label for="adr">Adresse</label><input id="adr" name="adr" autocomplete="street-address" placeholder="Gate, postnummer og sted"></div>
+        </div>
+        <div class="f"><label for="fylke">Fylke <span class="req">*</span></label><select id="fylke" name="fylke" required><option value="">Velg fylke</option></select><span class="err">Velg fylke.</span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><i>3</i>Lenke og bilde</legend>
+        <div class="f"><label for="lenke">Lenke til arrangementet eller påmelding <span class="req">*</span></label><input type="url" id="lenke" name="lenke" required inputmode="url" placeholder="https://"><span class="err">Lim inn en gyldig nettadresse (https://…).</span></div>
+        <div class="f"><label for="bilde">Lenke til bilde <small>(valgfritt)</small></label><input type="url" id="bilde" name="bilde" inputmode="url" placeholder="https://… .jpg"><span class="hint">Liggende bilde, gjerne 1200 × 675 piksler. Har dere ikke et bilde, lager vi en rød flate med tittelen.</span><span class="err">Lim inn en gyldig nettadresse til bildet.</span></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><i>4</i>Kontakt og faktura</legend>
+        <p class="hint" style="margin:-8px 0 16px;color:var(--muted)">Dette vises ikke i kalenderen. Vi bruker det bare til å kontakte dere og sende faktura.</p>
+        <div class="row">
+          <div class="f"><label for="kp">Kontaktperson <span class="req">*</span></label><input id="kp" name="kp" autocomplete="name" required><span class="err">Skriv navnet ditt.</span></div>
+          <div class="f"><label for="tlf">Telefon <span class="req">*</span></label><input type="tel" id="tlf" name="tlf" autocomplete="tel" required><span class="err">Skriv telefonnummeret ditt.</span></div>
+          <div class="f"><label for="epost">E-post <span class="req">*</span></label><input type="email" id="epost" name="epost" autocomplete="email" required><span class="err">Skriv en gyldig e-postadresse.</span></div>
+          <div class="f"><label for="orgnr">Organisasjonsnummer <span class="req">*</span></label><input id="orgnr" name="orgnr" inputmode="numeric" required placeholder="9 siffer"><span class="err">Organisasjonsnummeret har 9 siffer.</span></div>
+          <div class="f"><label for="fakt">Fakturaadresse eller e-post for faktura <span class="req">*</span></label><input id="fakt" name="fakt" required><span class="err">Skriv hvor fakturaen skal sendes.</span></div>
+          <div class="f"><label for="ref">Deres referanse <small>(valgfritt)</small></label><input id="ref" name="ref"></div>
+        </div>
+        <div class="f"><label class="confirm"><input type="checkbox" id="ok" required><span id="ok-t"></span></label><span class="err">Kryss av for å bekrefte bestillingen.</span></div>
+      </fieldset>
+
+      <div class="submit">
+        <button class="btn" type="submit" id="send">Send bestilling – 350 kr</button>
+        <small>Spørsmål? Ring Andreas på <a href="tel:+4745431221">454 31 221</a></small>
+      </div>
+      <div class="fail" id="fail" role="alert">Vi fikk ikke sendt bestillingen. Prøv igjen, eller <a id="gform" href="#" target="_blank" rel="noopener">bruk skjemaet hos Google</a>.</div>
+    </form>
+
+    <div class="done" role="status" aria-live="polite">
+      <div class="tick" aria-hidden="true">✓</div>
+      <h2>Takk for bestillingen!</h2>
+      <p>Vi går gjennom arrangementet og publiserer det i Dagen Arrangementer, normalt innen én arbeidsdag.</p>
+      <p>Fakturaen kommer når arrangementet er publisert.</p>
+      <p style="margin-top:22px"><a class="btn" href="./">Se arrangementskalenderen</a> <a class="btn ghost" href="bestill.html" id="again">Bestill et nytt arrangement</a></p>
+    </div>
+  </div>
+
+  <aside class="side" aria-label="Forhåndsvisning og pris">
+    <div class="pv">
+      <h3>Slik kan det se ut</h3>
+      <div class="stage">
+        <div class="feat" id="pv-feat"><div class="noimg"></div><img id="pv-img" alt="" hidden><div class="in"><span class="when" id="pv-when">Dato</span><h3 id="pv-title">Tittel på arrangementet</h3><span class="org" id="pv-org">Arrangør</span></div></div>
+        <p class="cap">I karusellen på forsiden av dagen.no</p>
+        <div class="ev" id="pv-ev"><div class="d"><b id="pv-d">–</b><span id="pv-m">mnd</span></div><div class="t"><span class="o" id="pv-o">Arrangør</span><h4 id="pv-t">Tittel på arrangementet</h4><span class="m" id="pv-meta">Tid · sted</span><span class="tag" id="pv-tag">Kategori</span></div><div class="p none" id="pv-p"></div></div>
+        <p class="cap">I arrangementskalenderen</p>
+      </div>
+    </div>
+    <div class="sum">
+      <div class="price">350 kr <small>eks. mva.</small></div>
+      <ul>
+        <li>Arrangementskalenderen på Dagen Arrangementer</li>
+        <li>Karusellen på forsiden av dagen.no</li>
+        <li>Synlig til arrangementet er over</li>
+        <li>Faktura etter publisering</li>
+      </ul>
+      <p>Har dere mange arrangementer? Vi henter dem automatisk fra nettsiden deres for 450 kr i måneden. <a href="mailto:andreas@dagen.no?subject=Automatisk%20henting%20i%20Dagen%20Arrangementer">Ta kontakt</a></p>
+    </div>
+  </aside>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Dagen Arrangementer</b><br>Arrangementene hentes fra arrangørenes egne kalendere og fra bestillinger. Ta kontakt med arrangøren ved spørsmål om et arrangement.</div>
+    <div>Dette er annonsørinnhold. Dagens redaksjon har ikke vært involvert i utarbeidelsen av innholdet.</div>
+    <div><b>Dagbladet Dagen AS</b><br>Fjøsangerveien 45, 5054 Bergen<br><a href="mailto:annonse@dagen.no">annonse@dagen.no</a></div>
+  </div>
+</footer>
+
+<iframe name="gsink" id="gsink" title="Innsending" hidden></iframe>
+
+<script>
+// Svarene sendes til Google-skjemaet «Bestill arrangement i Dagen Arrangementer» (andreas@dagen.no)
+// og havner i det samme svararket som før.
+const FORM_ID = '1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ';
+const E = {
+  arr:1941649349, tittel:1497377248, sdato:1238541451, stid:2053697358, etid:1651066273, edato:781606041,
+  sted:1309482904, adr:467152833, fylke:1216410630, kat:1186733877, lenke:1179071407, bilde:1043435928,
+  besk:1201699944, kp:456558305, epost:1238773269, tlf:172223023, orgnr:241269518, fakt:297991206, ref:1144276503, ok:1587935186,
+};
+const FYLKER = ['Agder','Akershus','Buskerud','Finnmark','Innlandet','Møre og Romsdal','Nordland','Oslo','Rogaland','Telemark','Troms','Trøndelag','Vestfold','Vestland','Østfold','Hele landet / digitalt'];
+const KAT = ['Møte','Gudstjeneste','Konferanse','Retreat','Leir','Konsert','Kurs','Reise','Annet'];
+const OK_TEXT = 'Jeg bestiller publisering av arrangementet for 350 kr eks. mva. og bekrefter at opplysningene er riktige.';
+
+const $ = (id) => document.getElementById(id);
+const form = $('form');
+$('gform').href = `https://docs.google.com/forms/d/e/${FORM_ID}/viewform`;
+$('ok-t').textContent = OK_TEXT;
+FYLKER.forEach(f => $('fylke').add(new Option(f, f)));
+$('kat').innerHTML = KAT.map((k, i) => `<input type="radio" name="kat" id="k${i}" value="${k}"><label for="k${i}">${k}</label>`).join('');
+$('sdato').min = new Date().toISOString().slice(0, 10);
+
+// Forhåndsvisning
+const MND = ['jan','feb','mar','apr','mai','jun','jul','aug','sep','okt','nov','des'];
+const val = (id) => ($(id).value || '').trim();
+const kat = () => (form.querySelector('input[name=kat]:checked') || {}).value || '';
+function preview() {
+  const t = val('tittel') || 'Tittel på arrangementet', o = val('arr') || 'Arrangør';
+  const d = val('sdato') ? new Date(val('sdato') + 'T12:00') : null;
+  const when = d ? `${d.getDate()}. ${MND[d.getMonth()]}${val('stid') ? ' kl. ' + val('stid') : ''}` : 'Dato';
+  $('pv-title').textContent = $('pv-t').textContent = t;
+  $('pv-org').textContent = $('pv-o').textContent = o;
+  $('pv-when').textContent = when;
+  $('pv-d').textContent = d ? d.getDate() : '–';
+  $('pv-m').textContent = d ? MND[d.getMonth()] : 'mnd';
+  $('pv-meta').textContent = [val('stid') && 'kl. ' + val('stid'), val('sted') || $('fylke').value].filter(Boolean).join(' · ') || 'Tid · sted';
+  $('pv-tag').textContent = kat() || 'Kategori';
+  const img = val('bilde'), ok = /^https?:\/\/\S+$/.test(img);
+  $('pv-img').hidden = !ok;
+  if (ok && $('pv-img').getAttribute('src') !== img) $('pv-img').src = img;
+  $('pv-p').className = 'p' + (ok ? '' : ' none');
+  $('pv-p').innerHTML = ok ? `<img src="${img.replace(/"/g, '&quot;')}" alt="">` : '';
+  $('besk-n').textContent = val('besk').length;
+}
+$('pv-img').onerror = () => { $('pv-img').hidden = true; };
+form.addEventListener('input', preview);
+form.addEventListener('change', preview);
+
+// Kontroll
+function check() {
+  let first = null;
+  const mark = (id, bad) => { const f = $(id).closest('.f'); f.classList.toggle('bad', bad); if (bad && !first) first = $(id); };
+  ['arr','tittel','sdato','fylke','kp','tlf','fakt'].forEach(id => mark(id, !val(id)));
+  mark('k0', !kat());
+  mark('lenke', !/^https?:\/\/\S+\.\S+/.test(val('lenke')));
+  mark('bilde', !!val('bilde') && !/^https?:\/\/\S+\.\S+/.test(val('bilde')));
+  mark('epost', !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(val('epost')));
+  mark('orgnr', val('orgnr').replace(/\s/g, '').length !== 9 || /\D/.test(val('orgnr').replace(/\s/g, '')));
+  mark('edato', !!val('edato') && val('edato') < val('sdato'));
+  mark('ok', !$('ok').checked);
+  if (first) first.focus();
+  return !first;
+}
+form.addEventListener('input', (e) => { const f = e.target.closest('.f'); if (f) f.classList.remove('bad'); });
+
+// Innsending til Google-skjemaet via en skjult ramme
+function add(f, name, value) { if (value === '' || value == null) return; const i = document.createElement('input'); i.type = 'hidden'; i.name = name; i.value = value; f.appendChild(i); }
+function addDate(f, id) { const v = val(id); if (!v) return; const [y, m, d] = v.split('-'); add(f, `entry.${E[id]}_year`, y); add(f, `entry.${E[id]}_month`, +m); add(f, `entry.${E[id]}_day`, +d); }
+function addTime(f, id) { const v = val(id); if (!v) return; const [h, m] = v.split(':'); add(f, `entry.${E[id]}_hour`, h); add(f, `entry.${E[id]}_minute`, m); }
+
+let sending = false;
+form.addEventListener('submit', (ev) => {
+  ev.preventDefault();
+  $('fail').classList.remove('on');
+  if (sending || !check()) return;
+  const g = document.createElement('form');
+  g.method = 'POST'; g.action = `https://docs.google.com/forms/d/e/${FORM_ID}/formResponse`; g.target = 'gsink'; g.hidden = true;
+  ['arr','tittel','sted','adr','fylke','lenke','bilde','besk','kp','epost','tlf','fakt','ref'].forEach(id => add(g, `entry.${E[id]}`, val(id)));
+  add(g, `entry.${E.orgnr}`, val('orgnr').replace(/\s/g, ''));
+  add(g, `entry.${E.kat}`, kat());
+  add(g, `entry.${E.ok}`, OK_TEXT);
+  addDate(g, 'sdato'); addDate(g, 'edato'); addTime(g, 'stid'); addTime(g, 'etid');
+  document.body.appendChild(g);
+  sending = true; $('send').disabled = true; $('send').textContent = 'Sender …';
+  const timer = setTimeout(() => { sending = false; $('send').disabled = false; $('send').textContent = 'Send bestilling – 350 kr'; $('fail').classList.add('on'); }, 15000);
+  $('gsink').onload = () => {
+    clearTimeout(timer); g.remove();
+    $('fcard').classList.add('sent');
+    window.scrollTo({ top: $('fcard').getBoundingClientRect().top + scrollY - 90, behavior: 'smooth' });
+  };
+  g.submit();
+});
+
+// Parallakse
+const bg = document.querySelector('.bhero .bg');
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  addEventListener('scroll', () => { bg.style.transform = `translateY(${scrollY * 0.25}px)`; }, { passive: true });
+}
+preview();
+</script>
+</body>
+</html>

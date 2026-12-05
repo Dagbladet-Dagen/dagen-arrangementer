@@ -83,11 +83,11 @@
 </footer>
 
 <script>
-const BESTILL = 'https://docs.google.com/forms/d/e/1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ/viewform';
+const BESTILL = 'bestill.html';
 (async function () {
   const $ = id => document.getElementById(id);
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (BESTILL.startsWith('http')) { $('nav-bestill').href = BESTILL; $('cta-bestill').href = BESTILL; $('nav-bestill').target = $('cta-bestill').target = '_blank'; }
+  $('nav-bestill').href = $('cta-bestill').href = BESTILL;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = o => new Intl.DateTimeFormat('nb-NO', o);
   const fDay = fmt({ weekday: 'short' }), fDate = fmt({ weekday: 'long', day: 'numeric', month: 'long' }), fShort = fmt({ day: 'numeric', month: 'short' });
