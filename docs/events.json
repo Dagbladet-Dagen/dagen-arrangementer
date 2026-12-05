@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:47:36+01:00",
+ "generated_at": "2026-12-05T01:15:31+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -77,8 +77,8 @@
   {
    "id": "betlehem",
    "ok": true,
-   "found": 34,
-   "upcoming": 34
+   "found": 33,
+   "upcoming": 33
   },
   {
    "id": "hemsedal",
@@ -124,44 +124,6 @@
    "region": null,
    "paid": false,
    "id": "hemsedal-fbc78bbb6b"
-  },
-  {
-   "organizer_id": "betlehem",
-   "title": "YA",
-   "start": "2026-12-04T19:30:00+01:00",
-   "url": "https://www.betlehem.no/arrangementer/ya-61",
-   "end": null,
-   "all_day": false,
-   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6929a49f423d04108595ddbf_YA.png",
-   "venue": null,
-   "address": null,
-   "category": "Tenåring",
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "betlehem-a61c0626e9"
-  },
-  {
-   "organizer_id": "norea",
-   "title": "Byremo Ung Voksen - Priscila Assis og Elisabeth Wollenschläger",
-   "start": "2026-12-04T19:30:00+01:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8770791",
-   "end": "2026-12-04T21:30:00+01:00",
-   "all_day": false,
-   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9399381/t/1795515385/img_name/1703_13982_3cb215c2a2.png",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "norea-6e7fa2e95a"
   },
   {
    "organizer_id": "dni",
@@ -2043,6 +2005,25 @@
    "region": null,
    "paid": false,
    "id": "plussreiser-e2b8c0aa3e"
+  },
+  {
+   "organizer_id": "norea",
+   "title": "Vågen bedehusforsamling",
+   "start": "2027-04-21T19:30:00+02:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8747151",
+   "end": "2027-04-21T21:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "id": "norea-c63933a69d"
   },
   {
    "organizer_id": "hemsedal",
