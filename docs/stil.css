@@ -169,3 +169,8 @@
   .others a:hover { border-color:var(--red); color:var(--red); }
   .crumbs { font-size:14px; margin-bottom:8px; color:#F2CFCC; } .crumbs a { color:#fff; }
   @media (max-width: 760px) { .ohero .wrap { grid-template-columns:1fr; } .nextc { grid-template-columns:1fr; } .ologo { width:84px; height:84px; } }
+
+  /* Forhåndsvisning for prospekter */
+  .pvbar { background:#FFF4C2; color:#3A3000; border-bottom:1px solid #EAD98A; font-size:15px; }
+  .pvbar .wrap { display:flex; gap:6px 16px; flex-wrap:wrap; align-items:center; padding-top:12px; padding-bottom:12px; }
+  .pvbar a { font-weight:700; color:#3A3000; margin-left:auto; }

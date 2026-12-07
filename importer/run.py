@@ -68,20 +68,33 @@ def main(argv: list[str] | None = None) -> int:
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
     today = datetime.now(OSLO).date()
-    sources = load_sources(Path(args.sources))
+    sources = [x for x in load_sources(Path(args.sources)) if x.get("enabled") is not False]
+    public = [x for x in sources if not x.get("preview")]
+    preview = [x for x in sources if x.get("preview")]
+    http = Http()
+    code = build(public, out, "events.json", today, http, args.only, write_ics=True)
+    if preview and not (args.only and args.only not in {x["id"] for x in preview}):
+        # Forhåndsvisninger for prospekter: egen fil, hentes én gang i døgnet, påvirker ikke feilkoden.
+        pv = out / "forhandsvisning.json"
+        fresh = pv.exists() and json.loads(pv.read_text(encoding="utf-8")).get("generated_at", "")[:10] == today.isoformat()
+        if args.only or not fresh:
+            build(preview, out, "forhandsvisning.json", today, http, args.only, write_ics=False)
+    return code
+
+
+def build(sources: list[dict], out: Path, filename: str, today: date, http, only: str | None, write_ics: bool) -> int:
     previous, old_orgs = {}, {}
-    if (out / "events.json").exists():
-        old = json.loads((out / "events.json").read_text(encoding="utf-8"))
+    if (out / filename).exists():
+        old = json.loads((out / filename).read_text(encoding="utf-8"))
         for e in old.get("events", []):
             previous.setdefault(e["organizer_id"], []).append(e)
         old_orgs = {o["id"]: o for o in old.get("organizers", [])}
 
-    http = Http()
     all_events, status = [], []
     for src in sources:
         if src.get("enabled") is False:
             continue
-        if args.only and src["id"] != args.only:
+        if only and src["id"] != only:
             all_events += previous.get(src["id"], [])
             continue
         try:
@@ -111,6 +124,8 @@ def main(argv: list[str] | None = None) -> int:
             continue
         o = {"id": s["id"], "name": s.get("name"), "region": s.get("region"),
              "website": s.get("website"), "featured": bool(s.get("featured"))}
+        if s.get("preview"):
+            o["preview"] = True
         # Profil fra nettsiden (beskrivelse, bilde, ikon) hentes på nytt hver 7. dag
         prev = old_orgs.get(s["id"], {})
         fresh = prev.get("profile_date") and (today - date.fromisoformat(prev["profile_date"])).days < 7
@@ -132,14 +147,17 @@ def main(argv: list[str] | None = None) -> int:
         "sources": status,
         "events": unique,
     }
-    old_path = out / "events.json"
+    old_path = out / filename
     if old_path.exists():
         old = json.loads(old_path.read_text(encoding="utf-8"))
         same = {k: old.get(k) for k in ("organizers", "sources", "events")} == {k: payload[k] for k in ("organizers", "sources", "events")}
-        if same and all((out / "ics" / f"{oid}.ics").exists() for oid in organizers):
+        if same and (not write_ics or all((out / "ics" / f"{oid}.ics").exists() for oid in organizers)):
             print("Ingen endringer siden forrige kjøring.")
             return 0 if all(s["ok"] for s in status) else 1
     old_path.write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
+    if not write_ics:
+        print(f"{len(unique)} arrangementer skrevet til {old_path}")
+        return 0 if all(s["ok"] for s in status) else 1
     (out / "events.ics").write_text(ics(unique, organizers), encoding="utf-8")
     (out / "ics").mkdir(exist_ok=True)
     for oid in organizers:

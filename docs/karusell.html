@@ -48,17 +48,18 @@
 <script>
 (async function () {
   const P = new URLSearchParams(location.search);
-  const MAX = parseInt(P.get('n') || '15', 10), PER_ORG = 3;
+  const MAX = parseInt(P.get('n') || '15', 10), PER_ORG = P.get('forhand') ? 99 : 3;
   if (P.get('all')) document.getElementById('all').href = P.get('all');
   const track = document.getElementById('track');
   let data;
-  try { data = await (await fetch('events.json', { cache: 'no-cache' })).json(); }
+  const FORHAND = P.get('forhand');  // forhåndsvisning for ett prospekt
+  try { data = await (await fetch(FORHAND ? 'forhandsvisning.json' : 'events.json', { cache: 'no-cache' })).json(); }
   catch (e) { track.innerHTML = '<p class="msg">Kunne ikke laste arrangementer.</p>'; return; }
 
   const orgs = Object.fromEntries(data.organizers.map(o => [o.id, o]));
   const now = new Date();
   // 1) Bare arrangører med avtale (featured) og betalte enkeltarrangementer
-  let pool = data.events.filter(e => (orgs[e.organizer_id]?.featured || e.paid) && new Date(e.end || e.start) >= now);
+  let pool = data.events.filter(e => (FORHAND ? e.organizer_id === FORHAND : (orgs[e.organizer_id]?.featured || e.paid)) && new Date(e.end || e.start) >= now);
   // 2) Faste, gjentatte arrangementer (samme tittel) vises bare én gang – den neste
   const seen = new Set();
   pool = pool.filter(e => { const k = e.organizer_id + '|' + e.title.toLowerCase(); if (seen.has(k)) return false; seen.add(k); return true; });

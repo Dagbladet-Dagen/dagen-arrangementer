@@ -56,3 +56,110 @@
   name: Enkeltarrangementer
   adapter: google_sheet
   url: https://docs.google.com/spreadsheets/d/e/2PACX-1vQftvfdxCnyYAdpkvxES4-gN1WxDDW4rnmDpcgcIJPJ2GpxirFA_jDu5axRG-_lLkqUHKqpvwTplP-p/pub?gid=0&single=true&output=csv
+
+# --- Forhåndsvisninger for A-prospekter (preview: true) ---
+# Vises bare på arrangor.html?id=… med «Forhåndsvisning»-merke, ikke i kalenderen, karusellen eller oversikten.
+# Når kunden sier ja: fjern «preview: true» (og sett featured: true).
+
+- id: peterstiftelsen
+  name: Peterstiftelsen
+  description: Peterstiftelsen arrangerer retreater, kurs og samlinger for bønn og stillhet.
+  website: https://peterstiftelsen.no/
+  preview: true
+  adapter: tribe
+  url: https://peterstiftelsen.no
+
+- id: saronsdal
+  name: Sarons Dal
+  region: Agder
+  website: https://ingenutelatt.no/
+  preview: true
+  adapter: tribe
+  url: https://ingenutelatt.no
+
+- id: normisjon
+  name: Normisjon
+  description: Normisjon er en norsk misjonsorganisasjon med menigheter, foreninger og misjonsarbeid i Norge og internasjonalt.
+  region: Hele landet
+  website: https://www.normisjon.no/
+  preview: true
+  adapter: tribe
+  url: https://www.normisjon.no
+
+- id: solbukta
+  name: Solbukta Ungdomssenter
+  website: https://solbukta.no/
+  preview: true
+  adapter: tribe
+  url: https://solbukta.no
+
+- id: sarepta
+  name: Misjon Sarepta
+  website: https://misarepta.no/
+  preview: true
+  adapter: ical
+  url: https://misarepta.no/wp-json/nodo-client/v1/ical
+  event_url: https://misarepta.no/kalender/
+
+- id: bjorliheimen
+  name: Bjorliheimen Hotell og Møtesenter
+  region: Innlandet
+  website: https://www.bjorliheimen.no/
+  preview: true
+  adapter: ical
+  url: https://www.bjorliheimen.no/wp-json/nodo-client/v1/ical
+  location_contains: Bjorli
+  event_url: https://www.bjorliheimen.no/moter-og-arrangement/
+
+- id: imf-sunnmore
+  name: ImF Sunnmøre
+  description: ImF Sunnmøre er Indremisjonsforbundets arbeid på Sunnmøre, med møte, leirar og samlingar for alle aldrar.
+  region: Møre og Romsdal
+  website: https://sim-imf.no/
+  preview: true
+  adapter: ical
+  url: https://sim-imf.no/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true
+  event_url: https://sim-imf.no/kalender/
+
+- id: evangeliesenteret
+  name: Stiftelsen Evangeliesenteret
+  region: Hele landet
+  website: https://www.evangeliesenteret.no/
+  preview: true
+  adapter: ical
+  url: https://calendar.google.com/calendar/ical/evskalender%40gmail.com/public/basic.ics
+  event_url: https://www.evangeliesenteret.no/arrangementer
+
+- id: sandom
+  name: Sandom Retreatsenter
+  website: https://sandom.no/
+  preview: true
+  adapter: ical
+  url: https://sandom.no/events.ics
+  event_url: https://sandom.no/events/
+
+- id: dism
+  name: Den indre Sjømannsmisjon
+  description: Den indre Sjømannsmisjon er en landsdekkende kristen organisasjon med foreninger, misjonshus og arrangementer langs kysten.
+  region: Hele landet
+  website: https://www.dism.no/
+  preview: true
+  adapter: squarespace
+  url: https://www.dism.no/arrangementer
+
+- id: hauge
+  name: Hauge Business Network
+  region: Hele landet
+  website: https://haugebusinessnetwork.com/
+  preview: true
+  adapter: squarespace
+  url: https://haugebusinessnetwork.com/arrangementer-2
+
+- id: ywam
+  name: Ungdom i Oppdrag
+  description: Ungdom i Oppdrag er den norske delen av Youth With A Mission (YWAM), med disippeltreningsskoler og misjonsarbeid.
+  region: Hele landet
+  website: https://www.ywam.no/
+  preview: true
+  adapter: squarespace
+  url: https://www.ywam.no/events

@@ -18,6 +18,10 @@
   </div>
 </header>
 
+<div class="pvbar" id="pvbar" hidden>
+  <div class="wrap"><b>Forhåndsvisning for <span id="pvname"></span></b><span>Slik kan arrangørsiden deres se ut i Dagen Arrangementer. Arrangementene er hentet automatisk fra nettsiden deres. Siden er ikke publisert i kalenderen.</span><a id="pvkar" href="#" target="_blank" rel="noopener">Se dem i karusellen på dagen.no →</a></div>
+</div>
+
 <div class="ohero" id="ohero">
   <div class="bgimg" id="bgimg" data-speed="0.3" aria-hidden="true"></div>
   <div class="wrap">
@@ -97,7 +101,22 @@ const BESTILL = 'bestill.html';
   let data;
   try { data = await (await fetch('events.json', { cache: 'no-cache' })).json(); }
   catch (e) { $('list').innerHTML = '<p class="empty">Kunne ikke laste arrangementene akkurat nå.</p>'; return; }
-  const org = data.organizers.find(o => o.id === id);
+  const pub = data;
+  let org = data.organizers.find(o => o.id === id), preview = false;
+  if (!org) {  // forhåndsvisning for et prospekt (ikke publisert i kalenderen)
+    try {
+      const pv = await (await fetch('forhandsvisning.json', { cache: 'no-cache' })).json();
+      org = pv.organizers.find(o => o.id === id);
+      if (org) { data = pv; preview = true; }
+    } catch (e) { /* ingen forhåndsvisninger */ }
+  }
+  if (preview) {
+    const m = document.createElement('meta'); m.name = 'robots'; m.content = 'noindex, nofollow'; document.head.appendChild(m);
+    $('pvbar').hidden = false;
+    $('pvname').textContent = org.name;
+    $('pvkar').href = 'karusell.html?forhand=' + encodeURIComponent(id);
+    $('oics').style.display = 'none';
+  }
   if (!org) {
     $('oname').textContent = 'Fant ikke arrangøren';
     $('odesc').innerHTML = 'Gå tilbake til <a href="./#arrangorer" style="color:#fff">oversikten over arrangører</a>.';
@@ -110,7 +129,7 @@ const BESTILL = 'bestill.html';
 
   document.title = `${org.name} – Dagen Arrangementer`;
   $('oname').textContent = org.name;
-  $('oregion').textContent = org.region || 'Hele landet';
+  $('oregion').textContent = org.region || 'Arrangør';
   $('odesc').textContent = prof.description || `Her finner du alle kommende arrangementer fra ${org.name}.`;
   const heroImg = prof.image || (events.find(e => e.image) || {}).image;
   if (heroImg) $('bgimg').style.backgroundImage = `url("${heroImg.replace(/"/g, '%22')}")`;
@@ -160,8 +179,8 @@ const BESTILL = 'bestill.html';
 
   // Flere arrangører
   const counts = {};
-  data.events.forEach(e => counts[e.organizer_id] = (counts[e.organizer_id] || 0) + 1);
-  $('others').innerHTML = data.organizers.filter(o => o.id !== id && counts[o.id])
+  pub.events.forEach(e => counts[e.organizer_id] = (counts[e.organizer_id] || 0) + 1);
+  $('others').innerHTML = pub.organizers.filter(o => o.id !== id && counts[o.id])
     .sort((a, b) => a.name.localeCompare(b.name, 'nb'))
     .map(o => `<a href="arrangor.html?id=${encodeURIComponent(o.id)}">${esc(o.name)}</a>`).join('');
 
