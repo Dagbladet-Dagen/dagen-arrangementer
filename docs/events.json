@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:44:21+01:00",
+ "generated_at": "2026-12-07T21:17:12+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -95,8 +95,8 @@
   {
    "id": "plussreiser",
    "ok": true,
-   "found": 48,
-   "upcoming": 48
+   "found": 47,
+   "upcoming": 47
   },
   {
    "id": "enkelt",
@@ -2434,7 +2434,7 @@
    "geo": [
     59.89884,
     10.80234,
-    null
+    "Oslo"
    ]
   },
   {
@@ -3707,29 +3707,6 @@
     "Reise"
    ],
    "id": "plussreiser-49eab2cbaf",
-   "geo": null
-  },
-  {
-   "organizer_id": "plussreiser",
-   "title": "Israels høytider og høydepunkter",
-   "start": "2027-10-03T00:00:00+02:00",
-   "url": "https://plussreiser.no/reiser/halsne---rundreise-27",
-   "end": "2027-10-10T00:00:00+02:00",
-   "all_day": true,
-   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/406123/Jaffa-mot-Tel-Aviv_a08f6e607a9eb5531522fa587a1059d7.jpg",
-   "venue": null,
-   "address": null,
-   "category": "Reise",
-   "registration": false,
-   "price": null,
-   "description": "Rundreise i Bibelens land · Turteam: Aud Kindervåg Halsne og Johan Halsne",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Reise"
-   ],
-   "id": "plussreiser-4a8486d48e",
    "geo": null
   },
   {
