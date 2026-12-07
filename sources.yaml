@@ -3,12 +3,15 @@
 # adapter: tribe | ical | squarespace | html_list | cornerstone | wp_posts_tid | webflow_list | norea | plussreiser | google_sheet
 # featured: true = arrangøren har Always on-avtale og vises i karusellen på dagen.no
 # description/image/logo: overstyrer det som hentes automatisk fra nettsiden (arrangørsiden)
+# location: fast sted for kartet når arrangementet mangler adresse · map: false holder kilden utenfor kartet
+# types: [Møte] gir alle arrangementene fra kilden en fast type i tillegg (se importer/typer.py)
 
 - id: dni
   name: Den Norske Israelsmisjon
   region: Hele landet
   website: https://www.israelsmisjonen.no/
   featured: true
+  geo_title: true
   adapter: tribe
   url: https://www.israelsmisjonen.no
 
@@ -16,6 +19,7 @@
   name: Bergens Indremisjon Betlehem
   region: Vestland
   website: https://www.betlehem.no/
+  location: Betlehem, Bergen
   description: Betlehem er Bergens Indremisjons kirke og en del av Indremisjonsforbundet. Her er det faste møtepunkter hver uke, gudstjenester og arrangementer for barn, tenåringer, unge voksne og godt voksne.
   featured: true
   adapter: webflow_list
@@ -25,6 +29,7 @@
   name: Hemsedal Høyfjellsenter
   region: Buskerud
   website: https://fjells.no/
+  location: Hemsedal
   description: Hemsedal Høyfjellssenter er et rusfritt kurssted og hotell med kristen profil, med retreater, leirer og helger gjennom hele året.
   featured: true
   adapter: wp_posts_tid
@@ -37,6 +42,8 @@
   website: https://norea.no/
   description: Norea Mediemisjon kommer gjerne rundt på konserter og møter både i menigheter og på skoler i Norge, forkynner Guds ord og forteller om prosjektene sine.
   featured: true
+  types: [Møte]
+  geo_title: true
   adapter: norea
   url: https://norea.no/moteversikt
 
@@ -45,6 +52,8 @@
   region: Hele landet
   website: https://plussreiser.no/
   featured: true
+  types: [Reise]
+  map: false
   adapter: plussreiser
   url: https://plussreiser.no/reiser
 

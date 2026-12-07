@@ -27,6 +27,7 @@ class Event:
     organizer_name: str | None = None   # for enkeltarrangementer fra skjema
     region: str | None = None           # for enkeltarrangementer fra skjema
     paid: bool = False                  # betalt plass i karusellen
+    types: list[str] = field(default_factory=list)  # arrangementstyper til filteret (se typer.py)
     id: str = field(default="")
 
     def __post_init__(self) -> None:

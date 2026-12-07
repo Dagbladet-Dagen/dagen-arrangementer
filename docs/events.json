@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:17:11+01:00",
+ "generated_at": "2026-12-07T14:44:21+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -123,7 +123,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-41871d7a84"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-41871d7a84",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -142,7 +146,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-b775133b12"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-b775133b12",
+   "geo": [
+    58.81695,
+    5.57112,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -161,7 +173,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-342c9d9e49"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-342c9d9e49",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -180,7 +200,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-d0fbd39352"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-d0fbd39352",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -199,7 +227,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-233fdf523b"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-233fdf523b",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -218,7 +254,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-31bc093dd9"
+   "types": [
+    "Konsert"
+   ],
+   "id": "betlehem-31bc093dd9",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -237,7 +281,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-1dd895a987"
+   "types": [
+    "Annet"
+   ],
+   "id": "betlehem-1dd895a987",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -256,7 +308,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-a00c386a18"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-a00c386a18",
+   "geo": [
+    58.33707,
+    8.58091,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -275,7 +335,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-f38c46831c"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-f38c46831c",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -294,7 +362,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-836f76f4a4"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-836f76f4a4",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -313,7 +389,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-84a16ca82f"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-84a16ca82f",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -332,7 +416,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-79739eabf9"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-79739eabf9",
+   "geo": [
+    58.284,
+    8.71283,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -351,7 +443,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-529eda5446"
+   "types": [
+    "Møte"
+   ],
+   "id": "hemsedal-529eda5446",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -370,7 +470,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-e04dd636af"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-e04dd636af",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -389,7 +497,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-78f3248f8a"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-78f3248f8a",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -408,7 +524,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-2e635bc566"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-2e635bc566",
+   "geo": [
+    59.03645,
+    5.65312,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -427,7 +551,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-b8afa98ac7"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "hemsedal-b8afa98ac7",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -446,7 +578,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-febd4dbb5f"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-febd4dbb5f",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -465,7 +605,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-7d13495f10"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "dni-7d13495f10",
+   "geo": [
+    58.73722,
+    5.64469,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -484,7 +632,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-c544a25e41"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-c544a25e41",
+   "geo": [
+    58.73722,
+    5.64469,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -503,7 +659,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-e8c2c1ff3f"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-e8c2c1ff3f",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -522,7 +686,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-5d92f83023"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-5d92f83023",
+   "geo": [
+    59.24314,
+    5.20131,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -541,7 +713,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-5b6b238ddd"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-5b6b238ddd",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -560,7 +740,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-8c9fc84db0"
+   "types": [
+    "Annet"
+   ],
+   "id": "betlehem-8c9fc84db0",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -579,7 +767,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-c1811b4326"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-c1811b4326",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -598,7 +790,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-fccd51d333"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-fccd51d333",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -617,7 +817,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-58ca07080d"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-58ca07080d",
+   "geo": [
+    58.77067,
+    5.63096,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -636,7 +844,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-af188a4da2"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-af188a4da2",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -655,7 +867,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-06a579ace1"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-06a579ace1",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -674,7 +890,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-1ac12022db"
+   "types": [
+    "Møte",
+    "Konsert"
+   ],
+   "id": "hemsedal-1ac12022db",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -693,7 +918,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-a6a12120d0"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-a6a12120d0",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -712,7 +945,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-f63daa1dae"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-f63daa1dae",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -731,7 +972,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-cf6b809cfe"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-cf6b809cfe",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -750,7 +999,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-95326af1cb"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-95326af1cb",
+   "geo": [
+    60.37195,
+    5.35353,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -769,7 +1026,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-ecc9374611"
+   "types": [
+    "Leir"
+   ],
+   "id": "dni-ecc9374611",
+   "geo": [
+    59.43191,
+    5.46433,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -788,7 +1053,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-103cd57a99"
+   "types": [
+    "Møte",
+    "Konsert"
+   ],
+   "id": "norea-103cd57a99",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -807,7 +1077,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-9717215f28"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-9717215f28",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -826,7 +1104,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-accf45eafa"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-accf45eafa",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -845,7 +1131,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-9059ac4f3d"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-9059ac4f3d",
+   "geo": [
+    58.08563,
+    7.93186,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -864,7 +1158,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-84405e5bb9"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-84405e5bb9",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -883,7 +1181,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-7262412f50"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-7262412f50",
+   "geo": [
+    58.18202,
+    8.09566,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -902,7 +1208,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-9db195ba2d"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-9db195ba2d",
+   "geo": [
+    58.08563,
+    7.93186,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -921,7 +1235,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-8ef40572da"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-8ef40572da",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -940,7 +1258,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-3be437c2af"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-3be437c2af",
+   "geo": [
+    58.58354,
+    6.07287,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -959,7 +1285,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-16cdbf7f92"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-16cdbf7f92",
+   "geo": [
+    59.12885,
+    11.37277,
+    "Østfold"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -978,7 +1312,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-aa253b1b56"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-aa253b1b56",
+   "geo": [
+    58.34605,
+    6.29461,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -997,7 +1339,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-f8784aec45"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-f8784aec45",
+   "geo": [
+    58.68539,
+    9.00407,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -1016,7 +1366,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-b2272acd77"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-b2272acd77",
+   "geo": [
+    58.08563,
+    7.93186,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1035,7 +1393,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-9df0775193"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-9df0775193",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -1054,7 +1420,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-e853c2dc14"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-e853c2dc14",
+   "geo": [
+    59.91333,
+    10.73897,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -1073,7 +1447,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-dcab7183cb"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-dcab7183cb",
+   "geo": [
+    59.23029,
+    5.15361,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1092,7 +1474,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-5c0038edc7"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-5c0038edc7",
+   "geo": [
+    58.8312,
+    5.65817,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -1111,7 +1501,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-01166cbc3e"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-01166cbc3e",
+   "geo": [
+    58.07513,
+    8.00099,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1130,7 +1528,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-e18c8b5503"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-e18c8b5503",
+   "geo": [
+    58.66795,
+    5.64981,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1149,7 +1555,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-13bf6727a7"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-13bf6727a7",
+   "geo": [
+    59.29344,
+    11.0936,
+    "Østfold"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1168,7 +1582,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-cc9e06fb93"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-cc9e06fb93",
+   "geo": [
+    58.11449,
+    6.63383,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1187,7 +1609,13 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-7d1fddc5f5"
+   "types": [
+    "Møte",
+    "Konsert",
+    "Reise"
+   ],
+   "id": "plussreiser-7d1fddc5f5",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -1206,7 +1634,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-be6f8f3048"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-be6f8f3048",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1225,7 +1661,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-9b7d92a8cc"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-9b7d92a8cc",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1244,7 +1684,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-1951dc0377"
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-1951dc0377",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1263,7 +1707,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-2acc9e9413"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "dni-2acc9e9413",
+   "geo": [
+    58.73499,
+    5.65145,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1282,7 +1734,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-46d56d94eb"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-46d56d94eb",
+   "geo": [
+    58.92045,
+    7.74414,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1301,7 +1761,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-8f28517820"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-8f28517820",
+   "geo": [
+    59.42309,
+    5.44617,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1320,7 +1788,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-58bfb01c42"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-58bfb01c42",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1339,7 +1815,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-4412ab8792"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-4412ab8792",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -1358,7 +1842,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-b9638f4e94"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-b9638f4e94",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -1377,7 +1865,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-fefc3a75e5"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-fefc3a75e5",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1396,7 +1888,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-df54658d7d"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-df54658d7d",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -1415,7 +1911,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-9784be8141"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-9784be8141",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1434,7 +1934,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-c0e0b31750"
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-c0e0b31750",
+   "geo": [
+    58.25134,
+    8.37895,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1453,7 +1961,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-f86bb1bffc"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-f86bb1bffc",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -1472,7 +1984,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-70cf0fcbf5"
+   "types": [
+    "Reise",
+    "Barn og unge"
+   ],
+   "id": "plussreiser-70cf0fcbf5",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1491,7 +2008,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-c778a6c182"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-c778a6c182",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1510,7 +2031,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-dafb2bd338"
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-dafb2bd338",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -1529,7 +2054,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-84c9ee268a"
+   "types": [
+    "Møte"
+   ],
+   "id": "hemsedal-84c9ee268a",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1548,7 +2081,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-040fcc2707"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-040fcc2707",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1567,7 +2108,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-a77d59d24d"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-a77d59d24d",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -1586,7 +2131,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-6911e646a2"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-6911e646a2",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -1605,7 +2154,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-586b98ccbc"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "hemsedal-586b98ccbc",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1624,7 +2181,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-e295b6aefa"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-e295b6aefa",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1643,7 +2204,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-db2011260e"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "dni-db2011260e",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1662,7 +2227,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-251b372ca5"
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-251b372ca5",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -1681,7 +2250,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-43c020b3ab"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-43c020b3ab",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -1700,7 +2273,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-425a8a6d5e"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-425a8a6d5e",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1719,7 +2300,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-7c64717968"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-7c64717968",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1738,7 +2327,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-d98e2f91ad"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-d98e2f91ad",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -1757,7 +2350,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-7b438d18cf"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "hemsedal-7b438d18cf",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1776,7 +2377,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-635c65a450"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-635c65a450",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1795,7 +2404,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-db607225b7"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-db607225b7",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1814,7 +2427,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-e674936857"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-e674936857",
+   "geo": [
+    59.89884,
+    10.80234,
+    null
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -1833,7 +2454,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-66999f7824"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-66999f7824",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1852,7 +2481,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-a35d207e53"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-a35d207e53",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1871,7 +2508,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-726d4185ec"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-726d4185ec",
+   "geo": [
+    58.25462,
+    7.96798,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1890,7 +2535,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-e2b8c0aa3e"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-e2b8c0aa3e",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -1909,7 +2558,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-c63933a69d"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-c63933a69d",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -1928,7 +2581,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-e455767c72"
+   "types": [
+    "Møte"
+   ],
+   "id": "hemsedal-e455767c72",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -1947,7 +2608,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-658407c9fc"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-658407c9fc",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -1966,7 +2635,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-fa90280cd4"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-fa90280cd4",
+   "geo": [
+    58.77067,
+    5.63096,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -1985,7 +2662,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-650ba8429f"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-650ba8429f",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -2004,7 +2685,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-afbc0ab18b"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-afbc0ab18b",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2023,7 +2712,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-ba045690d5"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-ba045690d5",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -2042,7 +2735,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "norea-5c8a4350dc"
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-5c8a4350dc",
+   "geo": [
+    58.51977,
+    5.80969,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -2061,7 +2762,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-c1926b867c"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-c1926b867c",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -2080,7 +2785,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "dni-999dadb70f"
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-999dadb70f",
+   "geo": [
+    59.42309,
+    5.44617,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2099,7 +2812,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-0940108865"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-0940108865",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2118,7 +2835,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-eaf24fda4f"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-eaf24fda4f",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2137,7 +2858,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-c20606b1ea"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-c20606b1ea",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2156,7 +2881,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-ddf51befb9"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-ddf51befb9",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -2175,7 +2904,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-5f828137d2"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-5f828137d2",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2194,7 +2931,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-4e89b1b096"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-4e89b1b096",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2213,7 +2954,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-450cb01e2c"
+   "types": [
+    "Møte",
+    "Reise"
+   ],
+   "id": "plussreiser-450cb01e2c",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2232,7 +2978,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-2baf57d051"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-2baf57d051",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2251,7 +3001,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-44cce001d5"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-44cce001d5",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2270,7 +3024,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-49abbf9290"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-49abbf9290",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -2289,7 +3047,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "betlehem-5f97b745d5"
+   "types": [
+    "Møte"
+   ],
+   "id": "betlehem-5f97b745d5",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -2308,7 +3074,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-7e3f0027f5"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-7e3f0027f5",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2327,7 +3101,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-365861c9f8"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-365861c9f8",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2346,7 +3124,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-bd84888325"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-bd84888325",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2365,7 +3147,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-1515311ebc"
+   "types": [
+    "Reise",
+    "Barn og unge"
+   ],
+   "id": "plussreiser-1515311ebc",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2384,7 +3171,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-aa6575b98d"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-aa6575b98d",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2403,7 +3194,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-892ecd58f7"
+   "types": [
+    "Kurs"
+   ],
+   "id": "hemsedal-892ecd58f7",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2422,7 +3221,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-45cc856baf"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-45cc856baf",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2441,7 +3244,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-3f6586d57f"
+   "types": [
+    "Reise",
+    "Barn og unge"
+   ],
+   "id": "plussreiser-3f6586d57f",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2460,7 +3268,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-2ccfcf3f75"
+   "types": [
+    "Kurs"
+   ],
+   "id": "hemsedal-2ccfcf3f75",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2479,7 +3295,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-abf22e6892"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-abf22e6892",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2498,7 +3318,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-3997ee7144"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "hemsedal-3997ee7144",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2517,7 +3346,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-f5e05fcb06"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-f5e05fcb06",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2536,7 +3369,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-958eb61887"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-958eb61887",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2555,7 +3396,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-6ab911751b"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-6ab911751b",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2574,7 +3419,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-603f94c95d"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-603f94c95d",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2593,7 +3442,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-31e8934959"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-31e8934959",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2612,7 +3469,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-8f488156d7"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-8f488156d7",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2631,7 +3492,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-b4d8c7d54e"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-b4d8c7d54e",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2650,7 +3515,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-9ebd6911f2"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-9ebd6911f2",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2669,7 +3538,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-dc4bcce67a"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-dc4bcce67a",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2688,7 +3561,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-6fba869f97"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-6fba869f97",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -2707,7 +3584,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "hemsedal-430182144e"
+   "types": [
+    "Annet"
+   ],
+   "id": "hemsedal-430182144e",
+   "geo": [
+    60.92824,
+    8.38349,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2726,7 +3611,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-292bb893b7"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-292bb893b7",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2745,7 +3634,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-a4ddeb898f"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-a4ddeb898f",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2764,7 +3657,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-2e91eb59e6"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-2e91eb59e6",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2783,26 +3680,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-5426ca6b2c"
-  },
-  {
-   "organizer_id": "plussreiser",
-   "title": "Israels høytider og høydepunkter",
-   "start": "2027-10-03T00:00:00+02:00",
-   "url": "https://plussreiser.no/reiser/halsne---rundreise-27",
-   "end": "2027-10-10T00:00:00+02:00",
-   "all_day": true,
-   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/406123/Jaffa-mot-Tel-Aviv_a08f6e607a9eb5531522fa587a1059d7.jpg",
-   "venue": null,
-   "address": null,
-   "category": "Reise",
-   "registration": false,
-   "price": null,
-   "description": "Rundreise i Bibelens land · Turteam: Aud Kindervåg Halsne og Johan Halsne · Under planlegging",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "plussreiser-4a8486d48e"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-5426ca6b2c",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2821,7 +3703,34 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-49eab2cbaf"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-49eab2cbaf",
+   "geo": null
+  },
+  {
+   "organizer_id": "plussreiser",
+   "title": "Israels høytider og høydepunkter",
+   "start": "2027-10-03T00:00:00+02:00",
+   "url": "https://plussreiser.no/reiser/halsne---rundreise-27",
+   "end": "2027-10-10T00:00:00+02:00",
+   "all_day": true,
+   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/406123/Jaffa-mot-Tel-Aviv_a08f6e607a9eb5531522fa587a1059d7.jpg",
+   "venue": null,
+   "address": null,
+   "category": "Reise",
+   "registration": false,
+   "price": null,
+   "description": "Rundreise i Bibelens land · Turteam: Aud Kindervåg Halsne og Johan Halsne",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-4a8486d48e",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2840,7 +3749,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-9737f4ade4"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-9737f4ade4",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2859,7 +3772,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-bcfc514542"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-bcfc514542",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2878,7 +3795,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-639287c081"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-639287c081",
+   "geo": null
   },
   {
    "organizer_id": "plussreiser",
@@ -2897,7 +3818,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "plussreiser-9f02653e57"
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-9f02653e57",
+   "geo": null
   }
  ]
 }

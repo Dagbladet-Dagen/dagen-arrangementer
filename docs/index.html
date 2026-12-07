@@ -10,6 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
@@ -17,7 +18,7 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="./"><img src="logo-hvit.svg" alt="Dagen Arrangementer – se hva som skjer" width="232" height="40"></a>
-    <nav aria-label="Hovedmeny"><a href="#neste">Snart</a><a href="#kalender">Kalender</a><a href="#arrangorer">Arrangører</a><a href="bestill.html">Bestill arrangement</a></nav>
+    <nav aria-label="Hovedmeny"><a href="#neste">Snart</a><a href="#kart">Kart</a><a href="#kalender">Kalender</a><a href="#arrangorer">Arrangører</a><a href="bestill.html">Bestill arrangement</a></nav>
   </div>
 </header>
 
@@ -51,12 +52,21 @@
     <label class="sr" for="f-region">Hvor</label>
     <select id="f-region"><option value="">Hele landet</option></select>
   </div>
+  <div class="wrap types" id="types" role="group" aria-label="Type arrangement"></div>
 </div>
 
 <main>
   <section id="neste" class="wrap">
     <div class="sec-head reveal"><h2>Snart</h2><p>Et utvalg av det som skjer de nærmeste dagene</p></div>
     <div class="rail" id="rail"></div>
+  </section>
+
+  <section id="kart" class="wrap">
+    <div class="sec-head reveal"><h2>Hva skjer hvor</h2><p id="map-note">Zoom inn for å se hvert arrangement</p></div>
+    <div class="mapbox reveal">
+      <div id="map" role="region" aria-label="Kart over arrangementene"></div>
+      <div class="maplegend" aria-hidden="true"><span><i class="lp today"></i>I dag</span><span><i class="lp"></i>Kommende</span></div>
+    </div>
   </section>
 
   <section id="kalender" class="wrap">
@@ -106,6 +116,7 @@
   </div>
 </footer>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 (async function () {
   const P = new URLSearchParams(location.search);
@@ -183,10 +194,35 @@
   if (P.get('org')) fOrg.value = P.get('org');
   let when = 'all', shown = 60;
 
+  // Type arrangement: kan velge flere (viser arrangementer som har minst én av typene)
+  const typesOf = e => (e.types && e.types.length ? e.types : (e.category ? [e.category] : ['Annet']));
+  const ORDER = ['Møte', 'Gudstjeneste', 'Stevne', 'Retreat', 'Leir', 'Konferanse', 'Konsert', 'Kurs', 'Reise', 'Barn og unge', 'Annet'];
+  const tCount = {};
+  events.forEach(e => typesOf(e).forEach(t => tCount[t] = (tCount[t] || 0) + 1));
+  const tList = Object.keys(tCount).sort((a, b) => ((ORDER.indexOf(a) + 1) || 99) - ((ORDER.indexOf(b) + 1) || 99) || a.localeCompare(b, 'nb'));
+  const picked = new Set((P.get('type') || '').split(',').filter(t => tCount[t]));
+  $('types').innerHTML = '<span class="tl">Type</span>' + tList.map(t =>
+    `<button class="tchip" data-type="${esc(t)}" aria-pressed="${picked.has(t)}">${esc(t)} <small>${tCount[t]}</small></button>`).join('') +
+    '<button class="tclear" id="tclear" hidden>Nullstill</button>';
+  const syncTypes = () => {
+    document.querySelectorAll('.tchip').forEach(b => b.setAttribute('aria-pressed', picked.has(b.dataset.type)));
+    $('tclear').hidden = !picked.size;
+    const u = new URL(location.href);
+    picked.size ? u.searchParams.set('type', [...picked].join(',')) : u.searchParams.delete('type');
+    history.replaceState(null, '', u);
+  };
+  document.querySelectorAll('.tchip').forEach(b => b.onclick = () => {
+    picked.has(b.dataset.type) ? picked.delete(b.dataset.type) : picked.add(b.dataset.type);
+    syncTypes(); shown = 60; render();
+  });
+  $('tclear').onclick = () => { picked.clear(); syncTypes(); shown = 60; render(); };
+  syncTypes();
+
   function matches(e) {
     const s = new Date(e.start);
     if (fOrg.value && e.organizer_id !== fOrg.value) return false;
     if (fReg.value && region(e) !== fReg.value) return false;
+    if (picked.size && !typesOf(e).some(t => picked.has(t))) return false;
     if (when === 'week' && s > week) return false;
     if (when === 'weekend') {
       const sat = new Date(now); sat.setDate(now.getDate() + ((6 - now.getDay() + 7) % 7)); sat.setHours(0, 0, 0, 0);
@@ -196,7 +232,7 @@
     }
     if (when === 'multi' && !isMulti(e)) return false;
     const term = q.value.trim().toLowerCase();
-    if (term && !(e.title + ' ' + orgName(e) + ' ' + (e.venue || '') + ' ' + (e.address || '') + ' ' + region(e) + ' ' + (e.category || '')).toLowerCase().includes(term)) return false;
+    if (term && !(e.title + ' ' + orgName(e) + ' ' + (e.venue || '') + ' ' + (e.address || '') + ' ' + region(e) + ' ' + (e.category || '') + ' ' + typesOf(e).join(' ')).toLowerCase().includes(term)) return false;
     return true;
   }
 
@@ -205,7 +241,7 @@
     let meta = e.all_day ? '' : 'kl. ' + fTime.format(s);
     if (isMulti(e)) meta = fShort.format(s) + ' – ' + fShort.format(en);
     const place = [e.venue, e.address].filter(Boolean).join(', ');
-    const tag = e.registration ? 'Påmelding' : (e.category || '');
+    const tag = typesOf(e).filter(t => t !== 'Annet').slice(0, 2).join(' · ') || (e.registration ? 'Påmelding' : '');
     return `<a class="ev" href="${esc(e.url)}" target="_blank" rel="noopener">
       <div class="d"><b>${s.getDate()}</b><span>${esc(fDay.format(s).replace('.', ''))}</span></div>
       <div class="t"><span class="o">${esc(orgName(e))}</span><h4>${esc(e.title)}</h4>
@@ -215,6 +251,7 @@
 
   function render() {
     const list = events.filter(matches);
+    lastList = list; drawMap();
     $('count').textContent = list.length === 1 ? '1 arrangement' : list.length + ' arrangementer';
     if (!list.length) { $('list').innerHTML = '<p class="empty">Ingen arrangementer passer søket. Prøv et annet ord eller fjern et filter.</p>'; $('more').hidden = true; return; }
     let html = '', month = '';
@@ -225,6 +262,64 @@
     });
     $('list').innerHTML = html + '</div></div>';
     $('more').hidden = list.length <= shown;
+  }
+
+  // Kart: antall per fylke i oversikten, hvert arrangement når man zoomer inn
+  let map, layer, lastList = [];
+  const DETAIL_ZOOM = 8;
+  const isToday = e => { const s = new Date(e.start), en = new Date(e.end || e.start); const t0 = new Date(now); t0.setHours(0, 0, 0, 0); const t1 = new Date(t0.getTime() + 864e5); return s < t1 && en >= t0; };
+  function drawMap() {
+    if (!map) return;
+    layer.clearLayers();
+    const pts = lastList.filter(e => e.geo);
+    $('map-note').textContent = pts.length ? `${pts.length} arrangementer på kartet · zoom inn for å se hvert enkelt` : 'Ingen arrangementer med sted passer filteret';
+    if (map.getZoom() < DETAIL_ZOOM) {
+      const by = {};
+      pts.forEach(e => { const k = e.geo[2] || 'Annet'; (by[k] = by[k] || []).push(e); });
+      Object.entries(by).forEach(([fylke, list]) => {
+        const lat = list.reduce((a, e) => a + e.geo[0], 0) / list.length, lon = list.reduce((a, e) => a + e.geo[1], 0) / list.length;
+        const size = Math.round(34 + Math.min(46, Math.sqrt(list.length) * 7));
+        const live = list.some(isToday);
+        const icon = L.divIcon({ className: '', iconSize: [size, size], html:
+          `<div class="pulse region${live ? ' today' : ''}" style="--s:${size}px"><i></i><i></i><b>${list.length}</b></div>` });
+        L.marker([lat, lon], { icon, title: `${fylke}: ${list.length} arrangementer`, keyboard: true })
+          .on('click', () => {
+            const b = L.latLngBounds(list.map(e => [e.geo[0], e.geo[1]])).pad(0.2);
+            map.flyTo(b.getCenter(), Math.min(11, Math.max(DETAIL_ZOOM, map.getBoundsZoom(b))), { duration: 0.8 });
+          })
+          .bindTooltip(`<b>${esc(fylke)}</b><br>${list.length} ${list.length === 1 ? 'arrangement' : 'arrangementer'}`, { direction: 'top', offset: [0, -size / 2] })
+          .addTo(layer);
+      });
+    } else {
+      const by = {};
+      pts.forEach(e => { const k = e.geo[0].toFixed(3) + ',' + e.geo[1].toFixed(3); (by[k] = by[k] || []).push(e); });
+      Object.values(by).forEach(list => {
+        list.sort((a, b) => a.start.localeCompare(b.start));
+        const live = list.some(isToday);
+        const icon = L.divIcon({ className: '', iconSize: [22, 22], html:
+          `<div class="pulse dot${live ? ' today' : ''}"><i></i><i></i>${list.length > 1 ? `<b>${list.length}</b>` : ''}</div>` });
+        const rows = list.slice(0, 8).map(e => {
+          const s = new Date(e.start);
+          return `<a href="${esc(e.url)}" target="_blank" rel="noopener"><span>${esc(fShort.format(s))}${e.all_day ? '' : ' kl. ' + esc(fTime.format(s))}</span><b>${esc(e.title)}</b><small>${esc(orgName(e))}</small></a>`;
+        }).join('');
+        const place = list[0].venue || (list[0].address || '').split(',')[0] || list[0].geo[2] || '';
+        L.marker([list[0].geo[0], list[0].geo[1]], { icon, title: list[0].title, keyboard: true })
+          .bindPopup(`<div class="mpop"><h4>${esc(place)}</h4>${rows}${list.length > 8 ? `<p>+ ${list.length - 8} til</p>` : ''}</div>`, { maxWidth: 300 })
+          .addTo(layer);
+      });
+    }
+  }
+  function initMap() {
+    if (typeof L === 'undefined') { $('kart').hidden = true; return; }
+    map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.5, minZoom: 4, maxZoom: 16 }).setView([64.2, 12.5], 4.5);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19 }).addTo(map);
+    layer = L.layerGroup().addTo(map);
+    let mode = map.getZoom() < DETAIL_ZOOM;
+    map.on('zoomend', () => { const m = map.getZoom() < DETAIL_ZOOM; if (m !== mode) { mode = m; drawMap(); } });
+    map.on('focus click', () => map.scrollWheelZoom.enable());
+    const pts = events.filter(e => e.geo).map(e => [e.geo[0], e.geo[1]]);
+    if (pts.length) map.fitBounds(L.latLngBounds(pts).pad(0.15), { maxZoom: 6 });
+    drawMap();
   }
   $('more').onclick = () => { shown += 60; render(); };
   document.querySelectorAll('.chip').forEach(c => c.onclick = () => {
@@ -243,6 +338,7 @@
     return `<a class="orgc reveal" href="arrangor.html?id=${encodeURIComponent(id)}"><small>${esc(o.region || 'Hele landet')}</small><b>${esc(o.name)}</b><span>${n} kommende arrangementer →</span></a>`;
   }).join('');
 
+  initMap();
   render();
 
   // Innfasing ved scrolling

@@ -17,6 +17,8 @@ from .adapters import ADAPTERS
 from .http import Http
 from .model import OSLO, Event
 from . import profile as profile_mod
+from .typer import classify
+from .geo import Geocoder, locate
 
 ROOT = Path(__file__).resolve().parent.parent
 DAYS_AHEAD = 400
@@ -99,6 +101,8 @@ def build(sources: list[dict], out: Path, filename: str, today: date, http, only
             continue
         try:
             found = ADAPTERS[src["adapter"]](src, http, today)
+            for e in found:
+                e.types = classify(e.title, e.category, e.description, src.get("types"))
             kept = [e.to_dict() for e in found if keep(e, today)]
             all_events += kept
             st = {"id": src["id"], "ok": True, "found": len(found), "upcoming": len(kept)}
@@ -117,6 +121,14 @@ def build(sources: list[dict], out: Path, filename: str, today: date, http, only
         if e["id"] not in seen:
             seen.add(e["id"])
             unique.append(e)
+
+    # Plassering på kartet
+    geo = Geocoder(out / "geo-cache.json")
+    by_id = {s["id"]: s for s in sources}
+    for e in unique:
+        hit = locate(e, by_id.get(e["organizer_id"], {}), geo)
+        e["geo"] = hit
+    geo.save()
 
     organizers = {}
     for s in sources:

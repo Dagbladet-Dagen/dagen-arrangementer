@@ -158,7 +158,7 @@ const BESTILL = 'bestill.html';
     let meta = e.all_day ? '' : 'kl. ' + fTime.format(s);
     if (isMulti(e)) meta = fShort.format(s) + ' – ' + fShort.format(en);
     const place = [e.venue, e.address].filter(Boolean).join(', ');
-    const tag = e.registration ? 'Påmelding' : (e.category || '');
+    const tag = (e.types || []).filter(t => t !== 'Annet').slice(0, 2).join(' · ') || (e.registration ? 'Påmelding' : (e.category || ''));
     return `<a class="ev" href="${esc(e.url)}" target="_blank" rel="noopener">
       <div class="d"><b>${s.getDate()}</b><span>${esc(fDay.format(s).replace('.', ''))}</span></div>
       <div class="t"><span class="o">${esc(org.name)}</span><h4>${esc(e.title)}</h4>

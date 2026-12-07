@@ -79,3 +79,14 @@ overstyrer.
 
 - Facebook-arrangementer. Meta gir ikke lenger tredjeparter tilgang til arrangementer fra sider.
 - Egen innlogging for arrangører. Moderering skjer i regnearket for enkeltarrangementer.
+
+## Arrangementstyper og kart
+
+- **Typer** (`importer/typer.py`): hvert arrangement får én eller flere typer (Møte, Gudstjeneste, Stevne, Retreat, Leir,
+  Konferanse, Konsert, Kurs, Reise, Barn og unge, Annet) ut fra tittel, kategori og beskrivelse. Ny type eller nye ord:
+  legg dem til i `TYPER`. `types: [Møte]` i `sources.yaml` gir en kilde en fast type. Kalendersiden har filter der man kan
+  velge flere typer (lenkbart: `?type=Stevne,Retreat`).
+- **Kart** (`importer/geo.py`): stedet slås opp i OpenStreetMap (Nominatim) fra adresse, stedsnavn, sted i tittelen
+  (`geo_title: true`) eller arrangørens faste sted (`location:`). `map: false` holder en kilde utenfor kartet (Plussreiser).
+  Oppslagene lagres i `docs/geo-cache.json`. Kartet bruker OpenStreetMap sine kartfliser; ved mye trafikk fra forsiden
+  av dagen.no bør vi bytte til en kommersiell kartleverandør, fordi OpenStreetMap bare tillater lett bruk.
