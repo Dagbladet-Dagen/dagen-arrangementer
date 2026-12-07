@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:51:05+01:00",
+ "generated_at": "2026-12-07T14:17:11+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -71,20 +71,20 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 34,
-   "upcoming": 34
+   "found": 33,
+   "upcoming": 33
   },
   {
    "id": "betlehem",
    "ok": true,
-   "found": 32,
-   "upcoming": 32
+   "found": 31,
+   "upcoming": 31
   },
   {
    "id": "hemsedal",
    "ok": true,
    "found": 18,
-   "upcoming": 18
+   "upcoming": 17
   },
   {
    "id": "norea",
@@ -106,82 +106,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "hemsedal",
-   "title": "Retreat 2026",
-   "start": "2026-12-03T00:00:00+01:00",
-   "url": "https://fjells.no/retreat-2026/",
-   "end": "2026-12-06T00:00:00+01:00",
-   "all_day": true,
-   "image": "https://fjells.no/wp-content/uploads/2023/09/thumbnail_priscilla-du-preez-jjMvkdunYt8-unsplash-1.jpg",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": "3290 kr",
-   "description": "Tid: 3.–6. desember 2026 Alder: 20+ Pris: 3290,- Student: 2890,- Hvile. Tid med Gud. Lytt til ditt eget hjerte. Koble av – for å koble på! Velkommen til Retreat Og Han sa til dem: “kom med meg til et ensomt sted hvor vi kan være alene, og hvil litt!” For det var så mange som kom og gikk at de ikke engang fikk tid til å spise. Markus 6,31 Trenger du en hvilepause fra hverdagen hvor du slipper å…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "hemsedal-fbc78bbb6b"
-  },
-  {
-   "organizer_id": "betlehem",
-   "title": "Gudstjeneste",
-   "start": "2026-12-06T11:00:00+01:00",
-   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-106",
-   "end": null,
-   "all_day": false,
-   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "betlehem-f4903eb810"
-  },
-  {
-   "organizer_id": "norea",
-   "title": "Helleland kirkestue",
-   "start": "2026-12-06T19:00:00+01:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8657701",
-   "end": "2026-12-06T21:00:00+01:00",
-   "all_day": false,
-   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "norea-1504b67527"
-  },
-  {
-   "organizer_id": "dni",
-   "title": "Israelsmisjonsmøte på Horneland bedehus",
-   "start": "2026-12-06T19:30:00+01:00",
-   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-pa-horneland-bedehus/",
-   "end": "2026-12-06T21:00:00+01:00",
-   "all_day": false,
-   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2024/08/Henry-Nygard.png",
-   "venue": "Horneland bedehus",
-   "address": "Hornelandsvegen 91, 5412, Stord",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Velkommen til Israelsmisjonsmøte på Horneland bedehus Søndag 06.12.2026, kl. 19.30 Tale/misjonsinfo: Henry Nygård",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "dni-fc9a04853d"
-  },
   {
    "organizer_id": "norea",
    "title": "Misjonssalen Sandnes",
@@ -1202,7 +1126,7 @@
    "category": null,
    "registration": false,
    "price": null,
-   "description": "Velkommnen til Israelsmisjonsmøte Nærbø bedehus Søndag 21.februar 2027 kl.19.00 Tale av Arne Berge Info fra misjonen Kollekt",
+   "description": "Velkommnen til Israelsmisjonsmøte Nærbø bedehus Søndag 21.februar 2027 kl.19.00 Tale av Arne Berge Sang av Marie Veggeland Info fra misjonen Kollekt",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -2102,6 +2026,25 @@
    "id": "plussreiser-ba045690d5"
   },
   {
+   "organizer_id": "norea",
+   "title": "Ogna bedehus",
+   "start": "2027-05-02T11:00:00+02:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8692245",
+   "end": "2027-05-02T12:30:00+02:00",
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "id": "norea-5c8a4350dc"
+  },
+  {
    "organizer_id": "dni",
    "title": "Israelsmisjonemøte på Sprangereid Bedehus",
    "start": "2027-05-02T19:00:00+02:00",
@@ -2266,7 +2209,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "USA: Nashville & Gatlinburg · Turteam: Aud og Johan Halsne, Kjell Nordbø og Sissel Stokset · Fulltegnet",
+   "description": "USA: Nashville & Gatlinburg · Turteam: Aud og Johan Halsne, Kjell Nordbø og Sissel Stokset · Få plasser igjen",
    "organizer_name": null,
    "region": null,
    "paid": false,
