@@ -1,6 +1,6 @@
 # Arrangører som hentes automatisk.
 # Ny arrangør: legg til en blokk med en adapter som passer kalenderen deres.
-# adapter: tribe | wp_posts_tid | webflow_list | norea | plussreiser | google_sheet
+# adapter: tribe | ical | squarespace | html_list | cornerstone | wp_posts_tid | webflow_list | norea | plussreiser | google_sheet
 # featured: true = arrangøren har Always on-avtale og vises i karusellen på dagen.no
 # description/image/logo: overstyrer det som hentes automatisk fra nettsiden (arrangørsiden)
 
@@ -163,3 +163,97 @@
   preview: true
   adapter: squarespace
   url: https://www.ywam.no/events
+
+- id: innvik
+  name: Innvik Fjordhotell
+  region: Vestland
+  website: https://www.innvikfjordhotell.no/
+  preview: true
+  adapter: html_list
+  url: https://www.innvikfjordhotell.no/kalender/
+  item: div.event
+  title: .event__title
+  date: .event__time
+
+- id: nms
+  name: Det Norske Misjonsselskap
+  region: Hele landet
+  website: https://nms.no/
+  preview: true
+  adapter: html_list
+  url: https://nms.no/kalender
+  item: a.blog7_item-link-copy
+  title: h3
+  date: .dato-wrapper
+  place: '[fs-cmsfilter-field=region]'
+
+- id: kvinnerinettverk
+  name: Kvinner i Nettverk
+  website: https://kvinnerinettverk.no/
+  preview: true
+  adapter: html_list
+  url: https://kvinnerinettverk.no/hva-skjer
+  item: div.event a.link
+  title: .title
+  date: time
+
+- id: mf
+  name: MF vitenskapelig høyskole
+  region: Oslo
+  website: https://mf.no/
+  preview: true
+  adapter: html_list
+  url: https://mf.no/arrangementer?upcoming=1
+  item: div.wp-block-mf-preview--event
+  title: h3
+  date: time
+  date_attr: datetime
+
+- id: modumbad
+  name: Modum Bad
+  region: Buskerud
+  website: https://www.modum-bad.no/
+  preview: true
+  adapter: html_list
+  url: https://www.modum-bad.no/arrangementsoversikt/
+  item: div.single-item
+  title: h3
+  date: .mini-event-time
+  place: .ticket-link
+
+- id: innkyrkja
+  name: INN-kyrkja, Lye
+  region: Rogaland
+  website: https://innkyrkja.no/
+  preview: true
+  adapter: html_list
+  url: https://innkyrkja.no/kalender
+  item: div.event a.link
+  title: .title
+  date: .text-container
+
+- id: ostrefrikirke
+  name: Den Evangelisk Lutherske Frikirke Oslo Østre
+  region: Oslo
+  website: https://ostrefrikirke.no/
+  preview: true
+  adapter: cornerstone
+  url: https://ostrefrikirke.no/kalender
+
+- id: delk
+  name: Det Evangelisk-Lutherske Kirkesamfunn
+  region: Hele landet
+  website: https://www.delk.no/
+  preview: true
+  adapter: html_list
+  url: https://www.delk.no/arrangementer/
+  item: .filter-result-item
+
+- id: imf
+  name: Indremisjonsforbundet
+  region: Hele landet
+  website: https://imf.no/
+  preview: true
+  adapter: html_list
+  url: https://imf.no/arrangement/
+  item: .wd-post
