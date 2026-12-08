@@ -11,6 +11,7 @@
 ],
 "bedehuskirken lyngdal": null,
 "betania kristiansand": null,
+"betania kristiansand, betania kristiansand": null,
 "betlehem, bergen": [
 60.3933,
 5.31643,
@@ -21,11 +22,23 @@
 6.07287,
 "Rogaland"
 ],
+"bjorliheimen": [
+62.25274,
+8.21579,
+"Innlandet"
+],
+"bjørgvin": [
+60.39431,
+5.32592,
+"Vestland"
+],
 "brentemogata 10,4790 lillesand": [
 58.25134,
 8.37895,
 "Agder"
 ],
+"brusdalsheimen": null,
+"brusdalsheimen, brusdalsheimen": null,
 "bruveien 248,4158 bru": [
 59.03645,
 5.65312,
@@ -41,10 +54,38 @@
 6.29461,
 "Rogaland"
 ],
+"bø i telemark": [
+59.41308,
+9.06648,
+"Telemark"
+],
+"centro sarepta": null,
+"centro sarepta, centro sarepta": null,
+"daugstad bedehus": null,
+"daugstad bedehus, daugstad bedehus": null,
+"digitalt": null,
+"digitalt dagskurs": null,
 "dronningens gate 36, 4608 kristiandsand": null,
+"eide bedehus": [
+62.19515,
+7.15546,
+"Møre og Romsdal"
+],
+"elim sandnes": null,
+"elim sandnes, elim sandnes": null,
 "enebakkveien 152, 0680 oslo": [
 59.89884,
 10.80234,
+"Oslo"
+],
+"falkeveien 19, 1555 son": [
+59.5067,
+10.68847,
+"Akershus"
+],
+"festsalen": [
+59.93037,
+10.76088,
 "Oslo"
 ],
 "flekkerøy bedehus": [
@@ -57,8 +98,12 @@
 5.63096,
 "Rogaland"
 ],
+"fredrikstad baptistkirken": null,
+"fredrikstad baptistkirken, fredrikstad baptistkirken": null,
 "frikstad bedehus": null,
 "frøyland og orstad kyrkje, 4355 klepp stasjon": null,
+"frøystad bedehus": null,
+"frøystad bedehus, frøystad bedehus": null,
 "førstseminar: høvåg bedehus": null,
 "førstseminar: kristiandsand frikirke": null,
 "førstseminar: nomeland bedehus": null,
@@ -78,6 +123,7 @@
 8.58091,
 "Agder"
 ],
+"hasle menighetssenter, varteig": null,
 "heigreveien 404, 4312 sandnes": [
 58.8312,
 5.65817,
@@ -93,10 +139,22 @@
 5.65145,
 "Rogaland"
 ],
+"hurdal (solhøy bedehus)": [
+60.47895,
+11.02206,
+"Akershus"
+],
+"innfjorden bedehuskapell": [
+62.49289,
+7.55987,
+"Møre og Romsdal"
+],
 "inspirasjonslørdag frøyland og orstad kyrkje": null,
 "israelsmisjonemøte på sprangereid bedehus": null,
 "israelsmisjonsmøte bjelland bedehus": null,
 "jubileumskonsert, betania kristiansand": null,
+"julekonsert evangeliekirken østerbo": null,
+"julekonsert evangeliekirken østerbo, julekonsert evangeliekirken østerbo": null,
 "karmøy": [
 59.23029,
 5.15361,
@@ -107,6 +165,26 @@
 11.0936,
 "Østfold"
 ],
+"kjosen bedehus": [
+59.15223,
+9.01758,
+"Telemark"
+],
+"klepp stasjon": [
+58.7723,
+5.67824,
+"Rogaland"
+],
+"klippen, nesjestranda": null,
+"konsmo bedehus": [
+58.28494,
+7.3586,
+"Agder"
+],
+"korsvoll menighetshus, oslo": null,
+"korsvoll menighetshus. tåsenveien 121, oslo": null,
+"kristi menighet kampen": null,
+"kristi menighet kampen, kristi menighet kampen": null,
 "kristiandsand frikirke, 4614 kristiansand": null,
 "kristiansand": [
 58.08563,
@@ -118,11 +196,47 @@
 8.09566,
 "Agder"
 ],
+"kristiansund bedehus": [
+63.02416,
+7.80454,
+"Møre og Romsdal"
+],
+"kvitsøy bedehus": [
+59.06554,
+5.4129,
+"Rogaland"
+],
+"larvik (baptistkirka) ryes gate 22": null,
+"larvik (baptistkirka) ryes gate 22, larvik (baptistkirka) ryes gate 22": null,
+"lp stiftelsen borås": null,
+"lp stiftelsen borås, lp stiftelsen borås": null,
+"lunde bedehus": [
+59.16389,
+10.92858,
+"Østfold"
+],
+"lura bedehus": null,
+"lura bedehus, lura bedehus": null,
+"mellebyveien 129, greåker, melleby grendehus": null,
+"mellebyveien 129, melleby grendehus": null,
 "misjonshuset, kristiansand": null,
+"misjonshuset, ryfoss": null,
 "misjonssalen sandnes": null,
 "misjonssalen, grimstad": null,
 "misjonssalen, oslo": null,
+"molde bedehus": [
+62.73797,
+7.1696,
+"Møre og Romsdal"
+],
 "myra,4985 vegårdshei": null,
+"målselv misjonskirke på andslimoen": null,
+"målselv misjonskirke på andslimoen, målselv misjonskirke på andslimoen": null,
+"møre": [
+62.84528,
+7.51819,
+"Møre og Romsdal"
+],
 "nordbygdveien 388,4560 vanse": [
 58.11449,
 6.63383,
@@ -136,24 +250,51 @@
 5.80969,
 "Rogaland"
 ],
+"olavskirken": [
+59.35588,
+5.2916,
+"Rogaland"
+],
 "orstadbakken 33, 4355 klepp stasjon": null,
 "oslo": [
 59.91333,
 10.73897,
 "Oslo"
 ],
+"pinsekirka mjøndalen": null,
+"pinsekirka mjøndalen, pinsekirka mjøndalen": null,
 "påskemåltid for hele familien østsida frikirke": null,
 "påskemåltid kristiandsand frikirke": null,
 "påskemåltid vegårdshei normisjon": null,
+"reme bedehus": [
+58.05134,
+7.19439,
+"Agder"
+],
+"rikardsbråtan 77. eidsvoll, gullverket": null,
+"råde i østfold": [
+59.35168,
+10.876,
+"Østfold"
+],
 "selevegen 365, 4354 voll": [
 58.81695,
 5.57112,
 "Rogaland"
 ],
+"sjøholt bedehus": null,
+"sjøholt bedehus, sjøholt bedehus": null,
+"solbukta, gresvik": null,
+"solbuktaveien 33, 1621, gresvik": null,
 "songe frikirke": [
 58.68539,
 9.00407,
 "Agder"
+],
+"spjelkavik bedehus": [
+62.46614,
+6.36189,
+"Møre og Romsdal"
 ],
 "sprangereid bedehus": null,
 "st olavs vei 10,5052 bergen": [
@@ -161,13 +302,44 @@
 5.35353,
 "Vestland"
 ],
+"stavanger": [
+58.96997,
+5.73181,
+"Rogaland"
+],
 "stavanger regionen": null,
+"stordal bedehus": null,
+"stordal bedehus, stordal bedehus": null,
 "søre ådlandsveg 7, 4270 åkrehamn": [
 59.24314,
 5.20131,
 "Rogaland"
 ],
+"sørlandskirken": null,
+"sørlandskirken, sørlandskirken": null,
+"søvik bedehus": [
+62.56229,
+6.27948,
+"Møre og Romsdal"
+],
+"tennfjord bedehus": null,
+"tennfjord bedehus, tennfjord bedehus": null,
 "tolbodgata 64,4614 kristiansand": null,
+"tonstadli": [
+58.66645,
+6.72768,
+"Agder"
+],
+"torvikbukt bedehus": [
+62.94311,
+7.85978,
+"Møre og Romsdal"
+],
+"trøndelag": [
+63.87759,
+10.19505,
+"Trøndelag"
+],
 "vea bedehus, karmøy": null,
 "vegårdshei normisjon, 4985 vegårdshei": null,
 "venneslavegen 235,4708 vennesla": [
@@ -175,17 +347,37 @@
 7.96798,
 "Agder"
 ],
+"vikersund": [
+59.96609,
+9.99487,
+"Buskerud"
+],
 "vikeså misjonshus": null,
+"villa competencia": null,
+"volda bedehus": [
+62.15768,
+5.94799,
+"Møre og Romsdal"
+],
 "vågen bedehusforsamling": null,
 "vålandsvegen 2,4365 nærbø": [
 58.66795,
 5.64981,
 "Rogaland"
 ],
+"ågotnes bedehus": null,
+"ågotnes bedehus, ågotnes bedehus": null,
 "åraksbø, 4745 bygland": [
 58.92045,
 7.74414,
 "Agder"
 ],
-"årsmøte i stavanger regionen": null
+"årsmøte i stavanger regionen": null,
+"ørsta bedehus": null,
+"ørsta bedehus, ørsta bedehus": null,
+"øst": [
+59.91697,
+10.80632,
+"Oslo"
+]
 }

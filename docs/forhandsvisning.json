@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T14:31:46+01:00",
+ "generated_at": "2026-12-08T07:58:41+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -324,8 +324,8 @@
   {
    "id": "sarepta",
    "ok": true,
-   "found": 233,
-   "upcoming": 233
+   "found": 236,
+   "upcoming": 236
   },
   {
    "id": "bjorliheimen",
@@ -378,8 +378,8 @@
   {
    "id": "nms",
    "ok": true,
-   "found": 45,
-   "upcoming": 45
+   "found": 44,
+   "upcoming": 44
   },
   {
    "id": "kvinnerinettverk",
@@ -402,8 +402,8 @@
   {
    "id": "innkyrkja",
    "ok": true,
-   "found": 3,
-   "upcoming": 3
+   "found": 2,
+   "upcoming": 2
   },
   {
    "id": "ostrefrikirke",
@@ -442,45 +442,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8b45ad2148"
-  },
-  {
-   "organizer_id": "nms",
-   "title": "NMS Forum : Japan - små forhold i et folkerikt land",
-   "start": "2026-12-07T00:00:00+01:00",
-   "url": "https://nms.no/arrangement/nms-forum-i-kampen-kirke",
-   "end": null,
-   "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6a045b48b1b452a162a6f88f_NMS%20Forum.avif",
-   "venue": "Stavanger",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "nms-83e5c85cd6"
-  },
-  {
-   "organizer_id": "innkyrkja",
-   "title": "Bønn og lovsang",
-   "start": "2026-12-07T19:00:00+01:00",
-   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8647237",
-   "end": null,
-   "all_day": false,
-   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "innkyrkja-2b91c4df45"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-8b45ad2148",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -499,7 +465,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-ef1177d28e"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-ef1177d28e",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -518,7 +492,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-1bf1b29ea4"
+   "types": [
+    "Møte"
+   ],
+   "id": "modumbad-1bf1b29ea4",
+   "geo": [
+    59.35588,
+    5.2916,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -537,7 +519,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-9aa3c7b68d"
+   "types": [
+    "Møte"
+   ],
+   "id": "ostrefrikirke-9aa3c7b68d",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -556,7 +542,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6b1e2b63be"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6b1e2b63be",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -575,7 +565,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-116c531244"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-116c531244",
+   "geo": [
+    62.94311,
+    7.85978,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "imf-sunnmore",
@@ -594,7 +592,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "imf-sunnmore-9c0acba893"
+   "types": [
+    "Møte",
+    "Barn og unge"
+   ],
+   "id": "imf-sunnmore-9c0acba893",
+   "geo": [
+    62.46614,
+    6.36189,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -613,7 +620,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-fcfd5aa29a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-fcfd5aa29a",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -632,7 +643,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-cd2384a577"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-cd2384a577",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -651,7 +666,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-cd722f7f5b"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-cd722f7f5b",
+   "geo": null
   },
   {
    "organizer_id": "modumbad",
@@ -670,7 +689,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-5e52ca24c8"
+   "types": [
+    "Møte"
+   ],
+   "id": "modumbad-5e52ca24c8",
+   "geo": [
+    59.93037,
+    10.76088,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -689,7 +716,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-2a9dd37a65"
+   "types": [
+    "Annet"
+   ],
+   "id": "modumbad-2a9dd37a65",
+   "geo": null
   },
   {
    "organizer_id": "modumbad",
@@ -708,7 +739,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-d775a50d2f"
+   "types": [
+    "Annet"
+   ],
+   "id": "modumbad-d775a50d2f",
+   "geo": null
   },
   {
    "organizer_id": "modumbad",
@@ -727,7 +762,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-983935ed80"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "modumbad-983935ed80",
+   "geo": [
+    59.35588,
+    5.2916,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -746,7 +789,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-13f2842212"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-13f2842212",
+   "geo": null
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -765,7 +812,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-b0b8e86d9e"
+   "types": [
+    "Møte"
+   ],
+   "id": "ostrefrikirke-b0b8e86d9e",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -784,7 +835,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-b71ca28097"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-b71ca28097",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -803,7 +858,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6c2743d8d5"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6c2743d8d5",
+   "geo": [
+    58.05134,
+    7.19439,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -822,7 +885,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1ce277cbb6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-1ce277cbb6",
+   "geo": [
+    58.05134,
+    7.19439,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -841,7 +912,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e4ef27eb71"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e4ef27eb71",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -860,7 +939,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-5a61137a43"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-5a61137a43",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -879,7 +962,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a4e97b9233"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a4e97b9233",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -898,7 +989,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-14a6908361"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-14a6908361",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -917,7 +1012,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-f7ab812ef8"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-f7ab812ef8",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -936,7 +1035,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ac644402c8"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ac644402c8",
+   "geo": [
+    60.47895,
+    11.02206,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "innkyrkja",
@@ -955,7 +1062,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "innkyrkja-41feb62371"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-41feb62371",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -974,7 +1085,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1ace0b67c7"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-1ace0b67c7",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -993,7 +1112,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-972069521d"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-972069521d",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1012,7 +1135,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1f344a8d67"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-1f344a8d67",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1031,7 +1158,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-068adb00e6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-068adb00e6",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -1050,7 +1181,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-06d69c8a57"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-06d69c8a57",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "normisjon",
@@ -1069,7 +1208,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-42d19e9351"
+   "types": [
+    "Kurs"
+   ],
+   "id": "normisjon-42d19e9351",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1088,7 +1231,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-339fa8dff8"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-339fa8dff8",
+   "geo": [
+    59.35168,
+    10.876,
+    "Østfold"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -1107,7 +1258,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-47a99d21e0"
+   "types": [
+    "Møte"
+   ],
+   "id": "modumbad-47a99d21e0",
+   "geo": [
+    59.35588,
+    5.2916,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1126,7 +1285,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-459a846fbc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-459a846fbc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1145,7 +1308,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ebf9127c8f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ebf9127c8f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1164,7 +1331,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6e39e49ff2"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6e39e49ff2",
+   "geo": [
+    59.16389,
+    10.92858,
+    "Østfold"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -1183,7 +1358,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-5c01e1ece3"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-5c01e1ece3",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -1202,7 +1381,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-2fe25dcb93"
+   "types": [
+    "Konsert"
+   ],
+   "id": "evangeliesenteret-2fe25dcb93",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1221,7 +1404,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9c1fa78849"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9c1fa78849",
+   "geo": [
+    59.41308,
+    9.06648,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -1240,7 +1431,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-4585340dd2"
+   "types": [
+    "Annet"
+   ],
+   "id": "solbukta-4585340dd2",
+   "geo": null
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -1259,7 +1454,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-01ffadabea"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-01ffadabea",
+   "geo": null
   },
   {
    "organizer_id": "innkyrkja",
@@ -1278,7 +1477,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "innkyrkja-c3b90fa0e4"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-c3b90fa0e4",
+   "geo": null
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -1297,7 +1500,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-1ea5325fc7"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-1ea5325fc7",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -1316,7 +1523,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-1bb6479ab2"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-1bb6479ab2",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -1335,7 +1550,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-071121b59f"
+   "types": [
+    "Leir"
+   ],
+   "id": "solbukta-071121b59f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1354,7 +1573,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a97e5014fa"
+   "types": [
+    "Leir"
+   ],
+   "id": "sarepta-a97e5014fa",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -1373,7 +1600,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-39bda7858b"
+   "types": [
+    "Leir"
+   ],
+   "id": "bjorliheimen-39bda7858b",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sandom",
@@ -1392,7 +1627,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-e9db892f7c"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-e9db892f7c",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -1411,7 +1650,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-d6e98cfb6f"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-d6e98cfb6f",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1430,7 +1677,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-4324b87fbe"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-4324b87fbe",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1449,7 +1704,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-c83fd72326"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-c83fd72326",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1468,7 +1731,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-d4a4f956de"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-d4a4f956de",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1487,7 +1758,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-67162a13f0"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "nms-67162a13f0",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "ostrefrikirke",
@@ -1506,7 +1785,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "ostrefrikirke-5268ddc942"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-5268ddc942",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1525,7 +1808,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2c57a22217"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-2c57a22217",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -1544,7 +1835,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-c1cf3f02c8"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-c1cf3f02c8",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1563,7 +1862,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-2a0e8b052e"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-2a0e8b052e",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1582,7 +1889,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-8a6e9e4ed1"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-8a6e9e4ed1",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1601,7 +1916,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-030e535ad6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-030e535ad6",
+   "geo": [
+    59.06554,
+    5.4129,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -1620,7 +1943,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-02c4b83b29"
+   "types": [
+    "Annet"
+   ],
+   "id": "modumbad-02c4b83b29",
+   "geo": [
+    59.35588,
+    5.2916,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "mf",
@@ -1639,7 +1970,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "mf-4be9ac8503"
+   "types": [
+    "Kurs"
+   ],
+   "id": "mf-4be9ac8503",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1658,7 +1993,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ce674a61f9"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ce674a61f9",
+   "geo": [
+    59.06554,
+    5.4129,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -1677,7 +2020,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-6139b947bf"
+   "types": [
+    "Møte",
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-6139b947bf",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -1696,7 +2048,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-be9793a66b"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-be9793a66b",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1715,7 +2075,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-82b212ef66"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-82b212ef66",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -1734,7 +2102,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-7eeac98a05"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-7eeac98a05",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1753,7 +2129,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-94e5436016"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-94e5436016",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1772,7 +2156,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6d0611c3e5"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6d0611c3e5",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -1791,7 +2179,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-f32df29eb7"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-f32df29eb7",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1810,7 +2202,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9e1c21f651"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9e1c21f651",
+   "geo": [
+    59.35168,
+    10.876,
+    "Østfold"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -1829,7 +2229,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ea24d3ebff"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ea24d3ebff",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1848,7 +2252,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-190b19fb79"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-190b19fb79",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1867,7 +2275,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3b2003d4fe"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3b2003d4fe",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1886,7 +2298,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2a17f029c8"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2a17f029c8",
+   "geo": null
   },
   {
    "organizer_id": "modumbad",
@@ -1905,7 +2321,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-915b1e4c69"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "modumbad-915b1e4c69",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1924,7 +2344,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-36d0c3822f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-36d0c3822f",
+   "geo": null
   },
   {
    "organizer_id": "mf",
@@ -1943,7 +2367,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "mf-e9f7b0f5a6"
+   "types": [
+    "Kurs"
+   ],
+   "id": "mf-e9f7b0f5a6",
+   "geo": null
   },
   {
    "organizer_id": "imf-sunnmore",
@@ -1962,7 +2390,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "imf-sunnmore-701b772d00"
+   "types": [
+    "Møte"
+   ],
+   "id": "imf-sunnmore-701b772d00",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1981,7 +2413,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6cd112e474"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6cd112e474",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -2000,7 +2436,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-7c2a75a86b"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-7c2a75a86b",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2019,7 +2459,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-aa7ce97a41"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-aa7ce97a41",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2038,7 +2482,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-589558d8b7"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-589558d8b7",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -2057,7 +2509,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-677fe8f6ed"
+   "types": [
+    "Kurs"
+   ],
+   "id": "bjorliheimen-677fe8f6ed",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -2076,7 +2536,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-0472087e33"
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "nms-0472087e33",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2095,7 +2563,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-db8cb05bdc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-db8cb05bdc",
+   "geo": [
+    62.19515,
+    7.15546,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -2114,7 +2590,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-3a103f2dc4"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-3a103f2dc4",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -2133,7 +2613,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-aa4b73ed07"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-aa4b73ed07",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2152,7 +2636,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0d7e6b236d"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-0d7e6b236d",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2171,7 +2659,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-99c9df4e59"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-99c9df4e59",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -2190,7 +2686,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-ba5d774b22"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-ba5d774b22",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2209,7 +2713,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b0edba79d1"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-b0edba79d1",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2228,7 +2736,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-5cdeab3ea6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-5cdeab3ea6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2247,7 +2759,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a05c6808f0"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-a05c6808f0",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2266,7 +2782,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-253524b96f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-253524b96f",
+   "geo": [
+    63.02416,
+    7.80454,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2285,7 +2809,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a73e770749"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-a73e770749",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2304,7 +2832,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-189627007b"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-189627007b",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2323,7 +2855,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-16f6865773"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-16f6865773",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2342,7 +2878,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3d1dec626d"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-3d1dec626d",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2361,7 +2901,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-058a110cff"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-058a110cff",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2380,7 +2924,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8665040fc8"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-8665040fc8",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2399,7 +2947,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d3eb45dcd0"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-d3eb45dcd0",
+   "geo": null
   },
   {
    "organizer_id": "imf",
@@ -2418,7 +2970,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "imf-63c55e4ae6"
+   "types": [
+    "Annet"
+   ],
+   "id": "imf-63c55e4ae6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2437,7 +2993,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d2a1c54cf7"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-d2a1c54cf7",
+   "geo": null
   },
   {
    "organizer_id": "modumbad",
@@ -2456,7 +3016,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-7ceb881471"
+   "types": [
+    "Kurs"
+   ],
+   "id": "modumbad-7ceb881471",
+   "geo": [
+    59.96609,
+    9.99487,
+    "Buskerud"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -2475,7 +3043,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-3274b9a057"
+   "types": [
+    "Leir"
+   ],
+   "id": "solbukta-3274b9a057",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -2494,7 +3066,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-0459710a50"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-0459710a50",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -2513,7 +3093,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-92d56504a9"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-92d56504a9",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2532,7 +3116,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ac2608a849"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ac2608a849",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2551,7 +3139,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1e842bd6bf"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-1e842bd6bf",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -2570,7 +3166,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-3dbf820d50"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-3dbf820d50",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -2589,7 +3193,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-bd23a42ae2"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-bd23a42ae2",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -2608,7 +3220,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "modumbad-c8b772e4c9"
+   "types": [
+    "Annet"
+   ],
+   "id": "modumbad-c8b772e4c9",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2627,7 +3243,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d528391996"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-d528391996",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2646,7 +3266,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0f179b346d"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-0f179b346d",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -2665,7 +3289,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-7c57ee6cd5"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-7c57ee6cd5",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -2684,7 +3316,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-5cf7083aff"
+   "types": [
+    "Møte",
+    "Konsert"
+   ],
+   "id": "solbukta-5cf7083aff",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2703,7 +3340,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-826227e28c"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-826227e28c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2722,7 +3363,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-42dc4345eb"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-42dc4345eb",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2741,7 +3386,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c39455460e"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-c39455460e",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -2760,7 +3409,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-19bc90907e"
+   "types": [
+    "Møte",
+    "Konsert"
+   ],
+   "id": "solbukta-19bc90907e",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2779,7 +3433,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-370c3a8c25"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-370c3a8c25",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2798,7 +3456,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3d56d42f61"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-3d56d42f61",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2817,7 +3479,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-fe38be1473"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-fe38be1473",
+   "geo": [
+    62.56229,
+    6.27948,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2836,7 +3506,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7f1c3044ea"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-7f1c3044ea",
+   "geo": [
+    58.66645,
+    6.72768,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -2855,7 +3533,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-d7e6fbc6aa"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-d7e6fbc6aa",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -2874,7 +3560,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-b8269dbebb"
+   "types": [
+    "Retreat",
+    "Barn og unge"
+   ],
+   "id": "peterstiftelsen-b8269dbebb",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2893,7 +3588,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2f333f5791"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2f333f5791",
+   "geo": [
+    58.28494,
+    7.3586,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -2912,7 +3615,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-92c1719193"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-92c1719193",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2931,7 +3642,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d24b63bf62"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-d24b63bf62",
+   "geo": [
+    58.28494,
+    7.3586,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2950,7 +3669,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-be655bb5b8"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-be655bb5b8",
+   "geo": [
+    58.28494,
+    7.3586,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2969,7 +3696,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8675d3b849"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8675d3b849",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -2988,7 +3723,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-d80d292a12"
+   "types": [
+    "Møte"
+   ],
+   "id": "bjorliheimen-d80d292a12",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3007,7 +3750,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2eb77062cd"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2eb77062cd",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3026,7 +3777,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-fb8770b456"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-fb8770b456",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3045,7 +3800,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ca73b7cb37"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-ca73b7cb37",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3064,7 +3827,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-4ef63599d6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-4ef63599d6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3083,7 +3850,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9747509014"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-9747509014",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3102,7 +3877,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-90d202642f"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-90d202642f",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3121,7 +3904,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-85d90c1f13"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-85d90c1f13",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -3140,7 +3931,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-a1f2cadb7a"
+   "types": [
+    "Konsert"
+   ],
+   "id": "solbukta-a1f2cadb7a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3159,7 +3954,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b3ade8e65c"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-b3ade8e65c",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3178,7 +3981,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2fd32b6aed"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-2fd32b6aed",
+   "geo": [
+    62.73797,
+    7.1696,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -3197,7 +4008,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-5b79183ef1"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-5b79183ef1",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3216,7 +4035,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7b3bfeede6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-7b3bfeede6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3235,7 +4058,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c89a5f317f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c89a5f317f",
+   "geo": [
+    58.7723,
+    5.67824,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -3254,7 +4085,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-6ee070d109"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-6ee070d109",
+   "geo": [
+    63.87759,
+    10.19505,
+    "Trøndelag"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3273,7 +4112,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-107fe43f82"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-107fe43f82",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3292,7 +4135,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-37dc73fc4c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-37dc73fc4c",
+   "geo": [
+    58.7723,
+    5.67824,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -3311,7 +4162,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-384b78372c"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-384b78372c",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3330,7 +4189,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e2e437fa6e"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e2e437fa6e",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -3349,7 +4212,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-64f00a517a"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-64f00a517a",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -3368,7 +4239,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-ea4b6b2d55"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-ea4b6b2d55",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3387,7 +4266,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d5cc8a7eb4"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-d5cc8a7eb4",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3406,7 +4289,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8f301c821a"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-8f301c821a",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -3425,7 +4316,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-6aad2e434c"
+   "types": [
+    "Kurs"
+   ],
+   "id": "bjorliheimen-6aad2e434c",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3444,7 +4343,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-35a319df5a"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-35a319df5a",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3463,7 +4370,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-80a05d5432"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-80a05d5432",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3482,7 +4397,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6e7a9e3d9f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6e7a9e3d9f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3501,7 +4420,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2dd396e229"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-2dd396e229",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3520,7 +4447,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c16c6280e7"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c16c6280e7",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3539,7 +4474,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3b4cabe42b"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-3b4cabe42b",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3558,7 +4501,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6dedeb9d62"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6dedeb9d62",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3577,7 +4524,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f32df024c6"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-f32df024c6",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3596,7 +4551,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e10f9db3f4"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e10f9db3f4",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3615,7 +4578,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-4aea528c65"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-4aea528c65",
+   "geo": [
+    62.49289,
+    7.55987,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3634,7 +4605,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2d8e806b6a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2d8e806b6a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3653,7 +4628,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a4e861d719"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a4e861d719",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3672,7 +4651,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2799eff306"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2799eff306",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3691,7 +4678,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f80ac3dd35"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-f80ac3dd35",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3710,7 +4701,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-de32999448"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-de32999448",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3729,7 +4728,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2c7b437d46"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2c7b437d46",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3748,7 +4751,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-42b92f7fd0"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-42b92f7fd0",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -3767,7 +4778,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-475327c2bc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-475327c2bc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3786,7 +4801,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f90d715161"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-f90d715161",
+   "geo": [
+    59.15223,
+    9.01758,
+    "Telemark"
+   ]
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -3805,7 +4828,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-a75d251ece"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-a75d251ece",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3824,7 +4851,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7cf276f23b"
+   "types": [
+    "Reise"
+   ],
+   "id": "sarepta-7cf276f23b",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -3843,7 +4878,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-86d2b1424e"
+   "types": [
+    "Reise"
+   ],
+   "id": "bjorliheimen-86d2b1424e",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "solbukta",
@@ -3862,7 +4905,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-ccb87a2df0"
+   "types": [
+    "Møte",
+    "Konsert"
+   ],
+   "id": "solbukta-ccb87a2df0",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3881,7 +4929,34 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e6e26c8305"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e6e26c8305",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-02-17T00:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-02-17T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Gilja bedehus",
+   "address": "Gilja bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-fb8103c8e6",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -3900,7 +4975,38 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-443034c8b0"
+   "types": [
+    "Konferanse"
+   ],
+   "id": "nms-443034c8b0",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-02-18T00:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-02-18T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-fa420aed4a",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -3919,7 +5025,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-db67e0f242"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-db67e0f242",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3938,7 +5048,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2e8b75b394"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2e8b75b394",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3957,7 +5071,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-48b6df7bfc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-48b6df7bfc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3976,7 +5094,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1efa4e5b18"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-1efa4e5b18",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -3995,7 +5121,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-3fb126af9d"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-3fb126af9d",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -4014,7 +5148,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-9e62a8e49c"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "nms-9e62a8e49c",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4033,7 +5176,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-5378112f82"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-5378112f82",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4052,7 +5199,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3a1c63b636"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-3a1c63b636",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -4071,7 +5226,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-9337b3edbc"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-9337b3edbc",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4090,7 +5253,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-cc27d366c8"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-cc27d366c8",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4109,7 +5280,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-4aee8e5987"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-4aee8e5987",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4128,7 +5303,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b7ca1aa06f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-b7ca1aa06f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4147,7 +5326,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3ea2cfbd67"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3ea2cfbd67",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4166,7 +5349,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-151ec137d7"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-151ec137d7",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4185,7 +5376,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f39c06fae9"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-f39c06fae9",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4204,7 +5399,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-318d1f643b"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-318d1f643b",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4223,7 +5422,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8471261edc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8471261edc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4242,7 +5445,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c6abb2750e"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c6abb2750e",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4261,7 +5468,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-5d9074bd96"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-5d9074bd96",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4280,7 +5491,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e823ef3eca"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e823ef3eca",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4299,7 +5514,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-533b4db3e7"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-533b4db3e7",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4318,7 +5541,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a43c72432f"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a43c72432f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4337,7 +5564,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-09b9cbc13c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-09b9cbc13c",
+   "geo": [
+    63.02416,
+    7.80454,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -4356,7 +5591,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-bb1191203d"
+   "types": [
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-bb1191203d",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4375,7 +5618,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e9eb8b6bd3"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e9eb8b6bd3",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4394,7 +5641,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f1113046ca"
+   "types": [
+    "Leir"
+   ],
+   "id": "sarepta-f1113046ca",
+   "geo": null
   },
   {
    "organizer_id": "bjorliheimen",
@@ -4413,7 +5664,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-0de0ed3976"
+   "types": [
+    "Kurs"
+   ],
+   "id": "bjorliheimen-0de0ed3976",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4432,7 +5691,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-dbcd02c65a"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-dbcd02c65a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4451,7 +5714,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d669fc09b7"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-d669fc09b7",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -4470,7 +5737,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-ff2b04d0ee"
+   "types": [
+    "Konsert"
+   ],
+   "id": "solbukta-ff2b04d0ee",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4489,7 +5760,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6307426aec"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-6307426aec",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4508,7 +5783,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2a86f5b2f3"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-2a86f5b2f3",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4527,7 +5806,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3a7d203585"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-3a7d203585",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -4546,7 +5829,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-a5932e7e08"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-a5932e7e08",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4565,7 +5852,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-abb20e79cc"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-abb20e79cc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4584,7 +5875,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7ff004cbb9"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-7ff004cbb9",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4603,7 +5898,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9f2641d49b"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9f2641d49b",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4622,7 +5921,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-7bf7fa4f52"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-7bf7fa4f52",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "delk",
@@ -4641,7 +5948,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "delk-2a8c6e74da"
+   "types": [
+    "Møte"
+   ],
+   "id": "delk-2a8c6e74da",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4660,7 +5971,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a5125cb2ed"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a5125cb2ed",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4679,7 +5994,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b439393403"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-b439393403",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4698,7 +6017,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-303afcdbce"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-303afcdbce",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4717,7 +6044,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-426ff6d3ea"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-426ff6d3ea",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -4736,7 +6067,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-dcfbd13e7c"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-dcfbd13e7c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4755,7 +6090,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-40af628da6"
+   "types": [
+    "Kurs"
+   ],
+   "id": "sarepta-40af628da6",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -4774,7 +6117,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-8d704d430c"
+   "types": [
+    "Kurs"
+   ],
+   "id": "bjorliheimen-8d704d430c",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4793,7 +6144,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-39f4f20264"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-39f4f20264",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4812,7 +6168,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9e73a0f8bc"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-9e73a0f8bc",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4831,7 +6192,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8088499381"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-8088499381",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4850,7 +6216,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-2b6cae9157"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-2b6cae9157",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -4869,7 +6240,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-8e565dff3d"
+   "types": [
+    "Møte",
+    "Stevne"
+   ],
+   "id": "nms-8e565dff3d",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -4888,7 +6268,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3eb7dbb235"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-3eb7dbb235",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4907,7 +6292,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8436bfdbf8"
+   "types": [
+    "Møte",
+    "Kurs"
+   ],
+   "id": "sarepta-8436bfdbf8",
+   "geo": null
   },
   {
    "organizer_id": "normisjon",
@@ -4926,7 +6316,13 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-117827aed8"
+   "types": [
+    "Møte",
+    "Reise",
+    "Barn og unge"
+   ],
+   "id": "normisjon-117827aed8",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4945,7 +6341,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ff533ba36a"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "sarepta-ff533ba36a",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -4964,7 +6369,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-c37ba8f8f8"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "bjorliheimen-c37ba8f8f8",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -4983,7 +6397,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-1ad5e67f15"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "nms-1ad5e67f15",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -5002,7 +6424,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-65fbbc8273"
+   "types": [
+    "Leir"
+   ],
+   "id": "sarepta-65fbbc8273",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5021,7 +6447,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-27c0992445"
+   "types": [
+    "Leir"
+   ],
+   "id": "sarepta-27c0992445",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -5040,7 +6474,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-b63d580b49"
+   "types": [
+    "Leir"
+   ],
+   "id": "bjorliheimen-b63d580b49",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5059,7 +6501,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-e3bba50284"
+   "types": [
+    "Møte"
+   ],
+   "id": "evangeliesenteret-e3bba50284",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -5078,7 +6524,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-a9d3f392b9"
+   "types": [
+    "Konsert"
+   ],
+   "id": "solbukta-a9d3f392b9",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5097,7 +6547,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7b31a59559"
+   "types": [
+    "Konsert"
+   ],
+   "id": "sarepta-7b31a59559",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5116,7 +6570,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-0b55cfc8e5"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-0b55cfc8e5",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5135,7 +6593,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-a201f90389"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-a201f90389",
+   "geo": null
   },
   {
    "organizer_id": "kvinnerinettverk",
@@ -5154,7 +6616,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "kvinnerinettverk-8c1beb07b3"
+   "types": [
+    "Reise"
+   ],
+   "id": "kvinnerinettverk-8c1beb07b3",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5173,7 +6639,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-69cac17cf4"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-69cac17cf4",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5192,7 +6662,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-de698b352a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-de698b352a",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5211,7 +6685,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-29745e6afc"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-29745e6afc",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -5230,7 +6708,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-c06843bb2e"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "evangeliesenteret-c06843bb2e",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5249,26 +6731,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8fa9294543"
-  },
-  {
-   "organizer_id": "peterstiftelsen",
-   "title": "30-dagers ignatiansk retreat (10 dager x 3) over 3 år",
-   "start": "2027-04-05T00:00:00+02:00",
-   "url": "https://peterstiftelsen.no/event/30-dagers-ignatiansk-retreat-ved-nok-pameldinger/",
-   "end": "2027-04-16T23:59:59+02:00",
-   "all_day": true,
-   "image": "https://peterstiftelsen.no/wp-content/uploads/2022/06/FB_IMG_1650661267078.jpg",
-   "venue": "Sted: Solåsen Pilegrimsgård",
-   "address": "Falkeveien 19, 1555 SON",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Dette er første del av 30- dagers ignatiansk retreat som i bolker på 10 dager strekker seg over 3 år slik: 2027: 05.-16.04 2028: 24.04-05.05 2029: 09.-20.04 INNHOLD De ignatianske exerzitier, også kalt Åndelige øvelser, har 4 aktører: 1. Ignatius av Loyola, som har utarbeidet øvelsene 2. Veilederen som fortolker og formidler øvelsene gjennom en daglig samtale 3. Pilegrimen (deltakeren) som…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "id": "peterstiftelsen-66f92b5ea9"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8fa9294543",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5287,7 +6754,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-066e8f9b41"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-066e8f9b41",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5306,7 +6777,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-978ce7fef4"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-978ce7fef4",
+   "geo": [
+    62.15768,
+    5.94799,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -5325,7 +6804,38 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3c87a5143e"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3c87a5143e",
+   "geo": null
+  },
+  {
+   "organizer_id": "peterstiftelsen",
+   "title": "30-dagers ignatiansk retreat (10 dager x 3) over 3 år",
+   "start": "2027-04-05T15:00:00+02:00",
+   "url": "https://peterstiftelsen.no/event/30-dagers-ignatiansk-retreat-ved-nok-pameldinger/",
+   "end": "2027-04-16T10:00:00+02:00",
+   "all_day": false,
+   "image": "https://peterstiftelsen.no/wp-content/uploads/2022/06/FB_IMG_1650661267078.jpg",
+   "venue": "Sted: Solåsen Pilegrimsgård",
+   "address": "Falkeveien 19, 1555 SON",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Dette er første del av 30-dagers ignatiansk retreat som i bolker på 10 dager strekker seg over tre år slik: 2027: 05. april kl. 15.00 til 16. april kl. 10.00 2028: 24. april kl. 15.00 tol 5. mai kl. 10.00 2029: 09. april kl. 15.00 til 20. april kl. 10.00 INNHOLD – DE ÅNDELIGE ØVELSENE De ignatianske exerzitier, også kalt Åndelige øvelser, har 4 aktører: 1. Ignatius av Loyola, som har utarbeidet…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-9baebd7c15",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -5344,7 +6854,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-83a0198987"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-83a0198987",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5363,7 +6877,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-bbde0a8b2a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-bbde0a8b2a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5382,7 +6900,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3688673a5c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3688673a5c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5401,7 +6923,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-66172d2ca9"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-66172d2ca9",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5420,7 +6946,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a3535454a4"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a3535454a4",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5439,7 +6969,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-13711fb80a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-13711fb80a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5458,7 +6992,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9026995727"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9026995727",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5477,7 +7015,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e20e740b93"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-e20e740b93",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5496,7 +7038,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-141462da66"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-141462da66",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5515,7 +7061,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a6c556259f"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-a6c556259f",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -5534,7 +7084,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-a26af5b213"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-a26af5b213",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5553,7 +7107,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-4145de4a6b"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-4145de4a6b",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5572,7 +7130,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-11f31f2833"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-11f31f2833",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -5591,7 +7153,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-e552a7275e"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-e552a7275e",
+   "geo": [
+    63.87759,
+    10.19505,
+    "Trøndelag"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -5610,7 +7180,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c6e44887e6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c6e44887e6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5629,7 +7203,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a7cf5aef53"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a7cf5aef53",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5648,7 +7226,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d04345d7e6"
+   "types": [
+    "Konsert"
+   ],
+   "id": "sarepta-d04345d7e6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5667,7 +7249,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3efe498e40"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3efe498e40",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5686,7 +7272,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0e5a3f8437"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-0e5a3f8437",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5705,7 +7295,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6ce37cf262"
+   "types": [
+    "Reise"
+   ],
+   "id": "sarepta-6ce37cf262",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -5724,7 +7318,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-f45ceefde1"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-f45ceefde1",
+   "geo": null
   },
   {
    "organizer_id": "delk",
@@ -5743,7 +7341,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "delk-820956229c"
+   "types": [
+    "Annet"
+   ],
+   "id": "delk-820956229c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5762,7 +7364,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b2971b67c8"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-b2971b67c8",
+   "geo": null
   },
   {
    "organizer_id": "delk",
@@ -5781,7 +7387,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "delk-67842f283f"
+   "types": [
+    "Stevne"
+   ],
+   "id": "delk-67842f283f",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5800,7 +7410,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a8007f1bd9"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a8007f1bd9",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -5819,7 +7433,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-c2b87164db"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-c2b87164db",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5838,7 +7456,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3daa5098c8"
+   "types": [
+    "Stevne"
+   ],
+   "id": "sarepta-3daa5098c8",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -5857,7 +7483,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-d404514cc1"
+   "types": [
+    "Stevne"
+   ],
+   "id": "bjorliheimen-d404514cc1",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -5876,7 +7510,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-06271dafeb"
+   "types": [
+    "Stevne"
+   ],
+   "id": "nms-06271dafeb",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -5895,7 +7537,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-c44d4642bf"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-c44d4642bf",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -5914,7 +7560,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-c828d0cfec"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-c828d0cfec",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -5933,7 +7587,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-1c64d565df"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-1c64d565df",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -5952,7 +7614,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-37d1dba418"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-37d1dba418",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -5971,7 +7637,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-6da3ecdd7e"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-6da3ecdd7e",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -5990,7 +7664,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-7f543c2c0b"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-7f543c2c0b",
+   "geo": [
+    63.87759,
+    10.19505,
+    "Trøndelag"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -6009,7 +7691,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-27af5139e8"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-27af5139e8",
+   "geo": [
+    59.91697,
+    10.80632,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "delk",
@@ -6028,7 +7718,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "delk-d931be2442"
+   "types": [
+    "Annet"
+   ],
+   "id": "delk-d931be2442",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6047,7 +7741,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-08cf0d3450"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-08cf0d3450",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6066,7 +7764,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-433abf8333"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-433abf8333",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6085,7 +7787,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8f324e2a4c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8f324e2a4c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6104,7 +7810,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-eaf36431d1"
+   "types": [
+    "Stevne"
+   ],
+   "id": "sarepta-eaf36431d1",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -6123,7 +7837,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-e01973f669"
+   "types": [
+    "Stevne"
+   ],
+   "id": "bjorliheimen-e01973f669",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -6142,7 +7864,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-34f379a172"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-34f379a172",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6161,7 +7887,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0c8654bb72"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-0c8654bb72",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6180,7 +7910,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-41b2f93a09"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-41b2f93a09",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6199,7 +7933,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-8755cc791a"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8755cc791a",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6218,7 +7956,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-a697347c23"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-a697347c23",
+   "geo": null
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -6237,7 +7979,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-13844e0fe3"
+   "types": [
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-13844e0fe3",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -6256,7 +8006,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-313820e667"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-313820e667",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -6275,7 +8029,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-e803fd8e2b"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "nms-e803fd8e2b",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6294,7 +8053,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-88643e82b7"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-88643e82b7",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6313,7 +8076,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-df47ab1dab"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-df47ab1dab",
+   "geo": null
   },
   {
    "organizer_id": "delk",
@@ -6332,7 +8099,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "delk-96debe8979"
+   "types": [
+    "Annet"
+   ],
+   "id": "delk-96debe8979",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6351,7 +8122,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9434140a1c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9434140a1c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6370,7 +8145,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-29ea7ae6d3"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-29ea7ae6d3",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6389,7 +8168,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-7e5011efd6"
+   "types": [
+    "Reise"
+   ],
+   "id": "sarepta-7e5011efd6",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -6408,7 +8191,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-e296f05d19"
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-e296f05d19",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -6427,7 +8218,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-6105491490"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-6105491490",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -6446,7 +8245,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-5f29edbcb8"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-5f29edbcb8",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -6465,7 +8272,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-cafe0ea306"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-cafe0ea306",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6484,7 +8295,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-9c2ad8663c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sandom-9c2ad8663c",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -6503,7 +8318,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-eb874bf520"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-eb874bf520",
+   "geo": null
   },
   {
    "organizer_id": "imf-sunnmore",
@@ -6522,7 +8341,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "imf-sunnmore-04c55515b9"
+   "types": [
+    "Møte",
+    "Stevne"
+   ],
+   "id": "imf-sunnmore-04c55515b9",
+   "geo": null
   },
   {
    "organizer_id": "normisjon",
@@ -6541,7 +8365,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-e0f05ff0d7"
+   "types": [
+    "Stevne"
+   ],
+   "id": "normisjon-e0f05ff0d7",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -6560,7 +8392,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c70f9ab4e9"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-c70f9ab4e9",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6579,7 +8415,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-700d3fbf78"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-700d3fbf78",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6598,7 +8438,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-232e7292ab"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-232e7292ab",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -6617,7 +8461,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "evangeliesenteret-5fdca203e1"
+   "types": [
+    "Annet"
+   ],
+   "id": "evangeliesenteret-5fdca203e1",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -6636,7 +8484,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-d7a77df1f6"
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-d7a77df1f6",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "sandom",
@@ -6655,7 +8511,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-9f5189af75"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-9f5189af75",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6674,7 +8534,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-1188d620b5"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-1188d620b5",
+   "geo": null
   },
   {
    "organizer_id": "saronsdal",
@@ -6693,7 +8557,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "saronsdal-eef02eb0f0"
+   "types": [
+    "Stevne"
+   ],
+   "id": "saronsdal-eef02eb0f0",
+   "geo": null
   },
   {
    "organizer_id": "saronsdal",
@@ -6712,7 +8580,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "saronsdal-988b05d5ef"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "saronsdal-988b05d5ef",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6731,7 +8604,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-993ec6c214"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-993ec6c214",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6750,7 +8627,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-e2c9834ea7"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-e2c9834ea7",
+   "geo": null
   },
   {
    "organizer_id": "normisjon",
@@ -6769,7 +8650,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-a4e9e693c6"
+   "types": [
+    "Møte",
+    "Konferanse"
+   ],
+   "id": "normisjon-a4e9e693c6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6788,7 +8674,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-98054e084a"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "sarepta-98054e084a",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -6807,7 +8701,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-ade52dda02"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "bjorliheimen-ade52dda02",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "nms",
@@ -6826,7 +8728,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "nms-30b0f1ec8f"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "nms-30b0f1ec8f",
+   "geo": null
   },
   {
    "organizer_id": "saronsdal",
@@ -6845,7 +8752,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "saronsdal-51eaf3db83"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "saronsdal-51eaf3db83",
+   "geo": null
   },
   {
    "organizer_id": "saronsdal",
@@ -6864,7 +8775,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "saronsdal-73c1b35e9c"
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "saronsdal-73c1b35e9c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6883,7 +8798,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-020deb8f5c"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-020deb8f5c",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6902,7 +8821,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-d65e7a8532"
+   "types": [
+    "Møte",
+    "Barn og unge"
+   ],
+   "id": "sarepta-d65e7a8532",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6921,7 +8845,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-71940cbc19"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-71940cbc19",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6940,7 +8868,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-58f5abad05"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "sarepta-58f5abad05",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6959,7 +8892,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-3135dab222"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-3135dab222",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -6978,7 +8915,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-03e65c01f3"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-03e65c01f3",
+   "geo": null
   },
   {
    "organizer_id": "solbukta",
@@ -6997,7 +8938,13 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "solbukta-eccf4c09aa"
+   "types": [
+    "Møte",
+    "Stevne",
+    "Leir"
+   ],
+   "id": "solbukta-eccf4c09aa",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7016,7 +8963,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-e1b32b157f"
+   "types": [
+    "Leir",
+    "Barn og unge"
+   ],
+   "id": "sarepta-e1b32b157f",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -7035,7 +8987,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-f095a6e708"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-f095a6e708",
+   "geo": null
   },
   {
    "organizer_id": "normisjon",
@@ -7054,7 +9010,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-25be0d24a3"
+   "types": [
+    "Møte"
+   ],
+   "id": "normisjon-25be0d24a3",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7073,7 +9033,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0f73c41ab8"
+   "types": [
+    "Møte",
+    "Reise"
+   ],
+   "id": "sarepta-0f73c41ab8",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -7092,7 +9061,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-085f0beb6d"
+   "types": [
+    "Møte",
+    "Reise"
+   ],
+   "id": "bjorliheimen-085f0beb6d",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "normisjon",
@@ -7111,7 +9089,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "normisjon-15cd2dbddb"
+   "types": [
+    "Møte"
+   ],
+   "id": "normisjon-15cd2dbddb",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7130,7 +9112,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-f75bb2c559"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-f75bb2c559",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -7149,7 +9139,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-94bbe0d41e"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-94bbe0d41e",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7168,7 +9166,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-ee8ce1bea3"
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-ee8ce1bea3",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -7187,7 +9193,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-da826b1f08"
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-da826b1f08",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7206,7 +9220,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-9f17e8bbf7"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9f17e8bbf7",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7225,7 +9243,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-68b7877ef1"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-68b7877ef1",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -7244,7 +9266,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-7dfbeb1954"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-7dfbeb1954",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7263,7 +9289,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-0fb2ef9c4e"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-0fb2ef9c4e",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7282,7 +9312,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-b3d0e93203"
+   "types": [
+    "Reise"
+   ],
+   "id": "sarepta-b3d0e93203",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "bjorliheimen",
@@ -7301,7 +9339,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "bjorliheimen-8def05adfb"
+   "types": [
+    "Reise"
+   ],
+   "id": "bjorliheimen-8def05adfb",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7320,7 +9366,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-75d60a5787"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-75d60a5787",
+   "geo": null
   },
   {
    "organizer_id": "sandom",
@@ -7339,7 +9389,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sandom-d92844d676"
+   "types": [
+    "Retreat"
+   ],
+   "id": "sandom-d92844d676",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7358,7 +9412,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c1eae16277"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c1eae16277",
+   "geo": null
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -7377,7 +9435,15 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-83ab1bce00"
+   "types": [
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-83ab1bce00",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7396,7 +9462,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-af69de23c6"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-af69de23c6",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7415,7 +9485,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-3421c12df5"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3421c12df5",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7434,7 +9508,11 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-786f0bff27"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-786f0bff27",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7453,7 +9531,34 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "sarepta-c575a3c08d"
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-c575a3c08d",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Storsamling (Møteaksjon)",
+   "start": "2027-09-12T11:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Vågen bedehus",
+   "address": "Vågen bedehus, Ølensvåg",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Dan Hessellund",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-b7763659af",
+   "geo": null
   },
   {
    "organizer_id": "kvinnerinettverk",
@@ -7472,7 +9577,12 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "kvinnerinettverk-af2b4291b2"
+   "types": [
+    "Reise",
+    "Barn og unge"
+   ],
+   "id": "kvinnerinettverk-af2b4291b2",
+   "geo": null
   },
   {
    "organizer_id": "peterstiftelsen",
@@ -7491,7 +9601,16 @@
    "organizer_name": null,
    "region": null,
    "paid": false,
-   "id": "peterstiftelsen-f9c9e8f7ae"
+   "types": [
+    "Møte",
+    "Retreat"
+   ],
+   "id": "peterstiftelsen-f9c9e8f7ae",
+   "geo": [
+    59.5067,
+    10.68847,
+    "Akershus"
+   ]
   }
  ]
 }
