@@ -17,6 +17,11 @@
 5.31643,
 "Vestland"
 ],
+"birkenes": [
+58.43946,
+8.2378,
+"Agder"
+],
 "bjerkreim bedehus": [
 58.58354,
 6.07287,
@@ -31,6 +36,11 @@
 60.39431,
 5.32592,
 "Vestland"
+],
+"brekne": [
+58.09969,
+6.59104,
+"Agder"
 ],
 "brentemogata 10,4790 lillesand": [
 58.25134,
@@ -104,10 +114,19 @@
 "frøyland og orstad kyrkje, 4355 klepp stasjon": null,
 "frøystad bedehus": null,
 "frøystad bedehus, frøystad bedehus": null,
+"fv274 55, 4865 åmli": null,
+"først på dagen oddernes menighetshus": null,
+"førstseminar: birkeland frikirke, birkenes": null,
 "førstseminar: høvåg bedehus": null,
 "førstseminar: kristiandsand frikirke": null,
 "førstseminar: nomeland bedehus": null,
 "førstseminar: norkirken kristiansand": null,
+"førstseminar: sogndalen frikirke": null,
+"gjærbrøndveien 284, 4886 roresand": [
+58.35021,
+8.53052,
+"Agder"
+],
 "grimstad": [
 58.284,
 8.71283,
@@ -123,11 +142,17 @@
 8.58091,
 "Agder"
 ],
+"gudstjeneste valle kyrkje": null,
 "hasle menighetssenter, varteig": null,
 "heigreveien 404, 4312 sandnes": [
 58.8312,
 5.65817,
 "Rogaland"
+],
+"hejdes gate 6, 4550 farsund": [
+58.09514,
+6.80014,
+"Agder"
 ],
 "hemsedal": [
 60.92824,
@@ -144,6 +169,11 @@
 11.02206,
 "Akershus"
 ],
+"hægebostad": [
+58.47639,
+7.22892,
+"Agder"
+],
 "innfjorden bedehuskapell": [
 62.49289,
 7.55987,
@@ -151,7 +181,17 @@
 ],
 "inspirasjonslørdag frøyland og orstad kyrkje": null,
 "israelsmisjonemøte på sprangereid bedehus": null,
+"israelsmisjonsmøte betlehem, brekne": null,
+"israelsmisjonsmøte birkeland bedehus, hægebostad": null,
 "israelsmisjonsmøte bjelland bedehus": null,
+"israelsmisjonsmøte brunvatne bedehus": null,
+"israelsmisjonsmøte kosmo bedehus": null,
+"israelsmisjonsmøte norkirken iveland bedehus": null,
+"israelsmisjonsmøte sprangereid bedehus": null,
+"israelsmisjonsmøte sødal bedehus": null,
+"israelsmisjonsmøte vigeland bedehus": null,
+"israelsmisjonsmøte åmli menighetssenter": null,
+"jegerbergsveien 6,4630 kristiandsand": null,
 "jubileumskonsert, betania kristiansand": null,
 "julekonsert evangeliekirken østerbo": null,
 "julekonsert evangeliekirken østerbo, julekonsert evangeliekirken østerbo": null,
@@ -201,6 +241,7 @@
 7.80454,
 "Møre og Romsdal"
 ],
+"kvinnemøte israelsmisjonen oddernes menighetshus": null,
 "kvitsøy bedehus": [
 59.06554,
 5.4129,
@@ -245,6 +286,7 @@
 "norea 70 år. jubileumsmarkering, kristiansand": null,
 "norkirken kristiandsand, 4608 kristiandsand": null,
 "oasen vgs, kristiansand": null,
+"oddernes menighetshus, 4630 kristiandsand": null,
 "ogna bedehus": [
 58.51977,
 5.80969,
@@ -263,8 +305,10 @@
 ],
 "pinsekirka mjøndalen": null,
 "pinsekirka mjøndalen, pinsekirka mjøndalen": null,
+"påskemåltid bykle kyrkjekjeddlaren": null,
 "påskemåltid for hele familien østsida frikirke": null,
 "påskemåltid kristiandsand frikirke": null,
+"påskemåltid lund kirke": null,
 "påskemåltid vegårdshei normisjon": null,
 "reme bedehus": [
 58.05134,
@@ -276,6 +320,11 @@
 59.35168,
 10.876,
 "Østfold"
+],
+"røyknesvegen 57,4715 øvrebø": [
+58.33898,
+7.88092,
+"Agder"
 ],
 "selevegen 365, 4354 voll": [
 58.81695,
@@ -347,6 +396,11 @@
 7.96798,
 "Agder"
 ],
+"venneslavegen 294,4700 vennesla": [
+58.27863,
+7.9704,
+"Agder"
+],
 "vikersund": [
 59.96609,
 9.99487,
@@ -359,6 +413,11 @@
 5.94799,
 "Møre og Romsdal"
 ],
+"vragesløyfen 1,4625 flekkerøy": [
+58.07591,
+8.00127,
+"Agder"
+],
 "vågen bedehusforsamling": null,
 "vålandsvegen 2,4365 nærbø": [
 58.66795,
@@ -367,6 +426,7 @@
 ],
 "ågotnes bedehus": null,
 "ågotnes bedehus, ågotnes bedehus": null,
+"åmli menighetssenter, 4865 åmli": null,
 "åraksbø, 4745 bygland": [
 58.92045,
 7.74414,

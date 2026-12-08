@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:17:12+01:00",
+ "generated_at": "2026-12-08T15:22:21+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -71,8 +71,8 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 33,
-   "upcoming": 33
+   "found": 55,
+   "upcoming": 55
   },
   {
    "id": "betlehem",
@@ -643,6 +643,29 @@
    ]
   },
   {
+   "organizer_id": "dni",
+   "title": "Først på dagen Oddernes Menighetshus",
+   "start": "2027-01-19T12:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forst-pa-dagen-oddernes-menighetshus-3/",
+   "end": "2027-01-19T14:00:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Oddernes menighetshus",
+   "address": "Jegerbergsveien 6,4630 Kristiandsand",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Først på dagen Oddernes Menighetshus Tirsdag 19. jaunar 2027 kl.12.00 Tale av Jan Norstokkå Tema Ruts Bok Sang av Marit og Bjørg Aarrestad",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-e8c8a10364",
+   "geo": null
+  },
+  {
    "organizer_id": "betlehem",
    "title": "YA",
    "start": "2027-01-22T19:30:00+01:00",
@@ -749,29 +772,6 @@
     5.31643,
     "Vestland"
    ]
-  },
-  {
-   "organizer_id": "dni",
-   "title": "Israelsmisjonsmøte Bjelland Bedehus",
-   "start": "2027-01-28T19:00:00+01:00",
-   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-bjelland-bedehus/",
-   "end": "2027-01-28T21:00:00+01:00",
-   "all_day": false,
-   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/12/Ellen-Raen.webp",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Velkommen til Israelsmisjonsmøte Bjelland Bedehus Torsdag 28. januar 2027 kl.19.00 Tale og info av Ellen Raen Kollekt",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "dni-c1811b4326",
-   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -954,6 +954,29 @@
     5.31643,
     "Vestland"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Kosmo Bedehus",
+   "start": "2027-02-10T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-kosmo-bedehus/",
+   "end": "2027-02-10T20:30:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/12/Bernt-Rune-Sandrib.jpeg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Israelsmisjonsmøte Kosmo Bedehus Onsdag 10. februar 2027 kl.19.00 Tale og Info av Bernt Rune Sandrib",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-a27c24f36f",
+   "geo": null
   },
   {
    "organizer_id": "hemsedal",
@@ -1219,6 +1242,29 @@
    ]
   },
   {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Sogndalen Frikirke",
+   "start": "2027-02-14T18:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-sogndalen-frikirke/",
+   "end": "2027-02-14T20:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": null,
+   "address": null,
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Sogndalen Frikirke Dato: Søndag 14. februar 2027 kl. 18.00 Seminarholder: Ellen Raen Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-631a368c91",
+   "geo": null
+  },
+  {
    "organizer_id": "plussreiser",
    "title": "NSP Aid til Kenya",
    "start": "2027-02-16T00:00:00+01:00",
@@ -1239,6 +1285,29 @@
     "Reise"
    ],
    "id": "plussreiser-8ef40572da",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Først på dagen Oddernes menighetshus",
+   "start": "2027-02-16T12:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forst-pa-dagen-oddernes-menighetshus-4/",
+   "end": "2027-02-16T14:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/07/Rita-Aasen.jpg",
+   "venue": "Oddernes menighetshus",
+   "address": "Jegerbergsveien 6,4630 Kristiandsand",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Først på dagen Oddernes menighetshus Tirsdag 16 februar 2027 kl.12.00 Tale av Rita Aasen Sang av Sveinung Kristiansen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-f4071a04c0",
    "geo": null
   },
   {
@@ -1294,6 +1363,29 @@
     11.37277,
     "Østfold"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Brunvatne Bedehus",
+   "start": "2027-02-18T19:30:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-brunvatne-bedehus/",
+   "end": "2027-02-18T21:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/12/Torbjorn-Ougland.jpeg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Israelsmisjonsmøte Brunvatne Bedehus Torsdag 18. februar 2027 kl.19.30 Tale og info av Torbjørn Ougland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-e60e68115d",
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -1772,6 +1864,29 @@
    ]
   },
   {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Åmli Menighetssenter",
+   "start": "2027-03-02T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-amli-menighetssenter-2/",
+   "end": "2027-03-02T20:30:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Åmli menighetssenter",
+   "address": "fv274 55, 4865 Åmli",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Åmli Menighetssenter Tirsdag 2.mars 2027 kl.19.00 Tale og info av Oddvar Svalastog",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-b19a8902c5",
+   "geo": null
+  },
+  {
    "organizer_id": "betlehem",
    "title": "Formiddagstreff",
    "start": "2027-03-04T11:00:00+01:00",
@@ -1797,6 +1912,29 @@
     5.31643,
     "Vestland"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Bjelland Bedehus",
+   "start": "2027-03-04T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-bjelland-bedehus/",
+   "end": "2027-03-04T21:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/12/Ellen-Raen.webp",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Israelsmisjonsmøte Bjelland Bedehus Torsdag 4 mars 2027 kl.19.00 Tale og info av Ellen Raen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-de6e0b9362",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -1849,6 +1987,29 @@
    "geo": null
   },
   {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Sprangereid Bedehus",
+   "start": "2027-03-07T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-sprangereid-bedehus/",
+   "end": "2027-03-07T21:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/12/Torbjorn-Ougland.jpeg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Sprangereid Bedehus Søndag 7. mars 2027 kl.19.00 Tale og info Torbjørn Ougland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-8c98303819",
+   "geo": null
+  },
+  {
    "organizer_id": "plussreiser",
    "title": "Israel i ord og toner",
    "start": "2027-03-08T00:00:00+01:00",
@@ -1873,6 +2034,56 @@
   },
   {
    "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Betlehem, Brekne",
+   "start": "2027-03-11T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-betlehem-brekne/",
+   "end": "2027-03-11T20:30:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/12/Bernt-Rune-Sandrib.jpeg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Israelsmisjonsmøte Kosmo Bedehus Torsdag 11. Mars 2027 kl.19.00 Tale og Info av Bernt Rune Sandrib",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-53706f2ec5",
+   "geo": [
+    58.09969,
+    6.59104,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Påskemåltid Bykle Kyrkjekjeddlaren",
+   "start": "2027-03-12T18:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/paskemaltid-bykle-kyrkjekjeddlaren/",
+   "end": "2027-03-12T20:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/02/Paskemaltid.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkomen til Påskemåltid Bykle Kyrkjekjeddlaren Fredag 12. mars 2027 kl. 18.00 Tidsgiver i Israelsmisjonen Paul Odland blir med",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-d0452a36f2",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
    "title": "Førstseminar: Nomeland Bedehus",
    "start": "2027-03-13T13:00:00+01:00",
    "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-nomeland-bedehus/",
@@ -1892,6 +2103,29 @@
     "Konferanse"
    ],
    "id": "dni-df54658d7d",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Gudstjeneste Valle Kyrkje",
+   "start": "2027-03-14T11:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/gudstjeneste-valle-kyrkje/",
+   "end": "2027-03-14T12:30:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2024/08/Paul-Odland.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Gudstjeneste Sundag 14. mars 2027 kl.11.00 Tale og info av Paul Odland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "dni-1843ebde34",
    "geo": null
   },
   {
@@ -1989,6 +2223,29 @@
     "Barn og unge"
    ],
    "id": "plussreiser-70cf0fcbf5",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Påskemåltid Lund Kirke",
+   "start": "2027-03-18T18:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/paskemaltid-lund-kirke/",
+   "end": "2027-03-18T20:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/02/Paskemaltid.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Påskemåltid Lund Kirke KABB Torsdag 18. mars 2027 kl.18.00 Av Inger Kvestad",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-ef099e6d3f",
    "geo": null
   },
   {
@@ -2312,10 +2569,37 @@
   },
   {
    "organizer_id": "dni",
+   "title": "Førstseminar: Birkeland Frikirke, Birkenes",
+   "start": "2027-04-03T11:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-birkeland-frikirke-birkenes/",
+   "end": "2027-04-03T13:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": null,
+   "address": null,
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Birkeland Frikirke, Birkenes Dato: Lørdag 3. april 2027 kl. 11.00 Seminarholder: Tarjei Cyvin Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-5e6b9ecfe5",
+   "geo": [
+    58.43946,
+    8.2378,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
    "title": "Førstseminar: Kristiandsand Frikirke",
    "start": "2027-04-04T11:00:00+02:00",
    "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-kristiandsand-frikirke/",
-   "end": "2027-04-04T21:00:00+02:00",
+   "end": "2027-04-04T14:00:00+02:00",
    "all_day": false,
    "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
    "venue": "Kristiandsand Frikirke",
@@ -2332,6 +2616,83 @@
    ],
    "id": "dni-d98e2f91ad",
    "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Farsund Bedehus",
+   "start": "2027-04-04T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-farsund-bedehus/",
+   "end": "2027-04-04T21:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/12/Torbjorn-Ougland.jpeg",
+   "venue": "Farsund bedehus",
+   "address": "Hejdes gate 6, 4550 Farsund",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Farsund Bedehus Sundag 4 april 2027 kl.19.00 Tale og info av Torbjørn Ougland Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-e9a3c3e206",
+   "geo": [
+    58.09514,
+    6.80014,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Norkirken Iveland bedehus",
+   "start": "2027-04-08T19:30:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-norkirken-iveland-bedehus/",
+   "end": "2027-04-08T21:30:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Norkirken Iveland bedehus Torsdag 8 april 2027 kl.19.30 Tale og info av Ingunn Holm Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-3d1a49cbb8",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Kvinnemøte Israelsmisjonen Norkirken Vennesla",
+   "start": "2027-04-08T19:30:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/kvinnemote-israelsmisjonen-norkirken-vennesla/",
+   "end": "2027-04-08T21:30:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Norkirken Vennesla",
+   "address": "Venneslavegen 294,4700 Vennesla",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Kvinnemøte Israelsmisjonen Norkirken Vennesla Torsdag 8.april 2027 kl. 19.30 Evy Gunn Knotten Randi Bell Espeseth",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-0909f8ebc3",
+   "geo": [
+    58.27863,
+    7.9704,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "hemsedal",
@@ -2359,6 +2720,29 @@
     8.38349,
     "Buskerud"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Kvinnemøte Israelsmisjonen Oddernes menighetshus",
+   "start": "2027-04-09T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/kvinnemote-israelsmisjonen-oddernes-menighetshus/",
+   "end": "2027-04-09T21:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Oddernes menighetshus",
+   "address": "Jegerbergsveien 6,4630 Kristiandsand",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Kvinnemøte Israelsmisjonen Oddernes menighetshus Fredag 9.april 2027 kl. 19.00 Evy Gunn Knotten Randi Bell Espeseth",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-b326e6670f",
+   "geo": null
   },
   {
    "organizer_id": "betlehem",
@@ -2409,6 +2793,83 @@
    ],
    "id": "plussreiser-db607225b7",
    "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Kvinnelunsj Misjonssalen Grimstad",
+   "start": "2027-04-10T12:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/kvinnelunsj-misjonssalen-grimstad/",
+   "end": "2027-04-10T14:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Misjonssalen Grimstad",
+   "address": "Grooseveien 38, 4876 Grimstad",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til Kvinnelunsj Misjonssalen Grimstad Lørdag 10.april 2027 kl. 12.00 Evy Gunn Knotten Randi Bell Espeseth",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "dni-c0d392c14a",
+   "geo": [
+    58.33707,
+    8.58091,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Sødal Bedehus",
+   "start": "2027-04-11T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-sodal-bedehus/",
+   "end": "2027-04-11T21:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/04/Evy-Gunn-Knotten.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Sødal Bedehus Søndag 11.april 2027 kl. 19.00 Tale av Evy Gunn Knotten",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-6555d58d02",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Flekkerøy Kirke",
+   "start": "2027-04-12T14:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-flekkeroy-kirke/",
+   "end": "2027-04-12T16:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/12/Ellen-Raen.webp",
+   "venue": "Flekkerøy Kirke",
+   "address": "Vragesløyfen 1,4625 Flekkerøy",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Flekkerøy Kirke Mandag 12 april 2027 kl.14.00 Tale og info av Ellen Raen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-e6606904ce",
+   "geo": [
+    58.07591,
+    8.00127,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "dni",
@@ -2646,6 +3107,33 @@
    ]
   },
   {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Birkeland Bedehus, Hægebostad",
+   "start": "2027-04-28T19:30:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-birkeland-bedehus-haegebostad-2/",
+   "end": "2027-04-28T21:30:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2025/12/Ellen-Raen.webp",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Birkeland Bedehus, Hægebostad Onsdag 28 april 2027 kl.19.30 Tale og info av Ellen Raen Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-bfb778d406",
+   "geo": [
+    58.47639,
+    7.22892,
+    "Agder"
+   ]
+  },
+  {
    "organizer_id": "plussreiser",
    "title": "Israel: I Jesu fotspor",
    "start": "2027-04-29T00:00:00+02:00",
@@ -2667,6 +3155,33 @@
    ],
    "id": "plussreiser-650ba8429f",
    "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Røyknes Bedehus",
+   "start": "2027-04-29T19:30:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-royknes-bedehus-3/",
+   "end": "2027-04-29T21:30:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Røyknes bedehus",
+   "address": "røyknesvegen 57,4715 Øvrebø",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Røyknes Bedehus Torsdag 29 april 2027 kl.19.30 Tale og info av Ole Mydland Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-eefa47923a",
+   "geo": [
+    58.33898,
+    7.88092,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "betlehem",
@@ -2744,29 +3259,6 @@
     5.80969,
     "Rogaland"
    ]
-  },
-  {
-   "organizer_id": "dni",
-   "title": "Israelsmisjonemøte på Sprangereid Bedehus",
-   "start": "2027-05-02T19:00:00+02:00",
-   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonemote-pa-sprangereid-bedehus/",
-   "end": "2027-05-02T21:00:00+02:00",
-   "all_day": false,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Velkommen til Israelsmisjonsmøte Spangereid Bedehus Søndag 2. mai 2027 kl. 19.00 Tale av Torbjørn Ougland Info fra misjonen Kollekt",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "dni-c1926b867c",
-   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -2885,6 +3377,56 @@
     "Reise"
    ],
    "id": "plussreiser-ddf51befb9",
+   "geo": null
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Resvik Bedehus",
+   "start": "2027-05-09T11:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-resvik-bedehus/",
+   "end": "2027-05-09T13:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": "Resvik Bedehus",
+   "address": "Gjærbrøndveien 284, 4886 Roresand",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Resvik Bedehus Søndag 9.mai 2027 kl.11.00 Tale og info av Oddvar Svalastog Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-1b67748468",
+   "geo": [
+    58.35021,
+    8.53052,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Israelsmisjonsmøte Vigeland Bedehus",
+   "start": "2027-05-09T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-vigeland-bedehus/",
+   "end": "2027-05-09T21:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Velkommen til møte Vigeland Bedehus Søndag 9.mai 2027 kl.19.00 Tale og info av Jan Norstokkå Tema: Ester Bok Kollekt",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "dni-00120085d3",
    "geo": null
   },
   {
