@@ -4,7 +4,7 @@ PRODID:-//Dagen//Arrangementer//NO
 X-WR-CALNAME:Dagen Arrangementer
 BEGIN:VEVENT
 UID:betlehem-342c9d9e49@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261211T190000
 SUMMARY:Fredagsklubben
 URL:https://www.betlehem.no/arrangementer/fredagsklubben-mb28b
@@ -12,7 +12,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-d0fbd39352@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261211T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-62
@@ -20,7 +20,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-233fdf523b@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261213T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-107
@@ -28,7 +28,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-31bc093dd9@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261213T170000
 SUMMARY:Julekonsert - Strålande jul
 URL:https://www.betlehem.no/arrangementer/julekonsert---stralande-jul
@@ -36,7 +36,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-1dd895a987@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261218T193000
 SUMMARY:YA juleavslutning
 URL:https://www.betlehem.no/arrangementer/ya-juleavslutning
@@ -44,7 +44,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-f38c46831c@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261220T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-108
@@ -52,7 +52,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-836f76f4a4@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261224T150000
 SUMMARY:Julaften gudstjeneste
 URL:https://www.betlehem.no/arrangementer/julaften-gudstjeneste
@@ -60,7 +60,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-84a16ca82f@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20261225T120000
 SUMMARY:1. juledag Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/1-juledag-gudstjeneste
@@ -68,7 +68,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-e04dd636af@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270108T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-63
@@ -76,7 +76,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-78f3248f8a@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270110T150000
 SUMMARY:Julefest
 URL:https://www.betlehem.no/arrangementer/julefest-m7fg0
@@ -84,7 +84,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-febd4dbb5f@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270115T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-64
@@ -92,7 +92,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-e8c2c1ff3f@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270122T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-65
@@ -100,7 +100,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-8c9fc84db0@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270128T110000
 SUMMARY:Kristent Seniorakademi - 7. oktober massakren
 URL:https://www.betlehem.no/arrangementer/kristent-seniorakademi---7-oktober-massakren
@@ -108,7 +108,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-fccd51d333@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270129T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-66
@@ -116,7 +116,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-a6a12120d0@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270204T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-f39ug
@@ -124,7 +124,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-f63daa1dae@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270205T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-67
@@ -132,7 +132,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-9717215f28@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270212T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-68
@@ -140,7 +140,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-accf45eafa@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270212T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-72
@@ -148,7 +148,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-9df0775193@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270219T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-69
@@ -156,7 +156,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-be6f8f3048@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270226T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-70
@@ -164,7 +164,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-58bfb01c42@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270304T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-6cdz7
@@ -172,7 +172,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-4412ab8792@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270305T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-71
@@ -180,7 +180,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-040fcc2707@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270319T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-73
@@ -188,7 +188,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-425a8a6d5e@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270401T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-90d9g
@@ -196,7 +196,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-7c64717968@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270402T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-74
@@ -204,7 +204,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-635c65a450@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270409T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-75
@@ -212,7 +212,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-a35d207e53@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270416T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-76
@@ -220,7 +220,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-658407c9fc@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270423T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-77
@@ -228,7 +228,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-afbc0ab18b@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270430T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-78
@@ -236,7 +236,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-5f828137d2@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270513T230000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-x9xgw
@@ -244,7 +244,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-5f97b745d5@arrangementer.dagen.no
-DTSTAMP:20261208T152221Z
+DTSTAMP:20261209T060939Z
 DTSTART;TZID=Europe/Oslo:20270603T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-ee4gj

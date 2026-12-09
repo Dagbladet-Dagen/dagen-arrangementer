@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:22:21+01:00",
+ "generated_at": "2026-12-09T06:09:39+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -106,29 +106,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "norea",
-   "title": "Misjonssalen Sandnes",
-   "start": "2026-12-08T11:00:00+01:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8657703",
-   "end": "2026-12-08T13:00:00+01:00",
-   "all_day": false,
-   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "norea-41871d7a84",
-   "geo": null
-  },
   {
    "organizer_id": "dni",
    "title": "Advent- og misjonsmøte i Sele bedehus",
@@ -3571,6 +3548,33 @@
    ],
    "id": "plussreiser-49abbf9290",
    "geo": null
+  },
+  {
+   "organizer_id": "norea",
+   "title": "Salem Stavanger",
+   "start": "2027-05-30T11:00:00+02:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8782305",
+   "end": "2027-05-30T13:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-88b3134e74",
+   "geo": [
+    58.96781,
+    5.73615,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "betlehem",
