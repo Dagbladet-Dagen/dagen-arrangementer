@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:09:39+01:00",
+ "generated_at": "2026-12-09T17:36:30+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -77,8 +77,8 @@
   {
    "id": "betlehem",
    "ok": true,
-   "found": 31,
-   "upcoming": 31
+   "found": 47,
+   "upcoming": 47
   },
   {
    "id": "hemsedal",
@@ -95,8 +95,8 @@
   {
    "id": "plussreiser",
    "ok": true,
-   "found": 47,
-   "upcoming": 47
+   "found": 48,
+   "upcoming": 48
   },
   {
    "id": "enkelt",
@@ -432,6 +432,33 @@
   },
   {
    "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-01-03T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-109",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-44b7a6f3f3",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
    "title": "YA",
    "start": "2027-01-08T19:30:00+01:00",
    "url": "https://www.betlehem.no/arrangementer/ya-63",
@@ -451,6 +478,33 @@
     "Barn og unge"
    ],
    "id": "betlehem-e04dd636af",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "UV",
+   "start": "2027-01-09T19:30:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/uv-41",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6b19535955b228c89caa2a10_UV.png",
+   "venue": null,
+   "address": null,
+   "category": "Unge voksne",
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-839fad9103",
    "geo": [
     60.3933,
     5.31643,
@@ -593,6 +647,33 @@
    ]
   },
   {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-01-17T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-110",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-bfe341ad12",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
    "organizer_id": "dni",
    "title": "Misjonssamling i Bryne Kyrkja",
    "start": "2027-01-17T19:00:00+01:00",
@@ -663,6 +744,60 @@
     "Barn og unge"
    ],
    "id": "betlehem-e8c2c1ff3f",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "UV",
+   "start": "2027-01-23T19:30:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/uv-42",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6b19535955b228c89caa2a10_UV.png",
+   "venue": null,
+   "address": null,
+   "category": "Unge voksne",
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-07c4072628",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-01-24T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-111",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-74e3c19b5c",
    "geo": [
     60.3933,
     5.31643,
@@ -778,6 +913,60 @@
    ]
   },
   {
+   "organizer_id": "betlehem",
+   "title": "UV",
+   "start": "2027-01-30T19:30:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/uv-43",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6b19535955b228c89caa2a10_UV.png",
+   "venue": null,
+   "address": null,
+   "category": "Unge voksne",
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-2b576277c7",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-01-31T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-112",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-08642bd169",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
    "organizer_id": "dni",
    "title": "Israelsmisjonsmøte i Kleppe Bedehus",
    "start": "2027-01-31T19:00:00+01:00",
@@ -817,7 +1006,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Kun 1 ledig rom! · Turteam: Arve Mork · På forespørsel",
+   "description": "Kun 1 ledig rom! · Turteam: Arve Mork · Fulltegnet",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -926,6 +1115,61 @@
     "Barn og unge"
    ],
    "id": "betlehem-f63daa1dae",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Sammen i lovsang",
+   "start": "2027-02-06T19:30:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/sammen-i-lovsang",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6b19535955b228c89caa2a10_UV.png",
+   "venue": null,
+   "address": null,
+   "category": "Unge voksne",
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte",
+    "Barn og unge"
+   ],
+   "id": "betlehem-534a462fbd",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-02-07T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-113",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-362ef30ff3",
    "geo": [
     60.3933,
     5.31643,
@@ -1139,6 +1383,60 @@
     58.08563,
     7.93186,
     "Agder"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "UV",
+   "start": "2027-02-13T19:30:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/uv-44",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6b19535955b228c89caa2a10_UV.png",
+   "venue": null,
+   "address": null,
+   "category": "Unge voksne",
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "betlehem-b80927b185",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Storsøndag",
+   "start": "2027-02-14T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/storsondag-pn40b",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "betlehem-2d7babd9dc",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
    ]
   },
   {
@@ -1554,6 +1852,33 @@
    ]
   },
   {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-02-21T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-114",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-44ca636a34",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
    "organizer_id": "norea",
    "title": "Flekkerøy bedehus - Brit Kari Urdal",
    "start": "2027-02-21T11:00:00+01:00",
@@ -1787,6 +2112,33 @@
    ]
   },
   {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-02-28T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-115",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-80ececb760",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
    "organizer_id": "dni",
    "title": "Israelsmisjonsmøte Åraksbø Grendehus",
    "start": "2027-03-02T19:00:00+01:00",
@@ -1934,6 +2286,33 @@
     "Barn og unge"
    ],
    "id": "betlehem-4412ab8792",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-03-07T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-116",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-7fa96720e8",
    "geo": [
     60.3933,
     5.31643,
@@ -2104,6 +2483,33 @@
    ],
    "id": "dni-1843ebde34",
    "geo": null
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste - Påskesang",
+   "start": "2027-03-14T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste---paskesang",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-5af8cc95bf",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "norea",
@@ -2347,6 +2753,33 @@
    ],
    "id": "plussreiser-a77d59d24d",
    "geo": null
+  },
+  {
+   "organizer_id": "betlehem",
+   "title": "Gudstjeneste",
+   "start": "2027-03-21T11:00:00+01:00",
+   "url": "https://www.betlehem.no/arrangementer/gudstjeneste-117",
+   "end": null,
+   "all_day": false,
+   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6a479bffc8447c9b14531c72_Gudstjeneste%20thumbnail.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "betlehem-844d0e4b19",
+   "geo": [
+    60.3933,
+    5.31643,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "plussreiser",
@@ -2969,7 +3402,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Fra Athen til Thessaloniki · Turteam: Torgeir Lauvås",
+   "description": "Fra Athen til Thessaloniki · Turteam: Torgeir Lauvås · Få plasser igjen",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -4253,6 +4686,29 @@
     "Reise"
    ],
    "id": "plussreiser-49eab2cbaf",
+   "geo": null
+  },
+  {
+   "organizer_id": "plussreiser",
+   "title": "Israels høytider og høydepunkter",
+   "start": "2027-10-03T00:00:00+02:00",
+   "url": "https://plussreiser.no/reiser/halsne---rundreise-27",
+   "end": "2027-10-10T00:00:00+02:00",
+   "all_day": true,
+   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/406123/Jaffa-mot-Tel-Aviv_a08f6e607a9eb5531522fa587a1059d7.jpg",
+   "venue": null,
+   "address": null,
+   "category": "Reise",
+   "registration": false,
+   "price": null,
+   "description": "Rundreise i Bibelens land · Turteam: Aud Kindervåg Halsne og Johan Halsne",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Reise"
+   ],
+   "id": "plussreiser-4a8486d48e",
    "geo": null
   },
   {
