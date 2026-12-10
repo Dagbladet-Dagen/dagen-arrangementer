@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:05:29+01:00",
+ "generated_at": "2026-12-11T00:38:05+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -318,8 +318,8 @@
   {
    "id": "solbukta",
    "ok": true,
-   "found": 14,
-   "upcoming": 14
+   "found": 13,
+   "upcoming": 13
   },
   {
    "id": "sarepta",
@@ -397,7 +397,7 @@
    "id": "modumbad",
    "ok": true,
    "found": 10,
-   "upcoming": 10
+   "upcoming": 7
   },
   {
    "id": "innkyrkja",
@@ -408,8 +408,8 @@
   {
    "id": "ostrefrikirke",
    "ok": true,
-   "found": 6,
-   "upcoming": 6
+   "found": 5,
+   "upcoming": 5
   },
   {
    "id": "delk",
@@ -419,9 +419,9 @@
   },
   {
    "id": "imf",
-   "ok": true,
-   "found": 1,
-   "upcoming": 1
+   "ok": false,
+   "error": "Klarte ikke å hente https://imf.no/arrangement/: 403 Client Error: Forbidden for url: https://imf.no/arrangement/",
+   "kept_from_last_run": 1
   }
  ],
  "events": [
@@ -446,125 +446,6 @@
     "Annet"
    ],
    "id": "sarepta-8b45ad2148",
-   "geo": null
-  },
-  {
-   "organizer_id": "modumbad",
-   "title": "Kartlegging av traumerelaterte dissosiative lidelser med SCID-D",
-   "start": "2026-12-10T00:00:00+01:00",
-   "url": "https://www.modum-bad.no/kurs-og-samtale/fagkurs/kurs-om-komplekse-traumelidelser/kartlegging-scid-d/",
-   "end": null,
-   "all_day": true,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2025/11/SCID-D_event.jpg",
-   "venue": "Digitalt",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "modumbad-2a9dd37a65",
-   "geo": null
-  },
-  {
-   "organizer_id": "modumbad",
-   "title": "Stabilisering av pasienter med dissosiative lidelser med Ellen Jepsen",
-   "start": "2026-12-10T00:00:00+01:00",
-   "url": "https://www.modum-bad.no/kurs-og-samtale/fagkurs/kurs-om-komplekse-traumelidelser/stabilisering-dissosiative-lidelser_opptak/",
-   "end": null,
-   "all_day": true,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2025/11/Stabilisering_event.jpg",
-   "venue": "Digitalt dagskurs",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "modumbad-d775a50d2f",
-   "geo": null
-  },
-  {
-   "organizer_id": "modumbad",
-   "title": "Kveldsmesse 10.12.26",
-   "start": "2026-12-10T18:00:00+01:00",
-   "url": "https://www.modum-bad.no/event/kveldsmesse_101226/",
-   "end": null,
-   "all_day": false,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2022/06/Kveldsmesse_topp.jpg",
-   "venue": "Olavskirken",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Gudstjeneste"
-   ],
-   "id": "modumbad-983935ed80",
-   "geo": [
-    59.35588,
-    5.2916,
-    "Rogaland"
-   ]
-  },
-  {
-   "organizer_id": "solbukta",
-   "title": "Jul i bukta: jubileum 10. des (Utsolgt)",
-   "start": "2026-12-10T19:00:00+01:00",
-   "url": "https://solbukta.no/arrangement/jul-i-bukta-jubileum-10-desember/",
-   "end": "2026-12-10T22:00:00+01:00",
-   "all_day": false,
-   "image": "https://solbukta.no/wp-content/uploads/2026/08/Jul-i-bukta-10-nettbilde-med-kollasje-og-1900-solgte.jpg",
-   "venue": "Solbukta",
-   "address": "Solbuktaveien 33, 1621, Gresvik",
-   "category": "ALkoholfritt",
-   "registration": false,
-   "price": "kr935,00",
-   "description": "I år er det 10 år siden vi startet med våre alkoholfrie julebord! Det betyr at i november/desember 2026 blir det JUBILEUMSSHOW! Alt blir som før, med buffet-middag, dessert, kaffe og juleshow. Showet er nytt hvert år, og i 2026 blir det nok litt «highlights»! 🙂 Renate og Morten med det samme fantastiske bandet inviterer igjen til juleshow med julestemning, julebudskap og humor! JUBILEUMSTILBUD!…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "solbukta-13f2842212",
-   "geo": null
-  },
-  {
-   "organizer_id": "ostrefrikirke",
-   "title": "Menighetsmøte",
-   "start": "2026-12-10T19:30:00+01:00",
-   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8764659",
-   "end": "2026-12-10T21:00:00+01:00",
-   "all_day": false,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "ostrefrikirke-b0b8e86d9e",
    "geo": null
   },
   {

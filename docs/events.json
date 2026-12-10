@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:04:33+01:00",
+ "generated_at": "2026-12-11T00:37:16+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -71,8 +71,8 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 56,
-   "upcoming": 56
+   "found": 55,
+   "upcoming": 55
   },
   {
    "id": "betlehem",
@@ -106,33 +106,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "dni",
-   "title": "Advent- og misjonsmøte i Sele bedehus",
-   "start": "2026-12-10T19:00:00+01:00",
-   "url": "https://www.israelsmisjonen.no/arrangement/advent-og-misjonsmote-i-sele-bedehus/",
-   "end": "2026-12-10T20:30:00+01:00",
-   "all_day": false,
-   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2024/03/Paul-Odland_redigert.jpg",
-   "venue": "Sele Bedehus",
-   "address": "Selevegen 365, 4354 Voll",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Velkommen til Advent- og misjonsmøte i Sele bedehus Torsdag 10. desember 2026 kl. 1900 Tale av Paul Odland",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "dni-b775133b12",
-   "geo": [
-    58.81695,
-    5.57112,
-    "Rogaland"
-   ]
-  },
   {
    "organizer_id": "betlehem",
    "title": "Fredagsklubben",
