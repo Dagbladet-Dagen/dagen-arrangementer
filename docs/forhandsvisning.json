@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T06:13:12+01:00",
+ "generated_at": "2026-12-10T19:05:29+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -299,9 +299,9 @@
  "sources": [
   {
    "id": "peterstiftelsen",
-   "ok": false,
-   "error": "Klarte ikke å hente https://peterstiftelsen.no/wp-json/tribe/events/v1/events: HTTPSConnectionPool(host='peterstiftelsen.no', port=443): Read timed out. (read timeout=30)",
-   "kept_from_last_run": 7
+   "ok": true,
+   "found": 7,
+   "upcoming": 7
   },
   {
    "id": "saronsdal",
@@ -312,20 +312,20 @@
   {
    "id": "normisjon",
    "ok": true,
-   "found": 6,
-   "upcoming": 6
+   "found": 9,
+   "upcoming": 9
   },
   {
    "id": "solbukta",
    "ok": true,
-   "found": 15,
-   "upcoming": 15
+   "found": 14,
+   "upcoming": 14
   },
   {
    "id": "sarepta",
    "ok": true,
-   "found": 235,
-   "upcoming": 235
+   "found": 245,
+   "upcoming": 245
   },
   {
    "id": "bjorliheimen",
@@ -342,8 +342,8 @@
   {
    "id": "evangeliesenteret",
    "ok": true,
-   "found": 16,
-   "upcoming": 16
+   "found": 15,
+   "upcoming": 15
   },
   {
    "id": "sandom",
@@ -378,8 +378,8 @@
   {
    "id": "nms",
    "ok": true,
-   "found": 43,
-   "upcoming": 43
+   "found": 49,
+   "upcoming": 49
   },
   {
    "id": "kvinnerinettverk",
@@ -408,8 +408,8 @@
   {
    "id": "ostrefrikirke",
    "ok": true,
-   "found": 5,
-   "upcoming": 5
+   "found": 6,
+   "upcoming": 6
   },
   {
    "id": "delk",
@@ -447,102 +447,6 @@
    ],
    "id": "sarepta-8b45ad2148",
    "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-09T18:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Larvik (Baptistkirka) Ryes gate 22",
-   "address": "Larvik (Baptistkirka) Ryes gate 22",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Dan Hessellund",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-fcfd5aa29a",
-   "geo": null
-  },
-  {
-   "organizer_id": "solbukta",
-   "title": "Jul i bukta: Jubileum 9. des (Utsolgt)",
-   "start": "2026-12-09T19:00:00+01:00",
-   "url": "https://solbukta.no/arrangement/jul-i-bukta-jubileum-9-desember/",
-   "end": "2026-12-09T22:00:00+01:00",
-   "all_day": false,
-   "image": "https://solbukta.no/wp-content/uploads/2026/08/Jul-i-bukta-10-nettbilde-med-kollasje-og-1900-solgte.jpg",
-   "venue": "Solbukta",
-   "address": "Solbuktaveien 33, 1621, Gresvik",
-   "category": "ALkoholfritt",
-   "registration": false,
-   "price": "kr935,00",
-   "description": "I år er det 10 år siden vi startet med våre alkoholfrie julebord! Det betyr at i november/desember 2026 blir det JUBILEUMSSHOW! Alt blir som før, med buffet-middag, dessert, kaffe og juleshow. Showet er nytt hvert år, og i 2026 blir det nok litt «highlights»! 🙂 Renate og Morten med det samme fantastiske bandet inviterer igjen til juleshow med julestemning, julebudskap og humor! JUBILEUMSTILBUD!…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "solbukta-cd2384a577",
-   "geo": null
-  },
-  {
-   "organizer_id": "evangeliesenteret",
-   "title": "Kristi Menighet Kampen",
-   "start": "2026-12-09T19:00:00+01:00",
-   "url": "https://www.evangeliesenteret.no/arrangementer",
-   "end": "2026-12-09T20:00:00+01:00",
-   "all_day": false,
-   "image": null,
-   "venue": "Kristi Menighet Kampen",
-   "address": "Kristi Menighet Kampen",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Christina Andersson Senter: Østerbo Opprinnelig dato: 9. (måned 12, 2026) Sluttid ikke oppgitt i kilden. Foreløpig varighet: 1 time.",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "evangeliesenteret-cd722f7f5b",
-   "geo": null
-  },
-  {
-   "organizer_id": "modumbad",
-   "title": "FESTSALKORET – JUL",
-   "start": "2026-12-09T19:30:00+01:00",
-   "url": "https://www.modum-bad.no/event/festsalkoret-jul-091226/",
-   "end": null,
-   "all_day": false,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2026/10/eventbilde_bredde_logo_festsalkoretlogo.jpg",
-   "venue": "Festsalen",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "modumbad-5e52ca24c8",
-   "geo": [
-    59.93037,
-    10.76088,
-    "Oslo"
-   ]
   },
   {
    "organizer_id": "modumbad",
@@ -1137,6 +1041,29 @@
    "geo": null
   },
   {
+   "organizer_id": "ostrefrikirke",
+   "title": "Bønn og lovsang",
+   "start": "2026-12-16T07:30:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8791817",
+   "end": "2026-12-16T08:00:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "ostrefrikirke-cca28697ce",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2026-12-16T19:00:00+01:00",
@@ -1614,6 +1541,33 @@
    ]
   },
   {
+   "organizer_id": "nms",
+   "title": "Arrangement på Kjeldsund våren 2027",
+   "start": "2027-01-03T00:00:00+01:00",
+   "url": "https://nms.no/arrangement/arrangement-pa-kjeldsund-varen-2027",
+   "end": "2027-06-30T00:00:00+02:00",
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b195365fd188d697bf193dc_Kjeldsund%20bygning.%20Foto_%20May%20Lisbeth%20H%20Aurdal.jpg",
+   "venue": "Møre",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-083ecf2969",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
+  },
+  {
    "organizer_id": "ostrefrikirke",
    "title": "Jule og nyttårsgudstjeneste",
    "start": "2027-01-03T11:00:00+01:00",
@@ -1901,6 +1855,33 @@
     60.39431,
     5.32592,
     "Vestland"
+   ]
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Jubileumsfest - Auestbasaren 150 år",
+   "start": "2027-01-09T00:00:00+01:00",
+   "url": "https://nms.no/arrangement/jubileumsfest---auestbasaren-150-ar",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1926a18ae9d06816e2def9_Hjerte%20vinter.jpeg",
+   "venue": "Stavanger",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-9a59a53a3c",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
    ]
   },
   {
@@ -2907,7 +2888,7 @@
    "category": "Bibelcamp",
    "registration": false,
    "price": "kr550,00-kr995,00",
-   "description": "Vi håper det har blitt en tradisjon for flere enn oss! 🙂 Lørdag 23. januar 2027 blir det igjen «For Menn only» på Solbukta! Vi har hatt flere fantastiske samlinger med foredrag, musikk, andakt og fellesskap…..og god mat! For Menn Only `27 blir minst like bra som tidligere år. Vi fikk feedback etter forrige gang at det kanskje kunne vært litt mer innhold. Det jobbes med nå, både mer tale og mer…",
+   "description": "Vi håper det har blitt en tradisjon for flere enn oss! 🙂 Lørdag 23. januar 2027 blir det igjen «For Menn only» på Solbukta! Vi har hatt flere fantastiske samlinger med foredrag, musikk, andakt og fellesskap…..og god mat! PROGRAM: Kl 12.00 : oppmøte (først og fremst for de som skal overnatte=innlosjering) Kl 13.00: Lunsj og velkommen Kl 14.00: Tid til en cowboy-strekk på rommet Kl 14.30:…",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -3753,6 +3734,29 @@
    ]
   },
   {
+   "organizer_id": "modumbad",
+   "title": "Fullt – Villa Sana – kurs for leger uke 5",
+   "start": "2027-02-02T00:00:00+01:00",
+   "url": "https://www.modum-bad.no/event/kurs-for-leger-uke-5-27/",
+   "end": null,
+   "all_day": true,
+   "image": "https://www.modum-bad.no/wp-content/uploads/2021/06/sop.jpeg",
+   "venue": "Villa Sana",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Kurs"
+   ],
+   "id": "modumbad-bda4c4ffcd",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Bibelundervisning Time 3 (Distriktsbibelskole – Molde bedehus)",
    "start": "2027-02-02T19:00:00+01:00",
@@ -3855,6 +3859,29 @@
     7.1696,
     "Møre og Romsdal"
    ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Velsvik bedehus",
+   "start": "2027-02-03T19:30:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Velsvik bedehus",
+   "address": "Velsvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ståle Tønnesen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-0aa22fbdd0",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -4609,6 +4636,29 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-02-12T19:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Ulsteinvik bedehus",
+   "address": "Ulsteinvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Dan Hessellund",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-96271058d8",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Samling (Møteuke Valdres )",
    "start": "2027-02-13T00:00:00+01:00",
    "url": "https://misarepta.no/kalender/",
@@ -4729,6 +4779,33 @@
    ],
    "id": "evangeliesenteret-a75d251ece",
    "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Ettermiddagsmøte",
+   "start": "2027-02-14T17:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Giske bedehus",
+   "address": "Giske bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Dan Hessellund",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2dd9e0a2b3",
+   "geo": [
+    62.50493,
+    6.04758,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -5818,12 +5895,12 @@
   },
   {
    "organizer_id": "nms",
-   "title": "Manns-weekend 2027",
+   "title": "NMS Manns-weekend på Vassbotten 2027",
    "start": "2027-03-12T00:00:00+01:00",
-   "url": "https://nms.no/arrangement/manns-weekend-2027",
+   "url": "https://nms.no/arrangement/manns---weekend-pa-vassbotten",
    "end": "2027-03-13T00:00:00+01:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6afda60cca285f9eb9e40437_Mannsweekend-1440x720_2.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.jpeg",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -5836,11 +5913,38 @@
    "types": [
     "Annet"
    ],
-   "id": "nms-7bf7fa4f52",
+   "id": "nms-f9a8df3714",
    "geo": [
     62.84528,
     7.51819,
     "Møre og Romsdal"
+   ]
+  },
+  {
+   "organizer_id": "nms",
+   "title": "NMS Manns-weekend på Vassbotten 2027",
+   "start": "2027-03-12T00:00:00+01:00",
+   "url": "https://nms.no/arrangement/manns-weekend-pa-vassbotten-i-tingvoll",
+   "end": "2027-03-13T00:00:00+01:00",
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.jpeg",
+   "venue": "Trøndelag",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-a0f5455ecc",
+   "geo": [
+    63.87759,
+    10.19505,
+    "Trøndelag"
    ]
   },
   {
@@ -5914,7 +6018,7 @@
   },
   {
    "organizer_id": "nms",
-   "title": "Områdestemne for Nordre og Austre Sunnmøre",
+   "title": "Områdestemne for Nordre og Austre Sunnmøre 2027",
    "start": "2027-03-14T00:00:00+01:00",
    "url": "https://nms.no/arrangement/omradestemne-for-nordre-og-austre-sunnmore",
    "end": null,
@@ -6221,7 +6325,7 @@
    "image": "https://www.normisjon.no/content/uploads/2026/11/avel-chuklanov-8__IZFB9AD8-unsplash-scaled.jpg",
    "venue": "Nepal",
    "address": null,
-   "category": "Internasjonalt",
+   "category": "Acta - barn og unge i Normisjon",
    "registration": false,
    "price": "kr22500",
    "description": "Har du lyst til å oppleve Nepal, møte mennesker fra en annen kultur og få et innblikk i hvordan kirker og misjonsarbeid kan se ut på andre siden av verden? I påsken 2027 reiser KOMPIS/Acta – barn og unge i Normisjon på misjonstur til Nepal! Sammen skal de besøke Normisjons prosjekter, møte lokale kristne og kirker, oppleve Nepals kultur og natur – og feire påske sammen med våre venner i Nepal.…",
@@ -6229,8 +6333,6 @@
    "region": null,
    "paid": false,
    "types": [
-    "Møte",
-    "Reise",
     "Barn og unge"
    ],
    "id": "normisjon-117827aed8",
@@ -6295,6 +6397,29 @@
     8.21579,
     "Innlandet"
    ]
+  },
+  {
+   "organizer_id": "normisjon",
+   "title": "Mission Week – Påsken 2027",
+   "start": "2027-03-20T00:00:00+01:00",
+   "url": "https://www.normisjon.no/arrangement/mission-week-pasken-2027/",
+   "end": "2027-03-25T23:59:59+01:00",
+   "all_day": true,
+   "image": "https://www.normisjon.no/content/uploads/2026/09/IMG_4757-scaled.jpg",
+   "venue": "Tsjekkia",
+   "address": null,
+   "category": "Europa",
+   "registration": false,
+   "price": null,
+   "description": "Har du lyst å bli med på misjonstur? Sted: Litvínov, Tsjekkia Dato: 20.–25. mars 2027 Tsjekkia er et av de mest sekulariserte landene i Europa, og Litvínov ligger i en region med svært få kristne. Her samarbeider vi med ungdomsgruppen Jesus Punks, som gjennom flere år har sett ungdommer komme til tro gjennom lignende misjonsuker. Nå ønsker de igjen å invitere norske ungdommer til å være med og…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "normisjon-765d78c06b",
+   "geo": null
   },
   {
    "organizer_id": "nms",
@@ -6932,6 +7057,29 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Kveldsmøte (Møtedager)",
+   "start": "2027-04-10T18:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Ulsteinvik bedehus",
+   "address": "Ulsteinvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Jan-Tore Olsen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-3a5c8f8195",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Kveldsmøte (Møteuke)",
    "start": "2027-04-10T19:30:00+02:00",
    "url": "https://misarepta.no/kalender/",
@@ -6974,6 +7122,56 @@
     "Møte"
    ],
    "id": "sarepta-e20e740b93",
+   "geo": null
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Områdestemne for Nordmøre 2027",
+   "start": "2027-04-11T00:00:00+02:00",
+   "url": "https://nms.no/arrangement/omradestemne-for-nordmore-2027",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194975efeb1bb64d9d5298_20240530_171755.jpg",
+   "venue": "Møre",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-dfa256b39c",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Formiddagsmøte (Møtedager)",
+   "start": "2027-04-11T11:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Ulsteinvik bedehus",
+   "address": "Ulsteinvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Jan-Tore Olsen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-6bf2c3f873",
    "geo": null
   },
   {
@@ -7027,6 +7225,29 @@
    "geo": null
   },
   {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte (Møtedager)",
+   "start": "2027-04-12T19:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Ulsteinvik bedehus",
+   "address": "Ulsteinvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Jan-Tore Olsen",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-64fd007fb5",
+   "geo": null
+  },
+  {
    "organizer_id": "sandom",
    "title": "Ignatiansk retreat. 5 døgn",
    "start": "2027-04-12T19:00:00+02:00",
@@ -7048,6 +7269,33 @@
    ],
    "id": "sandom-a26af5b213",
    "geo": null
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Områdestemne for Søre Sunnmøre 2027",
+   "start": "2027-04-13T00:00:00+02:00",
+   "url": "https://nms.no/arrangement/omradestemne-for-sore-sunnmore-2027",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194cf9820862524a82c36d_Krokus.jpg",
+   "venue": "Møre",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-cf610b39fc",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7229,6 +7477,33 @@
    ],
    "id": "sarepta-3efe498e40",
    "geo": null
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Områdestemne for Romsdal område 2027",
+   "start": "2027-04-25T00:00:00+02:00",
+   "url": "https://nms.no/arrangement/omradestemne-for-romsdal-omrade-2027",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b19507eb54186b0f6750080_Epleblomst.%20Pasja1000%20fra%20Pixabay.jpg",
+   "venue": "Møre",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "nms-8748e7ba7d",
+   "geo": [
+    62.84528,
+    7.51819,
+    "Møre og Romsdal"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -7689,6 +7964,52 @@
    ]
   },
   {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-05-07T18:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Frivilligsentralen",
+   "address": "Frivilligsentralen, Vågå",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-205615dba7",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Formiddagsmøte",
+   "start": "2027-05-08T12:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Frivilligsentralen",
+   "address": "Frivilligsentralen, Vågå",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8f96a907c2",
+   "geo": null
+  },
+  {
    "organizer_id": "delk",
    "title": "Konfirmasjon Vestfold",
    "start": "2027-05-09T00:00:00+02:00",
@@ -7713,6 +8034,33 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Ettermiddagsmøte",
+   "start": "2027-05-09T17:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Skjåk (Blåbærmyra 21)",
+   "address": "Skjåk (Blåbærmyra 21)",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-34366bd7b3",
+   "geo": [
+    61.87816,
+    8.27364,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Esekiels bok og Israel og Hebreerbrevet",
    "start": "2027-05-10T00:00:00+02:00",
    "url": "https://misarepta.no/kalender/",
@@ -7732,6 +8080,29 @@
     "Annet"
    ],
    "id": "sarepta-08cf0d3450",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Formiddagsmøte",
+   "start": "2027-05-10T11:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Betel Hjelledalen",
+   "address": "Betel Hjelledalen",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-88b0c862d4",
    "geo": null
   },
   {
@@ -7782,6 +8153,29 @@
     "Møte"
    ],
    "id": "sarepta-8f324e2a4c",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Formiddagstreff",
+   "start": "2027-05-12T12:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Ulsteinvik bedehus",
+   "address": "Ulsteinvik bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-9c6378f0d0",
    "geo": null
   },
   {
@@ -8416,6 +8810,56 @@
    ],
    "id": "sarepta-c70f9ab4e9",
    "geo": null
+  },
+  {
+   "organizer_id": "normisjon",
+   "title": "Mission week – Tsjekkia",
+   "start": "2027-06-20T00:00:00+02:00",
+   "url": "https://www.normisjon.no/arrangement/mission-week-tsjekkia/",
+   "end": "2027-06-27T23:59:59+02:00",
+   "all_day": true,
+   "image": "https://www.normisjon.no/content/uploads/2026/09/IMG_8328-2048x1516-1.jpeg",
+   "venue": "Tsjekkia",
+   "address": null,
+   "category": "Europa",
+   "registration": false,
+   "price": null,
+   "description": "Har du lyst å bli med på misjonstur? Sted: Silesia, nord i Tsjekkia Dato: 20.-27.juni I Silesia sender vi flere team til ulike byer og landsbyer. Sammen med lokale ungdomsgrupper inviterer vi barn og ungdom til aktiviteter, konkurranser og samlinger hvor vi bygger relasjoner, deler troen vår og hjelper mennesker inn i kristne fellesskap. Dette er en uke fylt med vennskap, glede og spennende…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "normisjon-40f19ed335",
+   "geo": null
+  },
+  {
+   "organizer_id": "normisjon",
+   "title": "Mission week – Slovakia",
+   "start": "2027-06-20T00:00:00+02:00",
+   "url": "https://www.normisjon.no/arrangement/mission-week-slovakia/",
+   "end": "2027-06-27T23:59:59+02:00",
+   "all_day": true,
+   "image": "https://www.normisjon.no/content/uploads/2026/12/martin-katler-6PwyzRpf13w-unsplash-scaled.jpg",
+   "venue": "Slovakia",
+   "address": null,
+   "category": "Europa",
+   "registration": false,
+   "price": null,
+   "description": "Har du lyst å bli med på misjontur? Sted: Slovakia Dato: 20.-27.juni I Slovakia samarbeider vi med lokale lutherske menigheter og ungdomsgrupper. Teamet besøker skoler, forteller om Norge og inviterer til ungdomssamlinger i menigheten. Gjennom aktiviteter, fellesskap og samtaler om tro får vi mulighet til å bli kjent med unge mennesker og støtte det lokale kristne arbeidet. Praktisk informasjon:…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Barn og unge"
+   ],
+   "id": "normisjon-890003ed35",
+   "geo": [
+    59.91645,
+    10.70353,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "sandom",

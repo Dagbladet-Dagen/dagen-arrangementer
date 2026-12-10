@@ -13,6 +13,8 @@
 "bedehuskirken lyngdal": null,
 "betania kristiansand": null,
 "betania kristiansand, betania kristiansand": null,
+"betel hjelledalen": null,
+"betel hjelledalen, betel hjelledalen": null,
 "betlehem, bergen": [
 60.3933,
 5.31643,
@@ -137,6 +139,7 @@
 "fredrikstad baptistkirken, fredrikstad baptistkirken": null,
 "frikstad bedehus": null,
 "frikstad bedehus, frikstad bedehus": null,
+"frivilligsentralen, vågå": null,
 "frøyland forsamlingshus": [
 58.77487,
 5.72448,
@@ -155,6 +158,11 @@
 "førstseminar: sogndalen frikirke": null,
 "gilja bedehus": null,
 "gilja bedehus, gilja bedehus": null,
+"giske bedehus": [
+62.50493,
+6.04758,
+"Møre og Romsdal"
+],
 "gjærbrøndveien 284, 4886 roresand": [
 58.35021,
 8.53052,
@@ -285,6 +293,7 @@
 7.80454,
 "Møre og Romsdal"
 ],
+"kultur- og misjonsreise til ungarns hovedstad: budapest": null,
 "kvenhaugo 11, 3560": [
 60.86949,
 8.39664,
@@ -430,6 +439,16 @@ null
 "selje bedehus, selje bedehus": null,
 "sjøholt bedehus": null,
 "sjøholt bedehus, sjøholt bedehus": null,
+"skjåk (blåbærmyra 21)": [
+61.87816,
+8.27364,
+"Innlandet"
+],
+"slovakia": [
+59.91645,
+10.70353,
+"Oslo"
+],
 "smøla (råket bedehus)": null,
 "smøla (råket bedehus), smøla (råket bedehus)": null,
 "sogndalen frikirke": null,
@@ -503,9 +522,14 @@ null
 10.19505,
 "Trøndelag"
 ],
+"tsjekkia": null,
+"ulsteinvik bedehus": null,
+"ulsteinvik bedehus, ulsteinvik bedehus": null,
 "vanylven, fiskå bedehus": null,
 "vea bedehus, karmøy": null,
 "vegårdshei normisjon, 4985 vegårdshei": null,
+"velsvik bedehus": null,
+"velsvik bedehus, velsvik bedehus": null,
 "venneslavegen 235,4708 vennesla": [
 58.25462,
 7.96798,
@@ -523,6 +547,7 @@ null
 ],
 "vikeså misjonshus": null,
 "villa competencia": null,
+"villa sana": null,
 "volda bedehus": [
 62.15768,
 5.94799,
