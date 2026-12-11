@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:37:16+01:00",
+ "generated_at": "2026-12-11T20:29:04+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -71,8 +71,8 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 55,
-   "upcoming": 55
+   "found": 56,
+   "upcoming": 56
   },
   {
    "id": "betlehem",
@@ -979,7 +979,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Kun 1 ledig rom! · Turteam: Arve Mork · Fulltegnet",
+   "description": "Eksotiske opplevelser · Turteam: Arve Mork · Fulltegnet",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -3934,6 +3934,29 @@
    "geo": null
   },
   {
+   "organizer_id": "dni",
+   "title": "Kultur- og misjonsreise til Budapest",
+   "start": "2027-05-26T08:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/kultur-og-misjonsreise-til-budapest/",
+   "end": "2027-05-31T17:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Bli med på tur til en av Europas vakreste hovedsteder med elva Donau som en pulserende åre gjennom byen. Flotte severdigheter, vakker arkitektur, yrende folkeliv, kultur, historie og spennende møter med det jødiske samfunnet i byen. Turen er et samarbeid mellom plussreiser og Israelmisjonen. Mer info om program og påmelding her: https://plussreiser.no/reiser/budapest",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Reise"
+   ],
+   "id": "dni-6a026fd38c",
+   "geo": null
+  },
+  {
    "organizer_id": "plussreiser",
    "title": "Bodensjøen rundt",
    "start": "2027-05-27T00:00:00+02:00",
@@ -4096,7 +4119,7 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Eventyrøya i Østersjøen · Turteam: Ragnar Ringvoll og Svein Bjarne Aase · Kommer snart",
+   "description": "Eventyrøya i Østersjøen · Turteam: Ragnar Ringvoll og Svein Bjarne Aase",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -4258,7 +4281,7 @@
    "organizer_id": "plussreiser",
    "title": "Trondheim - Falstad - Stiklestad",
    "start": "2027-07-25T00:00:00+02:00",
-   "url": "https://plussreiser.no/reiser/trondheim-falstad-stiklestad",
+   "url": "https://plussreiser.no/reiser/dni-stiklestad27",
    "end": "2027-07-29T00:00:00+02:00",
    "all_day": true,
    "image": "https://plussreiser.no/imager/4efae5974f5f46415e3e4195c312a1fb/648648/Nidarosdomen-flyfoto-shutterstock_1141487777_3ac0340aebf89a786ab5845b81fce709.jpg",
@@ -4267,14 +4290,14 @@
    "category": "Reise",
    "registration": false,
    "price": null,
-   "description": "Historiske Trøndelag · Turteam: Benedicte Heitmann og Rolf Gunnar Heitmann · Kommer snart",
+   "description": "Historiske Trøndelag · Turteam: Benedicte Heitmann og Rolf Gunnar Heitmann",
    "organizer_name": null,
    "region": null,
    "paid": false,
    "types": [
     "Reise"
    ],
-   "id": "plussreiser-abf22e6892",
+   "id": "plussreiser-1ef9e77b54",
    "geo": null
   },
   {
