@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T00:38:05+01:00",
+ "generated_at": "2026-12-12T00:58:44+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -318,14 +318,14 @@
   {
    "id": "solbukta",
    "ok": true,
-   "found": 13,
-   "upcoming": 13
+   "found": 12,
+   "upcoming": 12
   },
   {
    "id": "sarepta",
    "ok": true,
-   "found": 245,
-   "upcoming": 245
+   "found": 243,
+   "upcoming": 243
   },
   {
    "id": "bjorliheimen",
@@ -378,8 +378,8 @@
   {
    "id": "nms",
    "ok": true,
-   "found": 49,
-   "upcoming": 49
+   "found": 50,
+   "upcoming": 50
   },
   {
    "id": "kvinnerinettverk",
@@ -397,7 +397,7 @@
    "id": "modumbad",
    "ok": true,
    "found": 10,
-   "upcoming": 7
+   "upcoming": 10
   },
   {
    "id": "innkyrkja",
@@ -419,9 +419,9 @@
   },
   {
    "id": "imf",
-   "ok": false,
-   "error": "Klarte ikke å hente https://imf.no/arrangement/: 403 Client Error: Forbidden for url: https://imf.no/arrangement/",
-   "kept_from_last_run": 1
+   "ok": true,
+   "found": 1,
+   "upcoming": 1
   }
  ],
  "events": [
@@ -447,83 +447,6 @@
    ],
    "id": "sarepta-8b45ad2148",
    "geo": null
-  },
-  {
-   "organizer_id": "solbukta",
-   "title": "Jul i bukta: jubileum 11. des (Utsolgt)",
-   "start": "2026-12-11T19:00:00+01:00",
-   "url": "https://solbukta.no/arrangement/jul-i-bukta-jubileum-11-desember/",
-   "end": "2026-12-11T22:00:00+01:00",
-   "all_day": false,
-   "image": "https://solbukta.no/wp-content/uploads/2026/08/Jul-i-bukta-10-2026-nettbilde.png",
-   "venue": "Solbukta",
-   "address": "Solbuktaveien 33, 1621, Gresvik",
-   "category": "ALkoholfritt",
-   "registration": false,
-   "price": "kr935,00",
-   "description": "I år er det 10 år siden vi startet med våre alkoholfrie julebord! Det betyr at i november/desember 2026 blir det JUBILEUMSSHOW! Alt blir som før, med buffet-middag, dessert, kaffe og juleshow. Showet er nytt hvert år, og i 2026 blir det nok litt «highlights»! 🙂 Renate og Morten med det samme fantastiske bandet inviterer igjen til juleshow med julestemning, julebudskap og humor! JUBILEUMSTILBUD!…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "solbukta-b71ca28097",
-   "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte (Møter Reme bedehus)",
-   "start": "2026-12-11T19:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Reme bedehus",
-   "address": "Reme bedehus",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Ole Gunnar Hegle",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-6c2743d8d5",
-   "geo": [
-    58.05134,
-    7.19439,
-    "Agder"
-   ]
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte (Møter Reme bedehus)",
-   "start": "2026-12-11T20:15:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Reme bedehus",
-   "address": "Reme bedehus",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Ole Gunnar Hegle",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-1ce277cbb6",
-   "geo": [
-    58.05134,
-    7.19439,
-    "Agder"
-   ]
   },
   {
    "organizer_id": "sarepta",
@@ -834,7 +757,7 @@
    "category": "Bangladesh",
    "registration": false,
    "price": null,
-   "description": "Bli med til Bangladesh, uten å pakke kofferten! 🇧🇩 Mirjam og Fredrik har nettopp vært på tur og tar oss med til menneskene de møtte, stedene de besøkte og arbeidet Normisjon er en del av. Et webinar for deg som er nysgjerrig, enten du kjenner Bangladesh godt eller nesten ikke i det hele tatt. Digitalt arrangement!",
+   "description": "Bli med til Bangladesh, uten å pakke kofferten! 🇧🇩 Mirjam og Fredrik har nettopp vært på tur og tar oss med til menneskene de møtte, stedene de besøkte og arbeidet Normisjon er en del av. Et webinar for deg som er nysgjerrig, enten du kjenner Bangladesh godt eller nesten ikke i det hele tatt. Digitalt arrangement! Se «Delta på denne lenken» knappen for lenke til webinaret.",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -1967,9 +1890,9 @@
   },
   {
    "organizer_id": "mf",
-   "title": "Semesteråpningsgudstjeneste vår 2026",
+   "title": "Semesteråpningsgudstjeneste vår 2027",
    "start": "2027-01-13T10:15:00+01:00",
-   "url": "https://mf.no/arrangementer/semesterapningsgudstjeneste-var-2026-0",
+   "url": "https://mf.no/arrangementer/semesterapningsgudstjeneste-var-2027",
    "end": null,
    "all_day": false,
    "image": null,
@@ -1985,7 +1908,7 @@
    "types": [
     "Gudstjeneste"
    ],
-   "id": "mf-741cdc1bca",
+   "id": "mf-9cd9f6577a",
    "geo": null
   },
   {
@@ -2194,6 +2117,33 @@
    ],
    "id": "sarepta-aa7ce97a41",
    "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-01-16T18:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Gyland Bedehus",
+   "address": "Gyland Bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-922dab1c34",
+   "geo": [
+    58.37705,
+    6.83643,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "sarepta",
@@ -2728,6 +2678,33 @@
    ],
    "id": "sarepta-d2a1c54cf7",
    "geo": null
+  },
+  {
+   "organizer_id": "modumbad",
+   "title": "Veiledningsgruppe i TORP",
+   "start": "2027-01-22T09:00:00+01:00",
+   "url": "https://www.modum-bad.no/event/veiledningsgruppe-i-torp/",
+   "end": null,
+   "all_day": false,
+   "image": "https://www.modum-bad.no/wp-content/uploads/2025/04/EVENT_Recovery.jpg",
+   "venue": "Eilert Sundts gate 34, Oslo",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "modumbad-260a05038d",
+   "geo": [
+    59.92258,
+    10.71908,
+    "Oslo"
+   ]
   },
   {
    "organizer_id": "modumbad",
@@ -3765,6 +3742,33 @@
    "geo": null
   },
   {
+   "organizer_id": "modumbad",
+   "title": "The Real Thing // Festsalen",
+   "start": "2027-02-03T20:00:00+01:00",
+   "url": "https://www.modum-bad.no/event/the-real-thing-030227/",
+   "end": null,
+   "all_day": false,
+   "image": "https://www.modum-bad.no/wp-content/uploads/2026/11/TheRealThing.jpg",
+   "venue": "Festsalen",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "modumbad-3537c0a200",
+   "geo": [
+    59.93037,
+    10.76088,
+    "Oslo"
+   ]
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Bibelundervisning Time 6 (Distriktsbibelskole – Molde bedehus)",
    "start": "2027-02-03T20:15:00+01:00",
@@ -3817,6 +3821,29 @@
     10.80632,
     "Oslo"
    ]
+  },
+  {
+   "organizer_id": "modumbad",
+   "title": "”Å velge livet” – kirkens ansvar i møte med selvmord",
+   "start": "2027-02-04T09:00:00+01:00",
+   "url": "https://www.modum-bad.no/event/fagdagsjelesorg-feb-27/",
+   "end": null,
+   "all_day": false,
+   "image": "https://www.modum-bad.no/wp-content/uploads/2026/05/Fagdag_velgelivet_event.jpg",
+   "venue": "Villa Competencia",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "modumbad-7074e9a763",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -10036,6 +10063,33 @@
    ],
    "id": "kvinnerinettverk-af2b4291b2",
    "geo": null
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Regionstevne i Grødem kirke",
+   "start": "2027-09-18T00:00:00+02:00",
+   "url": "https://nms.no/arrangement/regionsstevne-i-grodem-kirke",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1ba6f65e18c9bfdf53d688_IMG_8646%201.PNG",
+   "venue": "Stavanger",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Stevne"
+   ],
+   "id": "nms-124ff1ab37",
+   "geo": [
+    58.96997,
+    5.73181,
+    "Rogaland"
+   ]
   },
   {
    "organizer_id": "peterstiftelsen",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:29:04+01:00",
+ "generated_at": "2026-12-12T00:58:00+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -77,8 +77,8 @@
   {
    "id": "betlehem",
    "ok": true,
-   "found": 47,
-   "upcoming": 47
+   "found": 45,
+   "upcoming": 45
   },
   {
    "id": "hemsedal",
@@ -106,60 +106,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "betlehem",
-   "title": "Fredagsklubben",
-   "start": "2026-12-11T19:00:00+01:00",
-   "url": "https://www.betlehem.no/arrangementer/fredagsklubben-mb28b",
-   "end": null,
-   "all_day": false,
-   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/69302c53e54dc90e7ddffeea_Fredagsklubben.png",
-   "venue": null,
-   "address": null,
-   "category": "Barn",
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Barn og unge"
-   ],
-   "id": "betlehem-342c9d9e49",
-   "geo": [
-    60.3933,
-    5.31643,
-    "Vestland"
-   ]
-  },
-  {
-   "organizer_id": "betlehem",
-   "title": "YA",
-   "start": "2026-12-11T19:30:00+01:00",
-   "url": "https://www.betlehem.no/arrangementer/ya-62",
-   "end": null,
-   "all_day": false,
-   "image": "https://cdn.prod.website-files.com/62fdfdb5bdc81d9bffe891f1/6929a49f423d04108595ddbf_YA.png",
-   "venue": null,
-   "address": null,
-   "category": "Tenåring",
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Barn og unge"
-   ],
-   "id": "betlehem-d0fbd39352",
-   "geo": [
-    60.3933,
-    5.31643,
-    "Vestland"
-   ]
-  },
   {
    "organizer_id": "betlehem",
    "title": "Gudstjeneste",
