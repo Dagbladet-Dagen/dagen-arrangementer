@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:58:44+01:00",
+ "generated_at": "2026-12-13T18:38:52+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -318,14 +318,14 @@
   {
    "id": "solbukta",
    "ok": true,
-   "found": 12,
-   "upcoming": 12
+   "found": 11,
+   "upcoming": 11
   },
   {
    "id": "sarepta",
    "ok": true,
-   "found": 243,
-   "upcoming": 243
+   "found": 242,
+   "upcoming": 242
   },
   {
    "id": "bjorliheimen",
@@ -335,9 +335,9 @@
   },
   {
    "id": "imf-sunnmore",
-   "ok": true,
-   "found": 2,
-   "upcoming": 2
+   "ok": false,
+   "error": "Klarte ikke å hente https://sim-imf.no/?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&action=export_events&no_html=true: HTTPSConnectionPool(host='sim-imf.no', port=443): Max retries exceeded with url: /?plugin=all-in-one-event-calendar&controller=ai1ec_exporter_controller&ac",
+   "kept_from_last_run": 2
   },
   {
    "id": "evangeliesenteret",
@@ -347,9 +347,9 @@
   },
   {
    "id": "sandom",
-   "ok": true,
-   "found": 19,
-   "upcoming": 19
+   "ok": false,
+   "error": "Klarte ikke å hente https://sandom.no/events.ics: HTTPSConnectionPool(host='sandom.no', port=443): Max retries exceeded with url: /events.ics (Caused by NewConnectionError(\"HTTPSConnection(host='sandom.no', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+   "kept_from_last_run": 19
   },
   {
    "id": "dism",
@@ -447,156 +447,6 @@
    ],
    "id": "sarepta-8b45ad2148",
    "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Bibeltime (Bibelhelg Kjosen bedehus)",
-   "start": "2026-12-12T16:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Kjosen bedehus",
-   "address": "Kjosen bedehus",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Dan Hessellund",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-e4ef27eb71",
-   "geo": [
-    59.15223,
-    9.01758,
-    "Telemark"
-   ]
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Bibeltime (Møtehelg Målselv misjonskirke på Andslimoen)",
-   "start": "2026-12-12T17:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Målselv misjonskirke på Andslimoen",
-   "address": "Målselv misjonskirke på Andslimoen",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Jan-Tore Olsen",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-5a61137a43",
-   "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Bibeltime (Bibelhelg Kjosen bedehus)",
-   "start": "2026-12-12T17:30:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Kjosen bedehus",
-   "address": "Kjosen bedehus",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Dan Hessellund",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-a4e97b9233",
-   "geo": [
-    59.15223,
-    9.01758,
-    "Telemark"
-   ]
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Bibeltime (Møtehelg Målselv misjonskirke på Andslimoen)",
-   "start": "2026-12-12T18:30:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Målselv misjonskirke på Andslimoen",
-   "address": "Målselv misjonskirke på Andslimoen",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Jan-Tore Olsen",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-14a6908361",
-   "geo": null
-  },
-  {
-   "organizer_id": "solbukta",
-   "title": "Jul i bukta: jubileum 12. des.",
-   "start": "2026-12-12T19:00:00+01:00",
-   "url": "https://solbukta.no/arrangement/jul-i-bukta-jubileum-12-desember/",
-   "end": "2026-12-12T22:00:00+01:00",
-   "all_day": false,
-   "image": "https://solbukta.no/wp-content/uploads/2026/08/Jul-i-bukta-10-2026-nettbilde.png",
-   "venue": "Solbukta",
-   "address": "Solbuktaveien 33, 1621, Gresvik",
-   "category": "Jul",
-   "registration": false,
-   "price": "kr935,00",
-   "description": "I år er det 10 år siden vi startet med våre alkoholfrie julebord! Det betyr at i november/desember 2026 blir det JUBILEUMSSHOW! Alt blir som før, med buffet-middag, dessert, kaffe og juleshow. Showet er nytt hvert år, og i 2026 blir det nok litt «highlights»! 🙂 Renate og Morten med det samme fantastiske bandet inviterer igjen til juleshow med julestemning, julebudskap og humor! JUBILEUMSTILBUD!…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "solbukta-f7ab812ef8",
-   "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-12T19:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Hurdal (Solhøy bedehus)",
-   "address": "Hurdal (Solhøy bedehus)",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Hans Bergane",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-ac644402c8",
-   "geo": [
-    60.47895,
-    11.02206,
-    "Akershus"
-   ]
   },
   {
    "organizer_id": "innkyrkja",
@@ -7614,7 +7464,7 @@
    "category": null,
    "registration": false,
    "price": null,
-   "description": null,
+   "description": "Taler: Ole Andreas Meling",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -7641,7 +7491,7 @@
    "category": null,
    "registration": false,
    "price": null,
-   "description": null,
+   "description": "Taler: Ole Andreas Meling",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -10063,6 +9913,33 @@
    ],
    "id": "kvinnerinettverk-af2b4291b2",
    "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Dobbel bibeltime",
+   "start": "2027-09-17T19:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Evje bedehus",
+   "address": "Evje bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Kristian Fagerli",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8599f7f915",
+   "geo": [
+    58.60616,
+    7.87858,
+    "Agder"
+   ]
   },
   {
    "organizer_id": "nms",
