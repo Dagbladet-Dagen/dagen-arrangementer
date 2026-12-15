@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Forslag – Dagen Arrangementer</title>
+<link rel="icon" href="merke.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&display=swap">
+<link rel="stylesheet" href="stil.css?v=20261215b">
+<style>
+  body { background:#F4F1EC; }
+  .phero { position:relative; overflow:hidden; color:#fff; background:var(--red-dark); isolation:isolate; }
+  .phero::before { content:""; position:absolute; inset:0; z-index:-2; background:
+      radial-gradient(1000px 520px at 10% 0%, #D4252B 0%, transparent 60%),
+      radial-gradient(900px 700px at 100% 100%, #5E0A0E 0%, transparent 60%), var(--red-dark); }
+  .phero .ph-img { position:absolute; inset:0; z-index:-1; background-size:cover; background-position:center; opacity:.18; mix-blend-mode:luminosity; will-change:transform; }
+  .phero .wrap { padding-top:60px; padding-bottom:110px; display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:end; }
+  .phero .plogo { width:84px; height:84px; border-radius:20px; background:#fff; object-fit:contain; padding:8px; box-shadow:0 12px 30px rgba(0,0,0,.25); margin-bottom:18px; }
+  .phero h1 { font-family:var(--serif); font-weight:900; font-size:clamp(34px, 5vw, 62px); line-height:1.03; letter-spacing:-.025em; margin:12px 0 0; text-wrap:balance; }
+  .phero h1 em { font-style:normal; color:#FFC2BC; }
+  .note { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.2); border-radius:18px; padding:22px 24px; font-size:17px; line-height:1.5; backdrop-filter:blur(4px); }
+  .note b { display:block; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:#FFC2BC; margin-bottom:8px; }
+  .note p { margin:0 0 8px; } .note p:last-child { margin:0; }
+
+  main.pitch { position:relative; z-index:2; margin-top:-60px; }
+  .block { background:#fff; border-radius:24px; box-shadow:0 20px 50px rgba(0,0,0,.07); padding:44px; margin-bottom:28px; }
+  .block > h2 { font-family:var(--serif); font-weight:900; font-size:clamp(28px, 3.4vw, 42px); letter-spacing:-.02em; margin:0 0 6px; }
+  .block > .lead { color:var(--muted); font-size:18px; margin:0 0 30px; max-width:760px; }
+  .item { display:grid; grid-template-columns:minmax(260px, 1fr) minmax(0, 1.9fr); gap:40px; align-items:start; padding:30px 0; border-top:1px solid var(--line); }
+  .item:first-of-type { border-top:0; padding-top:4px; }
+  .num { width:46px; height:46px; border-radius:50%; background:var(--red); color:#fff; font-weight:900; font-size:20px; display:flex; align-items:center; justify-content:center; margin-bottom:14px; }
+  .item h3 { font-family:var(--serif); font-weight:900; font-size:26px; line-height:1.15; margin:0 0 10px; }
+  .item p { margin:0 0 12px; color:#3a3a3a; font-size:16.5px; line-height:1.55; }
+  .item .btn { margin-top:6px; }
+  .tick { list-style:none; padding:0; margin:8px 0 14px; display:grid; gap:6px; }
+  .tick li { display:flex; gap:10px; font-size:15.5px; } .tick li::before { content:"✓"; color:var(--red); font-weight:900; }
+
+  /* Nettleserramme med arrangørsiden */
+  .browser { border-radius:14px; overflow:hidden; box-shadow:0 0 0 1px var(--line), 0 18px 40px rgba(0,0,0,.12); background:#fff; }
+  .browser .bar { display:flex; align-items:center; gap:7px; padding:10px 14px; background:#F1F1F1; border-bottom:1px solid var(--line); }
+  .browser .bar i { width:11px; height:11px; border-radius:50%; background:#D9D9D9; } .browser .bar i:nth-child(1) { background:#FF6159; } .browser .bar i:nth-child(2) { background:#FFBD2E; } .browser .bar i:nth-child(3) { background:#28C941; }
+  .browser .bar span { flex:1; margin-left:10px; background:#fff; border-radius:7px; font-size:12.5px; color:var(--muted); padding:5px 10px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .browser .view { position:relative; height:560px; overflow:hidden; }
+  .browser iframe { position:absolute; left:0; top:0; width:1280px; height:2400px; border:0; transform-origin:0 0; pointer-events:none; }
+  .browser .view a.cover { position:absolute; inset:0; z-index:2; }
+
+  /* Avisside */
+  .spread { display:grid; grid-template-columns:1fr 1fr; gap:0; filter:drop-shadow(0 18px 30px rgba(0,0,0,.18)); cursor:zoom-in; }
+  .paper { aspect-ratio:1 / 1.38; background:#F7F2E8; position:relative; overflow:hidden; container-type:inline-size; }
+  .paper:first-child { box-shadow:inset -14px 0 24px -18px rgba(0,0,0,.35); }
+  .paper:last-child { box-shadow:inset 14px 0 24px -18px rgba(0,0,0,.35); }
+  .pp { position:absolute; inset:0; padding:4.2cqw 4.6cqw; display:flex; flex-direction:column; gap:3cqw; font-size:2.05cqw; color:#1A1A1A; }
+  .pp .phead { display:flex; align-items:center; justify-content:space-between; border-bottom:.35cqw solid #1A1A1A; padding-bottom:1.6cqw; }
+  .pp .phead .brand { display:flex; align-items:center; gap:1.6cqw; font-weight:900; font-size:3.6cqw; letter-spacing:-.01em; }
+  .pp .phead .brand img { width:6cqw; height:6cqw; }
+  .pp .phead small { font-size:1.6cqw; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:#666; }
+  .mod { flex:1; display:flex; flex-direction:column; gap:1.8cqw; min-height:0; }
+  .mod + .mod { border-top:.2cqw solid #D9CFBE; padding-top:3cqw; }
+  .mod .m-top { display:grid; grid-template-columns:1.25fr 1fr; gap:2.6cqw; min-height:0; flex:1; }
+  .mod .m-photo { border-radius:1.2cqw; background:#ddd center/cover no-repeat; min-height:24cqw; }
+  .mod .m-side { display:flex; flex-direction:column; gap:1.6cqw; min-height:0; overflow:hidden; }
+  .mod .m-side .lg { height:7cqw; max-width:24cqw; object-fit:contain; object-position:left center; }
+  .mod .m-side .lgtxt { font-weight:900; font-size:3cqw; line-height:1.05; }
+  .mod .m-side p { margin:0; font-size:1.95cqw; line-height:1.42; color:#333; display:-webkit-box; -webkit-line-clamp:7; -webkit-box-orient:vertical; overflow:hidden; }
+  .mod .m-who { display:flex; align-items:center; gap:1.4cqw; font-size:1.7cqw; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:var(--red); }
+  .mod .m-who .n { width:3.8cqw; height:3.8cqw; border-radius:50%; background:var(--red); color:#fff; display:flex; align-items:center; justify-content:center; font-size:1.9cqw; letter-spacing:0; flex:none; }
+  .mod .m-who span.r { color:#555; font-weight:700; }
+  .mod h4 { margin:0; font-weight:900; font-size:5.4cqw; line-height:1; letter-spacing:-.025em; }
+  .mod .m-mid { display:grid; grid-template-columns:1.25fr 1fr; gap:2.6cqw; }
+  .mod .m-next b { display:block; font-size:1.55cqw; letter-spacing:.14em; text-transform:uppercase; color:var(--red); margin-bottom:.8cqw; }
+  .mod .m-next ul { list-style:none; padding:0; margin:0; display:grid; gap:.7cqw; }
+  .mod .m-next li { display:flex; gap:1.4cqw; font-size:1.85cqw; line-height:1.25; } .mod .m-next li span { flex:none; width:8.5cqw; font-weight:800; }
+  .mod .m-next li em { font-style:normal; display:-webkit-box; -webkit-line-clamp:1; -webkit-box-orient:vertical; overflow:hidden; }
+  .mod .m-thumbs { display:grid; grid-template-columns:repeat(3, 1fr); gap:1cqw; }
+  .mod .m-thumbs i { aspect-ratio:1 / 1; border-radius:.8cqw; background:#ddd center/cover no-repeat; }
+  .mod .m-facts { display:grid; grid-template-columns:repeat(3, auto) 1fr; gap:3cqw; align-items:end; background:#EFE6D6; border-radius:1.2cqw; padding:1.8cqw 2.2cqw; }
+  .mod .m-facts div b { display:block; font-size:4.2cqw; font-weight:900; line-height:1; color:#1A1A1A; }
+  .mod .m-facts div span { font-size:1.45cqw; color:#555; line-height:1.2; display:block; margin-top:.4cqw; }
+  .mod .m-facts .pill { justify-self:end; background:#1A1A1A; color:#fff; border-radius:9cqw; padding:1cqw 2cqw; font-size:1.7cqw; font-weight:800; white-space:nowrap; }
+  .mod.me { outline:.5cqw solid var(--red); outline-offset:1.6cqw; border-radius:.6cqw; }
+  .mod { overflow:hidden; }
+  .mod h4 { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; flex:none; }
+  .mod .m-who, .mod .m-mid, .mod .m-facts { flex:none; }
+  .mod.small .m-top { grid-template-columns:1fr 1fr; flex:1 1 0; min-height:0; }
+  .mod.small .m-photo { min-height:0; }
+  .mod.small .m-side p { -webkit-line-clamp:5; }
+  .mod.small h4 { font-size:4.2cqw; }
+  .mod.me h4 { white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .spread-cap { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-top:12px; font-size:14px; color:var(--muted); }
+  .zoom { position:fixed; inset:0; z-index:60; background:rgba(20,20,20,.88); display:none; align-items:center; justify-content:center; padding:24px; cursor:zoom-out; }
+  .zoom.on { display:flex; }
+  .zoom .spread { width:min(1500px, 96vw, calc((100vh - 48px) * 1.449)); cursor:zoom-out; }
+
+  /* Trafikk */
+  .traffic { display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-bottom:28px; }
+  .tcard { background:#FAF7F2; border:1px solid #EEE6DA; border-radius:18px; padding:26px; }
+  .tcard .num { width:40px; height:40px; font-size:18px; }
+  .tcard h3 { font-family:var(--serif); font-weight:900; font-size:21px; margin:0 0 8px; line-height:1.2; }
+  .tcard p { margin:0; color:#444; font-size:15.5px; line-height:1.5; }
+  .tcard.key { background:var(--ink); border-color:var(--ink); color:#fff; } .tcard.key p { color:#D6D6D6; } .tcard.key .num { background:#fff; color:var(--red); }
+  .tcard.key small { display:inline-block; font-size:11px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#FF9A9E; margin-bottom:6px; }
+  .front { border-radius:18px; overflow:hidden; background:#1A1A1A; padding:18px; }
+  .front .flabel { color:#BDBDBD; font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; margin:2px 4px 12px; display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .front iframe { width:100%; height:480px; border:0; display:block; border-radius:12px; background:#fff; }
+
+  /* Pris */
+  .price-block { display:grid; grid-template-columns:1fr 1.2fr; gap:36px; align-items:center; }
+  .bigprice { font-family:var(--serif); font-weight:900; font-size:clamp(56px, 8vw, 96px); line-height:.95; color:var(--red); letter-spacing:-.03em; }
+  .bigprice small { display:block; font-size:20px; color:var(--ink); letter-spacing:0; margin-top:10px; font-weight:800; }
+  .price-sub { color:var(--muted); font-size:16px; margin:10px 0 0; }
+
+  /* Kontakt */
+  .cband { background:linear-gradient(120deg, #1F1F1F, #3A0A0D); color:#fff; padding:48px 0; margin-top:16px; }
+  .cband .wrap { display:grid; grid-template-columns:1fr 1fr 1fr; gap:22px; align-items:center; }
+  .cband h2 { font-family:var(--serif); font-weight:900; font-size:30px; line-height:1.1; margin:12px 0 0; }
+  .cband h2 span { color:#FF9A9E; display:block; }
+  .person { display:flex; gap:16px; align-items:center; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14); border-radius:16px; padding:16px; }
+  .person img { width:72px; height:72px; border-radius:50%; flex:none; }
+  .person b { display:block; font-size:17px; } .person span { display:block; color:#C9C9C9; font-size:13.5px; margin-bottom:6px; }
+  .person a { display:block; color:#fff; font-weight:700; font-size:15px; text-decoration:none; } .person a:hover { text-decoration:underline; }
+  .missing { padding:120px 20px; text-align:center; }
+
+  @media (max-width: 980px) {
+    .phero .wrap { grid-template-columns:1fr; }
+    .item { grid-template-columns:1fr; gap:22px; }
+    .traffic { grid-template-columns:1fr; }
+    .price-block { grid-template-columns:1fr; }
+    .cband .wrap { grid-template-columns:1fr; }
+    .block { padding:28px 22px; }
+    .browser .view { height:420px; }
+  }
+  @media (max-width: 640px) { .spread { grid-template-columns:1fr; } .paper:last-child { display:none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="logo-hvit.svg" alt="Dagen Arrangementer – se hva som skjer" width="232" height="40"></a>
+    <nav aria-label="Hovedmeny"><a href="#hva">Hva får dere?</a><a href="#trafikk">Trafikk</a><a href="#pris">Pris</a><a href="#kontakt">Kontakt</a></nav>
+  </div>
+</header>
+
+<div id="app"><p class="missing">Laster forslaget …</p></div>
+
+<div class="zoom" id="zoom" role="dialog" aria-label="Annonsen i papiravisen, forstørret"></div>
+
+<script>
+(async function () {
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const id = new URLSearchParams(location.search).get('id') || 'norea';
+  const get = async f => { try { return await (await fetch(f, { cache: 'no-cache' })).json(); } catch (e) { return { organizers: [], events: [] }; } };
+  const [pub, pv] = await Promise.all([get('events.json'), get('forhandsvisning.json')]);
+  const all = { organizers: [...pub.organizers, ...pv.organizers], events: [...pub.events, ...pv.events] };
+  const org = all.organizers.find(o => o.id === id);
+  if (!org) { $('app').innerHTML = '<p class="missing">Fant ikke denne arrangøren.</p>'; return; }
+  document.title = `Forslag til ${org.name} – Dagen Arrangementer`;
+
+  const now = new Date();
+  const evOf = o => all.events.filter(e => e.organizer_id === o.id && new Date(e.end || e.start) >= now).sort((a, b) => a.start.localeCompare(b.start));
+  const prof = o => o.profile || {};
+  const domain = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch (e) { return ''; } };
+  const fDay = new Intl.DateTimeFormat('nb-NO', { day: 'numeric', month: 'short' });
+  const sentence = t => (String(t || '').match(/^[^.!?]+[.!?]?/) || [''])[0].trim();
+  const uniq = a => [...new Set(a.filter(Boolean))];
+  function pack(o) {
+    const ev = evOf(o), p = prof(o), pitch = o.pitch || {};
+    const evImgs = uniq(ev.map(e => e.image)).filter(u => !/logo|icon/i.test(u));
+    const gallery = uniq([...(pitch.gallery || []), ...evImgs, p.image]).filter(u => u !== p.image || !(pitch.gallery || []).length);
+    const hero = p.image || gallery[0] || evImgs[0] || '';
+    const places = new Set(ev.map(e => e.geo ? e.geo[0].toFixed(2) + ',' + e.geo[1].toFixed(2) : (e.venue || e.address || '').toLowerCase()).filter(Boolean)).size;
+    const desc = p.description || `Her finner du alle kommende arrangementer fra ${o.name}.`;
+    let headline = pitch.headline || sentence(desc).replace(/[.!]$/, '');
+    if (headline.length > 46) {  // lang omtale: lag en kort overskrift av arrangementstypene
+      const PL = { 'Møte': 'møter', 'Gudstjeneste': 'gudstjenester', 'Stevne': 'stevner', 'Retreat': 'retreater', 'Leir': 'leirer', 'Konferanse': 'konferanser', 'Konsert': 'konserter', 'Kurs': 'kurs', 'Reise': 'reiser', 'Barn og unge': 'barne- og ungdomsarbeid' };
+      const cnt = {}; ev.forEach(e => (e.types || []).forEach(t => { if (PL[t]) cnt[t] = (cnt[t] || 0) + 1; }));
+      const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 2).map(t => PL[t]);
+      headline = top.length ? top.join(' og ') : 'arrangementer';
+      headline = headline[0].toUpperCase() + headline.slice(1);
+      const where = o.region && o.region !== 'Hele landet' ? ' i ' + o.region : ' i hele landet';
+      if ((headline + where).length <= 40) headline += where;
+    }
+    return { o, ev, p, hero, gallery: gallery.filter(u => u !== hero).slice(0, 3), places, desc, headline };
+  }
+  const me = pack(org);
+
+  // Andre arrangører på samme side i avisen (bare de med avtale, ellers prospekter)
+  const others = all.organizers.filter(o => o.id !== id && o.featured).map(pack).filter(x => x.ev.length && x.hero).slice(0, 2);
+
+  function module(x, n, cls) {
+    const next = x.ev.slice(0, 3).map(e => `<li><span>${esc(fDay.format(new Date(e.start)).replace('.', ''))}</span><em>${esc(e.title)}</em></li>`).join('') || '<li><em>Nye arrangementer kommer</em></li>';
+    const nextDate = x.ev[0] ? fDay.format(new Date(x.ev[0].start)).replace('.', '') : '–';
+    const logo = x.p.logo ? `<img class="lg" src="${esc(x.p.logo)}" alt="">` : `<div class="lgtxt">${esc(x.o.name)}</div>`;
+    return `<div class="mod ${cls || ''}">
+      <div class="m-top"><div class="m-photo" style="background-image:url('${esc(x.hero)}')"></div>
+        <div class="m-side">${logo}<p>${esc(x.desc)}</p></div></div>
+      <div class="m-who"><span class="n">${n}</span>${esc(x.o.name)} <span class="r">| ${esc(x.o.region || 'Hele landet')}</span></div>
+      <h4>${esc(x.headline)}</h4>
+      <div class="m-mid"><div class="m-next"><b>Kommende arrangementer</b><ul>${next}</ul></div>
+        <div class="m-thumbs">${x.gallery.map(u => `<i style="background-image:url('${esc(u)}')"></i>`).join('')}</div></div>
+      <div class="m-facts"><div><b>${x.ev.length}</b><span>kommende<br>arrangementer</span></div><div><b>${x.places || '–'}</b><span>${x.places === 1 ? 'sted' : 'steder'}</span></div><div><b>${esc(nextDate)}</b><span>neste<br>arrangement</span></div><span class="pill">${esc(domain(x.o.website) || 'dagen.no/arrangementer')}</span></div>
+    </div>`;
+  }
+  const week = (() => { const d = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())); const day = d.getUTCDay() || 7; d.setUTCDate(d.getUTCDate() + 4 - day); return Math.ceil(((d - new Date(Date.UTC(d.getUTCFullYear(), 0, 1))) / 864e5 + 1) / 7); })();
+  const phead = right => `<div class="phead"><div class="brand"><img src="merke.svg" alt="">ARRANGEMENTER</div><small>${right}</small></div>`;
+  const spread = `<div class="spread">
+    <div class="paper"><div class="pp">${phead('Helgens oppslag · uke ' + week)}${module(me, 1, 'me')}</div></div>
+    <div class="paper"><div class="pp">${phead('Annonsørinnhold')}${others.map((x, i) => module(x, i + 2, 'small')).join('') || module(me, 2, 'small')}</div></div>
+  </div>`;
+
+  const pageUrl = `arrangor.html?id=${encodeURIComponent(id)}`;
+  const absPage = new URL(pageUrl, location.href).href;
+  $('app').innerHTML = `
+  <div class="phero">
+    <div class="ph-img" id="phimg" style="background-image:url('${esc(me.hero)}')"></div>
+    <div class="wrap">
+      <div>
+        ${me.p.logo ? `<img class="plogo" src="${esc(me.p.logo)}" alt="${esc(org.name)}">` : ''}
+        <span class="kicker">Forslag til ${esc(org.name)}</span>
+        <h1>Arrangementene deres – <em>synlige for Dagens lesere</em> hele året</h1>
+      </div>
+      <div class="note"><b>Hva får dere?</b>
+        <p>Vi har allerede laget et forslag på innholdet for ${esc(org.name)} med tekst og bilder fra deres egne åpne nettsider.</p>
+        <p>Dere kan bruke det som det er, eller sende oss nye tekster og bilder.</p></div>
+    </div>
+  </div>
+
+  <main class="wrap pitch">
+    <section class="block" id="hva">
+      <h2>Hva får dere?</h2>
+      <p class="lead">To flater som jobber for dere hele året – på nett og på papir.</p>
+      <div class="item">
+        <div><div class="num">1</div>
+          <h3>Egen side i Dagen Arrangementer</h3>
+          <p>Med bilder, omtale, alle arrangementene, kart og kontaktinformasjon. Arrangementene hentes automatisk fra nettsiden deres – dere trenger ikke gjøre noe ekstra.</p>
+          <ul class="tick"><li>Oppdateres av seg selv hver dag</li><li>Hvert arrangement lenker til påmelding hos dere</li><li>Leserne kan legge kalenderen deres inn i sin egen kalender</li></ul>
+          <a class="btn" href="${esc(pageUrl)}" target="_blank" rel="noopener">Se siden deres</a>
+        </div>
+        <div class="browser"><div class="bar"><i></i><i></i><i></i><span>${esc(absPage)}</span></div>
+          <div class="view" id="view"><iframe id="pageframe" src="${esc(pageUrl)}" title="Arrangørsiden til ${esc(org.name)}" loading="lazy" tabindex="-1"></iframe><a class="cover" href="${esc(pageUrl)}" target="_blank" rel="noopener" aria-label="Åpne arrangørsiden"></a></div></div>
+      </div>
+      <div class="item">
+        <div><div class="num">2</div>
+          <h3>Egen annonse i ukentlig oppslag i papiravisen</h3>
+          <p>Hver helg samler vi arrangementene i et eget oppslag i papiravisen Dagen. Her er forslaget til annonsen deres – med bilder, omtale og de neste arrangementene.</p>
+          <p>Teksten og bildene er hentet fra nettsiden deres, og kan byttes ut.</p>
+        </div>
+        <div><div id="spread">${spread}</div><div class="spread-cap"><span>Forslag til helgens oppslag i Dagen, uke ${week}</span><span>Klikk for å forstørre</span></div></div>
+      </div>
+    </section>
+
+    <section class="block" id="trafikk">
+      <h2>Hvordan lager vi trafikk inn til universet og sidene deres?</h2>
+      <p class="lead">Dagen Arrangementer markedsføres hele året, slik at leserne finner fram til arrangementene deres.</p>
+      <div class="traffic">
+        <div class="tcard"><div class="num">1</div><h3>Nettannonsering hele året</h3><p>Annonsørinnhold for arrangementer på dagen.no leder leserne inn til arrangementskalenderen og sidene til arrangørene.</p></div>
+        <div class="tcard"><div class="num">2</div><h3>Papirannonsering hver helg</h3><p>Helgens oppslag i papiravisen Dagen viser fram arrangementene – og lenker videre til kalenderen.</p></div>
+        <div class="tcard key"><div class="num">3</div><small>Viktigst av alt</small><h3>Dere er med i velgeren på forsiden</h3><p>Arrangementene deres vises i arrangementskarusellen på forsiden av dagen.no, så folk finner dere i miksen.</p></div>
+      </div>
+      <div class="front"><div class="flabel"><span>Slik ser karusellen ut på forsiden av dagen.no – med ${esc(org.name)} i miksen</span><span>Bla med pilene</span></div>
+        <iframe src="karusell.html?med=${encodeURIComponent(id)}" title="Arrangementskarusellen på forsiden av dagen.no" loading="lazy"></iframe></div>
+    </section>
+
+    <section class="block" id="pris">
+      <div class="price-block">
+        <div><div class="bigprice">450 kr<small>per måned eks. mva.</small></div>
+          <p class="price-sub">Løpende avtale · faktureres halvårlig (2 700 kr eks. mva. per halvår)</p></div>
+        <div><h2 style="font-family:var(--serif);font-weight:900;font-size:28px;margin:0 0 10px">Alt dette er inkludert</h2>
+          <ul class="tick">
+            <li>Egen side i Dagen Arrangementer med bilder, omtale, kart og kontaktinformasjon</li>
+            <li>Automatisk henting av alle arrangementene fra nettsiden deres</li>
+            <li>Egen annonse i helgens oppslag i papiravisen</li>
+            <li>Plass i arrangementskarusellen på forsiden av dagen.no</li>
+            <li>Nettannonsering for arrangementene hele året</li>
+          </ul>
+          <a class="btn" href="mailto:andreas@dagen.no?subject=${encodeURIComponent('Dagen Arrangementer – ' + org.name)}">Ja, vi vil være med</a></div>
+      </div>
+    </section>
+  </main>
+
+  <section class="cband" id="kontakt">
+    <div class="wrap">
+      <div><img src="logo-hvit.svg" alt="Dagen Arrangementer" width="232" height="40"><h2>Ta kontakt med oss <span>for annonsemuligheter.</span></h2></div>
+      <div class="person"><img src="andreas.png" alt=""><div><b>Andreas Sørås</b><span>Salgssjef bedriftsmarked</span><a href="tel:+4745431221">454 31 221</a><a href="mailto:andreas@dagen.no">andreas@dagen.no</a></div></div>
+      <div class="person"><img src="william.png" alt=""><div><b>William Børjesson-Karlsen</b><span>Key Account Manager</span><a href="tel:+4741243412">412 43 412</a><a href="mailto:williambk@dagen.no">williambk@dagen.no</a></div></div>
+    </div>
+  </section>
+  <footer><div class="wrap"><div><b>Dagen Arrangementer</b><br>Forslaget er laget med tekst og bilder fra ${esc(org.name)} sine åpne nettsider.</div><div>Dette er annonsørinnhold. Dagens redaksjon har ikke vært involvert i utarbeidelsen av innholdet.</div><div><b>Dagbladet Dagen AS</b><br>Fjøsangerveien 45, 5054 Bergen</div></div></footer>`;
+
+  // Skaler arrangørsiden inn i nettleserrammen
+  const fit = () => { const v = $('view'), f = $('pageframe'); if (v && f) f.style.transform = `scale(${v.clientWidth / 1280})`; };
+  fit(); addEventListener('resize', fit);
+  // Forstørr avissiden
+  $('spread').onclick = () => { $('zoom').innerHTML = spread; $('zoom').classList.add('on'); };
+  $('zoom').onclick = () => $('zoom').classList.remove('on');
+  addEventListener('keydown', e => { if (e.key === 'Escape') $('zoom').classList.remove('on'); });
+  // Parallakse i toppen
+  const ph = $('phimg');
+  if (ph && !matchMedia('(prefers-reduced-motion: reduce)').matches)
+    addEventListener('scroll', () => { ph.style.transform = `translateY(${scrollY * 0.3}px) scale(1.1)`; }, { passive: true });
+})();
+</script>
+</body>
+</html>

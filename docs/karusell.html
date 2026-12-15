@@ -53,8 +53,17 @@
   const track = document.getElementById('track');
   let data;
   const FORHAND = P.get('forhand');  // forhåndsvisning for ett prospekt
+  const MED = P.get('med');  // salgsforslag: vis karusellen med denne arrangøren i miksen
   try { data = await (await fetch(FORHAND ? 'forhandsvisning.json' : 'events.json', { cache: 'no-cache' })).json(); }
   catch (e) { track.innerHTML = '<p class="msg">Kunne ikke laste arrangementer.</p>'; return; }
+  if (MED && !data.organizers.some(o => o.id === MED)) {
+    try {
+      const pv = await (await fetch('forhandsvisning.json', { cache: 'no-cache' })).json();
+      data.organizers.push(...pv.organizers.filter(o => o.id === MED));
+      data.events.push(...pv.events.filter(e => e.organizer_id === MED));
+    } catch (e) { /* ingen forhåndsvisninger */ }
+  }
+  data.organizers.forEach(o => { if (o.id === MED) o.featured = true; });
 
   const orgs = Object.fromEntries(data.organizers.map(o => [o.id, o]));
   const now = new Date();

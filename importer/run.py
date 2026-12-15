@@ -146,6 +146,8 @@ def build(sources: list[dict], out: Path, filename: str, today: date, http, only
         else:
             prof, pdate = profile_mod.fetch(s, http), today.isoformat()
         o["profile"] = {k: s.get(k) or (prof or {}).get(k) for k in ("description", "image", "logo")}
+        if s.get("headline") or s.get("gallery"):  # til salgsforslaget og annonsen i papiravisen
+            o["pitch"] = {"headline": s.get("headline"), "gallery": s.get("gallery") or []}
         o["profile_date"] = pdate
         organizers[s["id"]] = o
     for e in unique:  # arrangører som bare har enkeltarrangementer

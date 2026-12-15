@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:07:08+01:00",
+ "generated_at": "2026-12-15T14:59:50+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -48,8 +48,16 @@
    "featured": true,
    "profile": {
     "description": "Norea Mediemisjon kommer gjerne rundt på konserter og møter både i menigheter og på skoler i Norge, forkynner Guds ord og forteller om prosjektene sine.",
-    "image": null,
+    "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7835459/t/1670500104/img_name/1703_13982_90e3869015.png",
     "logo": "https://norea.no/_t/5923/files/images/apple-touch-icon.png"
+   },
+   "pitch": {
+    "headline": "Når inn dit få andre når",
+    "gallery": [
+     "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7287352/t/1629804058/img_name/1703_13982_f07b2998f7.jpg",
+     "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7287353/t/1629804058/img_name/1703_13982_ff3998da67.jpg",
+     "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9091033/t/1769514327/img_name/1703_13982_7476832ec7.jpg"
+    ]
    },
    "profile_date": "2026-12-10"
   },
@@ -69,40 +77,10 @@
  ],
  "sources": [
   {
-   "id": "dni",
-   "ok": true,
-   "found": 56,
-   "upcoming": 56
-  },
-  {
-   "id": "betlehem",
-   "ok": true,
-   "found": 43,
-   "upcoming": 43
-  },
-  {
-   "id": "hemsedal",
-   "ok": true,
-   "found": 18,
-   "upcoming": 17
-  },
-  {
    "id": "norea",
    "ok": true,
    "found": 18,
    "upcoming": 18
-  },
-  {
-   "id": "plussreiser",
-   "ok": true,
-   "found": 48,
-   "upcoming": 48
-  },
-  {
-   "id": "enkelt",
-   "ok": true,
-   "found": 0,
-   "upcoming": 0
   }
  ],
  "events": [

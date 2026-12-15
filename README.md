@@ -90,3 +90,11 @@ overstyrer.
   (`geo_title: true`) eller arrangørens faste sted (`location:`). `map: false` holder en kilde utenfor kartet (Plussreiser).
   Oppslagene lagres i `docs/geo-cache.json`. Kartet bruker OpenStreetMap sine kartfliser; ved mye trafikk fra forsiden
   av dagen.no bør vi bytte til en kommersiell kartleverandør, fordi OpenStreetMap bare tillater lett bruk.
+
+## Salgsforslag til prospekter
+
+`docs/forslag.html?id=<arrangør>` er et ferdig salgsforslag for hver arrangør (også forhåndsvisningene), bygget som Dagen
+Utdanning og Herberge: «Hva får dere?» (egen side + egen annonse i helgens oppslag i papiravisen), «Hvordan lager vi
+trafikk», pris (450 kr/mnd) og kontaktpersoner. Annonsen i papiravisen lages automatisk av logo, bilder, omtale og de neste
+arrangementene. `headline`, `image` og `gallery` i `sources.yaml` gir bedre overskrift og bilder (se Norea).
+`karusell.html?med=<arrangør>` viser forsidekarusellen med arrangøren i miksen.

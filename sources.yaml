@@ -4,6 +4,7 @@
 # featured: true = arrangøren har Always on-avtale og vises i karusellen på dagen.no
 # description/image/logo: overstyrer det som hentes automatisk fra nettsiden (arrangørsiden)
 # location: fast sted for kartet når arrangementet mangler adresse · map: false holder kilden utenfor kartet
+# headline/gallery: overskrift og bilder til salgsforslaget (forslag.html) og annonsen i papiravisen
 # types: [Møte] gir alle arrangementene fra kilden en fast type i tillegg (se importer/typer.py)
 
 - id: dni
@@ -40,6 +41,12 @@
   name: Norea Mediemisjon
   region: Hele landet
   website: https://norea.no/
+  headline: Når inn dit få andre når
+  image: https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7835459/t/1670500104/img_name/1703_13982_90e3869015.png
+  gallery:
+    - https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7287352/t/1629804058/img_name/1703_13982_f07b2998f7.jpg
+    - https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/7287353/t/1629804058/img_name/1703_13982_ff3998da67.jpg
+    - https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9091033/t/1769514327/img_name/1703_13982_7476832ec7.jpg
   description: Norea Mediemisjon kommer gjerne rundt på konserter og møter både i menigheter og på skoler i Norge, forkynner Guds ord og forteller om prosjektene sine.
   featured: true
   types: [Møte]
