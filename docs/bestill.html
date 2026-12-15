@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bestill et arrangement – Dagen Arrangementer</title>
-<meta name="description" content="Få arrangementet ditt ut til Dagens lesere. 350 kr eks. mva. per arrangement, med plass i arrangementskalenderen og karusellen på forsiden av dagen.no.">
+<meta name="description" content="Få arrangementet ditt ut til Dagens lesere. 199 kr eks. mva. per arrangement, med plass i arrangementskalenderen og karusellen på forsiden av dagen.no.">
 <link rel="icon" href="merke.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -117,7 +117,7 @@
     <ol class="steps">
       <li><div><b>Fortell om arrangementet</b><span>Tittel, tid, sted og lenke til påmelding</span></div></li>
       <li><div><b>Vi sjekker og publiserer</b><span>Normalt innen én arbeidsdag</span></div></li>
-      <li><div><b>Faktura kommer etterpå</b><span>350 kr eks. mva. per arrangement</span></div></li>
+      <li><div><b>Faktura kommer etterpå</b><span>199 kr eks. mva. per arrangement</span></div></li>
     </ol>
   </div>
 </div>
@@ -170,7 +170,7 @@
       </fieldset>
 
       <div class="submit">
-        <button class="btn" type="submit" id="send">Send bestilling – 350 kr</button>
+        <button class="btn" type="submit" id="send">Send bestilling – 199 kr</button>
         <small>Spørsmål? Ring Andreas på <a href="tel:+4745431221">454 31 221</a></small>
       </div>
       <div class="fail" id="fail" role="alert">Vi fikk ikke sendt bestillingen. Prøv igjen, eller <a id="gform" href="#" target="_blank" rel="noopener">bruk skjemaet hos Google</a>.</div>
@@ -196,7 +196,7 @@
       </div>
     </div>
     <div class="sum">
-      <div class="price">350 kr <small>eks. mva.</small></div>
+      <div class="price">199 kr <small>eks. mva.</small></div>
       <ul>
         <li>Arrangementskalenderen på Dagen Arrangementer</li>
         <li>Karusellen på forsiden av dagen.no</li>
@@ -229,7 +229,7 @@ const E = {
 };
 const FYLKER = ['Agder','Akershus','Buskerud','Finnmark','Innlandet','Møre og Romsdal','Nordland','Oslo','Rogaland','Telemark','Troms','Trøndelag','Vestfold','Vestland','Østfold','Hele landet / digitalt'];
 const KAT = ['Møte','Gudstjeneste','Konferanse','Retreat','Leir','Konsert','Kurs','Reise','Annet'];
-const OK_TEXT = 'Jeg bestiller publisering av arrangementet for 350 kr eks. mva. og bekrefter at opplysningene er riktige.';
+const OK_TEXT = 'Jeg bestiller publisering av arrangementet for 199 kr eks. mva. og bekrefter at opplysningene er riktige.';
 
 const $ = (id) => document.getElementById(id);
 const form = $('form');
@@ -301,7 +301,7 @@ form.addEventListener('submit', (ev) => {
   addDate(g, 'sdato'); addDate(g, 'edato'); addTime(g, 'stid'); addTime(g, 'etid');
   document.body.appendChild(g);
   sending = true; $('send').disabled = true; $('send').textContent = 'Sender …';
-  const timer = setTimeout(() => { sending = false; $('send').disabled = false; $('send').textContent = 'Send bestilling – 350 kr'; $('fail').classList.add('on'); }, 15000);
+  const timer = setTimeout(() => { sending = false; $('send').disabled = false; $('send').textContent = 'Send bestilling – 199 kr'; $('fail').classList.add('on'); }, 15000);
   $('gsink').onload = () => {
     clearTimeout(timer); g.remove();
     $('fcard').classList.add('sent');

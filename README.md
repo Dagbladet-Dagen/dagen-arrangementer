@@ -55,7 +55,7 @@ Lenkene får `utm_source=dagen.no&utm_medium=arrangementskarusell`, så kundene 
 
 ## Enkeltarrangementer kunden bestiller selv
 
-Bestillingsside for kunder: `docs/bestill.html` (https://dagbladet-dagen.github.io/dagen-arrangementer/bestill.html), 350 kr eks. mva., inkluderer plass i karusellen.
+Bestillingsside for kunder: `docs/bestill.html` (https://dagbladet-dagen.github.io/dagen-arrangementer/bestill.html), 199 kr eks. mva., inkluderer plass i karusellen.
 Siden har Dagens design og sender svarene rett til Google-skjemaet (https://docs.google.com/forms/d/e/1FAIpQLSeGnHYHrBXi-fRw1FU-LJKrSoCoKPMp8qCSq3-JAIHTG9UDjQ/viewform),
 så de havner i det samme svararket. Feltene er koblet til skjemaet med `entry`-numrene øverst i skriptet på siden: endres et spørsmål i
 Google-skjemaet, må numrene oppdateres der.

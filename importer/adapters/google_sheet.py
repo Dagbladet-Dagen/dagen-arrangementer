@@ -81,7 +81,7 @@ def parse(csv_text: str, source_id: str) -> list[Event]:
             address=_get(row, "Adresse") or None,
             category=_get(row, "Kategori") or None,
             description=_get(row, "Beskrivelse")[:400] or None,
-            # Enkeltarrangement (350 kr) inkluderer plass i karusellen, med mindre «Karusell» er «Nei»
+            # Enkeltarrangement (199 kr) inkluderer plass i karusellen, med mindre «Karusell» er «Nei»
             paid=_get(row, "Karusell").lower() not in {"nei", "no"},
         ))
     return events
