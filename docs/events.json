@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:59:50+01:00",
+ "generated_at": "2026-12-16T00:00:21+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -77,10 +77,40 @@
  ],
  "sources": [
   {
+   "id": "dni",
+   "ok": true,
+   "found": 56,
+   "upcoming": 56
+  },
+  {
+   "id": "betlehem",
+   "ok": true,
+   "found": 43,
+   "upcoming": 43
+  },
+  {
+   "id": "hemsedal",
+   "ok": true,
+   "found": 18,
+   "upcoming": 17
+  },
+  {
    "id": "norea",
    "ok": true,
    "found": 18,
    "upcoming": 18
+  },
+  {
+   "id": "plussreiser",
+   "ok": true,
+   "found": 48,
+   "upcoming": 48
+  },
+  {
+   "id": "enkelt",
+   "ok": true,
+   "found": 0,
+   "upcoming": 0
   }
  ],
  "events": [
