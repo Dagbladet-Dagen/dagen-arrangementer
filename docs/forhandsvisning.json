@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T20:08:16+01:00",
+ "generated_at": "2026-12-15T03:53:31+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -312,8 +312,8 @@
   {
    "id": "normisjon",
    "ok": true,
-   "found": 10,
-   "upcoming": 10
+   "found": 9,
+   "upcoming": 9
   },
   {
    "id": "solbukta",
@@ -324,8 +324,8 @@
   {
    "id": "sarepta",
    "ok": true,
-   "found": 238,
-   "upcoming": 238
+   "found": 237,
+   "upcoming": 237
   },
   {
    "id": "bjorliheimen",
@@ -378,8 +378,8 @@
   {
    "id": "nms",
    "ok": true,
-   "found": 51,
-   "upcoming": 51
+   "found": 50,
+   "upcoming": 50
   },
   {
    "id": "kvinnerinettverk",
@@ -425,83 +425,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "nms",
-   "title": "Adventsfest Lilleborg",
-   "start": "2026-12-14T00:00:00+01:00",
-   "url": "https://nms.no/arrangement/adventsfest-lilleborg",
-   "end": null,
-   "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6afaf0be637e0aa29a0feab5_Skjermbilde%202026-11-16%20kl.%2013.02.02.png",
-   "venue": "Øst",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "nms-06d69c8a57",
-   "geo": [
-    59.91697,
-    10.80632,
-    "Oslo"
-   ]
-  },
-  {
-   "organizer_id": "normisjon",
-   "title": "Bangladesh webinar",
-   "start": "2026-12-14T12:00:00+01:00",
-   "url": "https://www.normisjon.no/arrangement/bangladesh-webinar/",
-   "end": "2026-12-14T12:30:00+01:00",
-   "all_day": false,
-   "image": "https://www.normisjon.no/content/uploads/2026/11/MirjamogFredrikIBangladesh-e1795084461189.png",
-   "venue": null,
-   "address": null,
-   "category": "Bangladesh",
-   "registration": false,
-   "price": null,
-   "description": "Bli med til Bangladesh, uten å pakke kofferten! 🇧🇩 Mirjam og Fredrik har nettopp vært på tur og tar oss med til menneskene de møtte, stedene de besøkte og arbeidet Normisjon er en del av. Et webinar for deg som er nysgjerrig, enten du kjenner Bangladesh godt eller nesten ikke i det hele tatt. Digitalt arrangement! Se «Delta på denne lenken» knappen for lenke til webinaret.",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Kurs"
-   ],
-   "id": "normisjon-42d19e9351",
-   "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-14T19:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Råde i Østfold",
-   "address": "Råde i Østfold",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Hans Bergane",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-339fa8dff8",
-   "geo": [
-    59.35168,
-    10.876,
-    "Østfold"
-   ]
-  },
   {
    "organizer_id": "modumbad",
    "title": "Morgenbønn",
@@ -3578,12 +3501,12 @@
   },
   {
    "organizer_id": "modumbad",
-   "title": "”Å velge livet” – kirkens ansvar i møte med selvmord",
+   "title": "”Når livet ikke kan leves” – å møte den selvmordstruede",
    "start": "2027-02-04T09:00:00+01:00",
    "url": "https://www.modum-bad.no/event/fagdagsjelesorg-feb-27/",
    "end": null,
    "all_day": false,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2026/05/Fagdag_velgelivet_event.jpg",
+   "image": "https://www.modum-bad.no/wp-content/uploads/2026/05/Selvmord_Fagdag_eventbilde.jpg",
    "venue": "Villa Competencia",
    "address": null,
    "category": null,
