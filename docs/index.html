@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800;900&display=swap">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
-<link rel="stylesheet" href="stil.css?v=20261215">
+<link rel="stylesheet" href="stil.css?v=20261215b">
 </head>
 <body>
 <a class="sr" href="#kalender">Hopp til kalenderen</a>
@@ -51,6 +51,7 @@
     <select id="f-org"><option value="">Alle arrangører</option></select>
     <label class="sr" for="f-region">Hvor</label>
     <select id="f-region"><option value="">Hele landet</option></select>
+    <a class="fcount" id="fcount" href="#kalender" aria-live="polite"></a>
   </div>
   <div class="wrap types" id="types" role="group" aria-label="Type arrangement"></div>
 </div>
@@ -218,7 +219,7 @@
   };
   document.querySelectorAll('.tchip').forEach(b => b.onclick = () => {
     picked.has(b.dataset.type) ? picked.delete(b.dataset.type) : picked.add(b.dataset.type);
-    syncTypes(); shown = 60; render();
+    syncTypes(); shown = 60; render(); showResult();
   });
   $('tclear').onclick = () => { picked.clear(); syncTypes(); shown = 60; render(); };
   syncTypes();
@@ -258,6 +259,8 @@
     const list = events.filter(matches);
     lastList = list; drawMap();
     $('count').textContent = list.length === 1 ? '1 arrangement' : list.length + ' arrangementer';
+    $('fcount').textContent = (list.length === 1 ? '1 treff' : list.length + ' treff') + ' ↓';
+    $('fcount').classList.toggle('none', !list.length);
     if (!list.length) { $('list').innerHTML = '<p class="empty">Ingen arrangementer passer søket. Prøv et annet ord eller fjern et filter.</p>'; $('more').hidden = true; return; }
     let html = '', month = '';
     list.slice(0, shown).forEach(e => {
@@ -327,11 +330,17 @@
     drawMap();
   }
   $('more').onclick = () => { shown += 60; render(); };
+  // Etter et filtervalg: vis resultatet hvis man står øverst på siden (ellers skjer endringen utenfor synsfeltet)
+  const showResult = () => {
+    $('fcount').classList.remove('flash'); void $('fcount').offsetWidth; $('fcount').classList.add('flash');
+    const neste = $('neste').getBoundingClientRect().top;
+    if (neste > innerHeight * 0.6) $('kalender').scrollIntoView({ behavior: 'smooth' });
+  };
   document.querySelectorAll('.chip').forEach(c => c.onclick = () => {
     document.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c));
-    when = c.dataset.when; shown = 60; render();
+    when = c.dataset.when; shown = 60; render(); showResult();
   });
-  [fOrg, fReg].forEach(el => el.onchange = () => { shown = 60; render(); });
+  [fOrg, fReg].forEach(el => el.onchange = () => { shown = 60; render(); showResult(); });
   q.oninput = () => { shown = 60; render(); };
   $('searchform').onsubmit = ev => { ev.preventDefault(); render(); $('kalender').scrollIntoView(); };
 
@@ -343,6 +352,9 @@
     return `<a class="orgc reveal" href="arrangor.html?id=${encodeURIComponent(id)}"><small>${esc(o.region || 'Hele landet')}</small><b>${esc(o.name)}</b><span>${n} kommende arrangementer →</span></a>`;
   }).join('');
 
+  const setStick = () => document.documentElement.style.setProperty('--stick',
+    (document.querySelector('.top').offsetHeight + document.querySelector('.filters').offsetHeight) + 'px');
+  setStick(); addEventListener('resize', setStick);
   initMap();
   render();
 
