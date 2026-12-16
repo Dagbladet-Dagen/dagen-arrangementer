@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:53:31+01:00",
+ "generated_at": "2026-12-16T03:42:11+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -324,14 +324,14 @@
   {
    "id": "sarepta",
    "ok": true,
-   "found": 237,
-   "upcoming": 237
+   "found": 238,
+   "upcoming": 238
   },
   {
    "id": "bjorliheimen",
    "ok": true,
-   "found": 25,
-   "upcoming": 25
+   "found": 26,
+   "upcoming": 26
   },
   {
    "id": "imf-sunnmore",
@@ -347,9 +347,9 @@
   },
   {
    "id": "sandom",
-   "ok": true,
-   "found": 19,
-   "upcoming": 19
+   "ok": false,
+   "error": "Klarte ikke å hente https://sandom.no/events.ics: 404 Client Error: Not Found for url: https://www.sandom.no/events.ics",
+   "kept_from_last_run": 19
   },
   {
    "id": "dism",
@@ -384,8 +384,8 @@
   {
    "id": "kvinnerinettverk",
    "ok": true,
-   "found": 2,
-   "upcoming": 2
+   "found": 3,
+   "upcoming": 3
   },
   {
    "id": "mf",
@@ -425,56 +425,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "modumbad",
-   "title": "Morgenbønn",
-   "start": "2026-12-15T08:00:00+01:00",
-   "url": "https://www.modum-bad.no/event/morgenbonn_151226/",
-   "end": null,
-   "all_day": false,
-   "image": "https://www.modum-bad.no/wp-content/uploads/2025/11/morgenbonn_eventbilde_arrkalender.jpg",
-   "venue": "Olavskirken",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "modumbad-47a99d21e0",
-   "geo": [
-    59.35588,
-    5.2916,
-    "Rogaland"
-   ]
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-15T19:30:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Korsvoll Menighetshus",
-   "address": "Korsvoll Menighetshus, Oslo",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Hans Bergane",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-459a846fbc",
-   "geo": null
-  },
   {
    "organizer_id": "ostrefrikirke",
    "title": "Bønn og lovsang",
@@ -3600,6 +3550,29 @@
    ]
   },
   {
+   "organizer_id": "modumbad",
+   "title": "Retreathelg med tema “Livskraft”",
+   "start": "2027-02-05T00:00:00+01:00",
+   "url": "https://www.modum-bad.no/event/retreathelg-feb-2027/",
+   "end": null,
+   "all_day": true,
+   "image": "https://www.modum-bad.no/wp-content/uploads/2026/11/UKE_5_Retreathelg_topp_eventbilde_tekst.jpg",
+   "venue": "Villa Competencia",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Retreat"
+   ],
+   "id": "modumbad-096ebc4a1b",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte (Møteuke)",
    "start": "2027-02-05T19:00:00+01:00",
@@ -4743,6 +4716,29 @@
     5.6498,
     "Rogaland"
    ]
+  },
+  {
+   "organizer_id": "kvinnerinettverk",
+   "title": "Lørdagsmøte Kvinner i Nettverk Bergen",
+   "start": "2027-02-27T00:00:00+01:00",
+   "url": "https://kvinnerinettverk.no/hva-skjer/kalender-detalj/calendar_event/8798699",
+   "end": null,
+   "all_day": true,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/389995/display/img_version/9421799/t/1797382316/img_name/53380_389995_6466ab3676.jpeg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "kvinnerinettverk-b55d549484",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -9820,6 +9816,60 @@
     58.96997,
     5.73181,
     "Rogaland"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Et liv til Guds ære, Kristus i GT og Apostlenes gjerninger",
+   "start": "2027-09-20T00:00:00+02:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-09-26T00:00:00+02:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen",
+   "address": "Bjorliheimen",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Tor André Haddeland, Johannes Kleppa Undervisning denne uka: * Et liv til Guds ære v/ Tor André Haddeland * Kristus i GT v/ Tor André Haddeland * Apostlenes gjerninger v/ Johannes Kleppa «Et liv til Guds ære» handler om kjæreste, singel og ekteskap, og går mandag til torsdag; fredag er satt av til menighetsliv.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "sarepta-9aed016f22",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "bjorliheimen",
+   "title": "Et liv til Guds ære, Kristus i GT og Apostlenes gjerninger",
+   "start": "2027-09-20T00:00:00+02:00",
+   "url": "https://www.bjorliheimen.no/moter-og-arrangement/",
+   "end": "2027-09-26T00:00:00+02:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen",
+   "address": "Bjorliheimen",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Tor André Haddeland, Johannes Kleppa Undervisning denne uka: * Et liv til Guds ære v/ Tor André Haddeland * Kristus i GT v/ Tor André Haddeland * Apostlenes gjerninger v/ Johannes Kleppa «Et liv til Guds ære» handler om kjæreste, singel og ekteskap, og går mandag til torsdag; fredag er satt av til menighetsliv.",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "bjorliheimen-4c4b0b72f5",
+   "geo": [
+    62.25274,
+    8.21579,
+    "Innlandet"
    ]
   },
   {
