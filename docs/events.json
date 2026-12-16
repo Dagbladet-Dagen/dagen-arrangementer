@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T00:00:21+01:00",
+ "generated_at": "2026-12-16T15:19:19+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -79,8 +79,8 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 56,
-   "upcoming": 56
+   "found": 61,
+   "upcoming": 61
   },
   {
    "id": "betlehem",
@@ -103,8 +103,8 @@
   {
    "id": "plussreiser",
    "ok": true,
-   "found": 48,
-   "upcoming": 48
+   "found": 47,
+   "upcoming": 47
   },
   {
    "id": "enkelt",
@@ -463,6 +463,33 @@
     60.92824,
     8.38349,
     "Buskerud"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Vigra Bedehus",
+   "start": "2027-01-14T20:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-vigra-bedehus/",
+   "end": "2027-01-14T22:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": "Vigra Bedehus",
+   "address": "Kyrkjevegen 651,6040 Vigra",
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Vigra Bedehus Dato: Torsdag 14.Januar 2027 kl. 19.00 Seminarholder: Halvard Roaldsnes Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-fd155b6427",
+   "geo": [
+    62.56347,
+    6.0774,
+    "Møre og Romsdal"
    ]
   },
   {
@@ -1314,12 +1341,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Frikstad bedehus",
+   "title": "Frikstad bedehus - Per Birkeli",
    "start": "2027-02-14T11:00:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763433",
    "end": "2027-02-14T12:30:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8486791/t/1719489825/img_name/1703_13982_0bcd0acafd.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -1337,12 +1364,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Kristiansand Frikirke",
+   "title": "Kristiansand Frikirke - Harald Endresen",
    "start": "2027-02-14T11:00:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763435",
    "end": "2027-02-14T12:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8513791/t/1723800297/img_name/1703_13982_83760a6b1a.png",
    "venue": null,
    "address": null,
    "category": null,
@@ -1364,12 +1391,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Misjonshuset, Kristiansand",
+   "title": "Misjonshuset, Kristiansand - Svein Anton Hansen",
    "start": "2027-02-14T11:00:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763439",
    "end": "2027-02-14T12:30:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -1460,12 +1487,39 @@
   },
   {
    "organizer_id": "norea",
+   "title": "Flekkefjord bedehus - Harald Endresen m.fl",
+   "start": "2027-02-16T19:00:00+01:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8799295",
+   "end": "2027-02-16T20:30:00+01:00",
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8486779/t/1719489408/img_name/1703_13982_8bff0fb9cc.png",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-93bf61d2e9",
+   "geo": [
+    58.23069,
+    6.54531,
+    "Agder"
+   ]
+  },
+  {
+   "organizer_id": "norea",
    "title": "Bjerkreim bedehus - Harald Endresen m.fl",
    "start": "2027-02-17T19:30:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763429",
    "end": "2027-02-17T20:30:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8486779/t/1719489408/img_name/1703_13982_8bff0fb9cc.png",
    "venue": null,
    "address": null,
    "category": null,
@@ -1484,6 +1538,29 @@
     6.07287,
     "Rogaland"
    ]
+  },
+  {
+   "organizer_id": "norea",
+   "title": "Touchpoint, Randesund Misjonskirke - Priscila Assis m.fl",
+   "start": "2027-02-18T00:00:00+01:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8799297",
+   "end": null,
+   "all_day": true,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8730993/t/1739455615/img_name/1703_13982_56c9e22e39.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "norea-6ce36e1ce5",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1511,6 +1588,29 @@
     11.37277,
     "Østfold"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Torvikbukt Bedehus",
+   "start": "2027-02-18T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-torvikbukt-bedehus/",
+   "end": "2027-02-18T21:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": null,
+   "address": null,
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Nesjestranda Bedehus Dato: Torsdag 18. Februar 2027 kl. 19.00 Seminarholder: Halvard Roaldsnes Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-86eb1b8914",
+   "geo": null
   },
   {
    "organizer_id": "dni",
@@ -1542,7 +1642,7 @@
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763443",
    "end": "2027-02-18T21:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8486779/t/1719489408/img_name/1703_13982_8bff0fb9cc.png",
    "venue": null,
    "address": null,
    "category": null,
@@ -1564,12 +1664,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Songe frikirke - Priscila Assis m.fl.",
+   "title": "Songe frikirke - Roald Arnesen",
    "start": "2027-02-18T19:30:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763447",
    "end": "2027-02-18T21:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9422179/t/1797421031/img_name/1703_13982_d9527b30ec.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -1591,12 +1691,36 @@
   },
   {
    "organizer_id": "norea",
+   "title": "Betania Unge Voksne - Priscila Assis m.fl",
+   "start": "2027-02-19T00:00:00+01:00",
+   "url": "https://norea.no/kalenderhendelse/calendar_event/8799299",
+   "end": null,
+   "all_day": true,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8730993/t/1739455615/img_name/1703_13982_56c9e22e39.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte",
+    "Barn og unge"
+   ],
+   "id": "norea-ae7883e44e",
+   "geo": null
+  },
+  {
+   "organizer_id": "norea",
    "title": "Oasen vgs, Kristiansand - Priscila Assis m.fl.",
    "start": "2027-02-19T11:30:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763441",
    "end": "2027-02-19T12:30:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8730993/t/1739455615/img_name/1703_13982_56c9e22e39.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -1614,6 +1738,33 @@
     58.08563,
     7.93186,
     "Agder"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Nesjestranda Bedehus",
+   "start": "2027-02-19T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-nesjestranda-bedehus/",
+   "end": "2027-02-19T21:00:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": "Nesjestranda bedehus",
+   "address": null,
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Nesjestranda Bedehus Dato: Fredag 19. Februar 2027 kl. 19.00 Seminarholder: Halvard Roaldsnes Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-ef1853877c",
+   "geo": [
+    62.69649,
+    7.42576,
+    "Møre og Romsdal"
    ]
   },
   {
@@ -1645,12 +1796,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Misjonssalen, Oslo - Priscila Assis m.fl",
+   "title": "UV Lyngdal - Priscila Assis m.fl",
    "start": "2027-02-20T19:30:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763451",
    "end": "2027-02-20T21:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8730993/t/1739455615/img_name/1703_13982_56c9e22e39.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -1664,11 +1815,7 @@
     "Møte"
    ],
    "id": "norea-e853c2dc14",
-   "geo": [
-    59.91333,
-    10.73897,
-    "Oslo"
-   ]
+   "geo": null
   },
   {
    "organizer_id": "norea",
@@ -1677,7 +1824,7 @@
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763431",
    "end": "2027-02-20T22:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8486779/t/1719489408/img_name/1703_13982_8bff0fb9cc.png",
    "venue": null,
    "address": null,
    "category": null,
@@ -1758,7 +1905,7 @@
    "url": "https://norea.no/kalenderhendelse/calendar_event/8763453",
    "end": "2027-02-21T12:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/8731165/t/1739463370/img_name/1703_13982_654b57e1c7.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -2194,12 +2341,12 @@
   },
   {
    "organizer_id": "norea",
-   "title": "Vikeså misjonshus",
+   "title": "Vikeså misjonshus - Svein Anton Hansen",
    "start": "2027-03-07T11:00:00+01:00",
    "url": "https://norea.no/kalenderhendelse/calendar_event/8732629",
    "end": "2027-03-07T13:00:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -2391,7 +2538,7 @@
    "url": "https://norea.no/kalenderhendelse/calendar_event/8726057",
    "end": "2027-03-14T12:30:00+01:00",
    "all_day": false,
-   "image": null,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
    "venue": null,
    "address": null,
    "category": null,
@@ -3156,6 +3303,33 @@
   },
   {
    "organizer_id": "dni",
+   "title": "Førstseminar: Mysen Normisjon",
+   "start": "2027-04-14T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-mysen-nomisjon/",
+   "end": "2027-04-14T21:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": "Mysen Normisjon",
+   "address": "Storgata 17, Mysen",
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Mysen Normisjon Dato: Onsdag 14.april 2027 kl. 19.00 Seminarholder: Torgeir Flateby Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel? Hva står i…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-b8ea916a24",
+   "geo": [
+    59.55251,
+    11.33167,
+    "Østfold"
+   ]
+  },
+  {
+   "organizer_id": "dni",
    "title": "Førstseminar: Ryenberget Menighet",
    "start": "2027-04-15T19:00:00+02:00",
    "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-ryenberget-menighet/",
@@ -3179,6 +3353,34 @@
     59.89884,
     10.80234,
     "Oslo"
+   ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Fjellheim MisjonsForsamling, Tromsø",
+   "start": "2027-04-15T19:00:00+02:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-fjellheim-misjonsforsamling-tromso/",
+   "end": "2027-04-15T21:00:00+02:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": "Fjellheim Misjonsforsamling",
+   "address": "Mellomvegen 96, 9006 Tromsø",
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Fjellheim MisjonsForsamling, Tromsø Dato: Torsdag 15 april.2027 kl. 19.00 Seminarholder: Bjørn Lauritzen Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte",
+    "Konferanse"
+   ],
+   "id": "dni-d3c7323b17",
+   "geo": [
+    69.63869,
+    18.93087,
+    "Troms"
    ]
   },
   {
@@ -3283,29 +3485,6 @@
     "Reise"
    ],
    "id": "plussreiser-e2b8c0aa3e",
-   "geo": null
-  },
-  {
-   "organizer_id": "norea",
-   "title": "Vågen bedehusforsamling",
-   "start": "2027-04-21T19:30:00+02:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8747151",
-   "end": "2027-04-21T21:00:00+02:00",
-   "all_day": false,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "norea-c63933a69d",
    "geo": null
   },
   {
@@ -3515,33 +3694,6 @@
    ],
    "id": "plussreiser-ba045690d5",
    "geo": null
-  },
-  {
-   "organizer_id": "norea",
-   "title": "Ogna bedehus",
-   "start": "2027-05-02T11:00:00+02:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8692245",
-   "end": "2027-05-02T12:30:00+02:00",
-   "all_day": false,
-   "image": "https://d1nizz91i54auc.cloudfront.net/_service/13982/display/img_version/9121507/t/1772444232/img_name/1703_13982_69001d8486.jpg",
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "norea-5c8a4350dc",
-   "geo": [
-    58.51977,
-    5.80969,
-    "Rogaland"
-   ]
   },
   {
    "organizer_id": "dni",
@@ -3903,33 +4055,6 @@
    "geo": null
   },
   {
-   "organizer_id": "norea",
-   "title": "Salem Stavanger",
-   "start": "2027-05-30T11:00:00+02:00",
-   "url": "https://norea.no/kalenderhendelse/calendar_event/8782305",
-   "end": "2027-05-30T13:00:00+02:00",
-   "all_day": false,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "norea-88b3134e74",
-   "geo": [
-    58.96781,
-    5.73615,
-    "Rogaland"
-   ]
-  },
-  {
    "organizer_id": "betlehem",
    "title": "Formiddagstreff",
    "start": "2027-06-03T11:00:00+02:00",
@@ -4027,30 +4152,6 @@
     "Reise"
    ],
    "id": "plussreiser-bd84888325",
-   "geo": null
-  },
-  {
-   "organizer_id": "plussreiser",
-   "title": "Sommerens Familietur til Israel",
-   "start": "2027-06-22T00:00:00+02:00",
-   "url": "https://plussreiser.no/reiser/familietur27-2",
-   "end": "2027-07-04T00:00:00+02:00",
-   "all_day": true,
-   "image": "https://plussreiser.no/imager/79f9f90c49f9c745a63dd0e264844d77/840104/Gutt-under-palmer-min-pix_1fdb20859e2c79f13293611124040016.jpg",
-   "venue": null,
-   "address": null,
-   "category": "Reise",
-   "registration": false,
-   "price": null,
-   "description": "En opplevelse for hele familien · Turteam: Evy-Gunn Knotten og Henrik Petersson og Oddfrid og Kjetil Morken",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Reise",
-    "Barn og unge"
-   ],
-   "id": "plussreiser-da11a6f844",
    "geo": null
   },
   {

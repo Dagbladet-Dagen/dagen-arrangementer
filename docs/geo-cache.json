@@ -13,6 +13,7 @@
 "bedehuskirken lyngdal": null,
 "betania kristiansand": null,
 "betania kristiansand, betania kristiansand": null,
+"betania unge voksne": null,
 "betel hjelledalen": null,
 "betel hjelledalen, betel hjelledalen": null,
 "betlehem, bergen": [
@@ -133,6 +134,11 @@
 5.23372,
 "Vestland"
 ],
+"flekkefjord bedehus": [
+58.23069,
+6.54531,
+"Agder"
+],
 "flekkerøy bedehus": [
 58.07513,
 8.00099,
@@ -166,6 +172,7 @@
 "førstseminar: nomeland bedehus": null,
 "førstseminar: norkirken kristiansand": null,
 "førstseminar: sogndalen frikirke": null,
+"førstseminar: torvikbukt bedehus": null,
 "gilja bedehus": null,
 "gilja bedehus, gilja bedehus": null,
 "giske bedehus": [
@@ -321,6 +328,11 @@ null
 5.4129,
 "Rogaland"
 ],
+"kyrkjevegen 651,6040 vigra": [
+62.56347,
+6.0774,
+"Møre og Romsdal"
+],
 "larvik (baptistkirka) ryes gate 22": null,
 "larvik (baptistkirka) ryes gate 22, larvik (baptistkirka) ryes gate 22": null,
 "leine bedehus": [
@@ -344,6 +356,11 @@ null
 ],
 "mellebyveien 129, greåker, melleby grendehus": null,
 "mellebyveien 129, melleby grendehus": null,
+"mellomvegen 96, 9006 tromsø": [
+69.63869,
+18.93087,
+"Troms"
+],
 "midsund (betania)": null,
 "midsund (betania), midsund (betania)": null,
 "misjonshuset, kristiansand": null,
@@ -370,6 +387,11 @@ null
 59.92947,
 10.76084,
 "Oslo"
+],
+"nesjestranda bedehus": [
+62.69649,
+7.42576,
+"Møre og Romsdal"
 ],
 "nord": [
 60.94502,
@@ -417,6 +439,7 @@ null
 "påskemåltid kristiandsand frikirke": null,
 "påskemåltid lund kirke": null,
 "påskemåltid vegårdshei normisjon": null,
+"randesund misjonskirke": null,
 "reiersdal bedehus": null,
 "reiersdal bedehus, reiersdal bedehus": null,
 "reme bedehus": [
@@ -497,6 +520,11 @@ null
 "stavanger regionen": null,
 "stordal bedehus": null,
 "stordal bedehus, stordal bedehus": null,
+"storgata 17, mysen": [
+59.55251,
+11.33167,
+"Østfold"
+],
 "syltosen bedehus": null,
 "syltosen bedehus, syltosen bedehus": null,
 "sør": [
@@ -533,6 +561,7 @@ null
 7.85978,
 "Møre og Romsdal"
 ],
+"touchpoint, randesund misjonskirke": null,
 "trøndelag": [
 63.87759,
 10.19505,
@@ -541,6 +570,7 @@ null
 "tsjekkia": null,
 "ulsteinvik bedehus": null,
 "ulsteinvik bedehus, ulsteinvik bedehus": null,
+"uv lyngdal": null,
 "vanylven, fiskå bedehus": null,
 "vea bedehus, karmøy": null,
 "vegårdshei normisjon, 4985 vegårdshei": null,
