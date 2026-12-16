@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:42:11+01:00",
+ "generated_at": "2026-12-17T00:37:40+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -324,14 +324,14 @@
   {
    "id": "sarepta",
    "ok": true,
-   "found": 238,
-   "upcoming": 238
+   "found": 243,
+   "upcoming": 243
   },
   {
    "id": "bjorliheimen",
    "ok": true,
-   "found": 26,
-   "upcoming": 26
+   "found": 30,
+   "upcoming": 30
   },
   {
    "id": "imf-sunnmore",
@@ -372,7 +372,7 @@
   {
    "id": "innvik",
    "ok": true,
-   "found": 2,
+   "found": 0,
    "upcoming": 0
   },
   {
@@ -390,8 +390,8 @@
   {
    "id": "mf",
    "ok": true,
-   "found": 4,
-   "upcoming": 4
+   "found": 5,
+   "upcoming": 5
   },
   {
    "id": "modumbad",
@@ -402,14 +402,14 @@
   {
    "id": "innkyrkja",
    "ok": true,
-   "found": 1,
-   "upcoming": 1
+   "found": 21,
+   "upcoming": 21
   },
   {
    "id": "ostrefrikirke",
    "ok": true,
-   "found": 4,
-   "upcoming": 4
+   "found": 3,
+   "upcoming": 3
   },
   {
    "id": "delk",
@@ -425,52 +425,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "ostrefrikirke",
-   "title": "Bønn og lovsang",
-   "start": "2026-12-16T07:30:00+01:00",
-   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8791817",
-   "end": "2026-12-16T08:00:00+01:00",
-   "all_day": false,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "ostrefrikirke-cca28697ce",
-   "geo": null
-  },
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-16T19:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Hasle Menighetssenter",
-   "address": "Hasle Menighetssenter, Varteig",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Hans Bergane",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-ebf9127c8f",
-   "geo": null
-  },
   {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
@@ -670,7 +624,7 @@
    "url": "https://nms.no/arrangement/juletrefest-pa-furutangen",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6a7dc42ba901091879913ec6_1440x720_juletre_pixabay_Gerd_Altmann.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6a7dc42ba901091879913ec6_1440x720_juletre_pixabay_Gerd_Altmann.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -797,7 +751,7 @@
    "url": "https://nms.no/arrangement/hellig-tre-kongers-fest-lilleborg",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fdee805fdf3406f6275d7_Kopi%20av%20NMS%20Lilleborg%20Logo.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fdee805fdf3406f6275d7_Kopi%20av%20NMS%20Lilleborg%20Logo.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -824,7 +778,7 @@
    "url": "https://nms.no/arrangement/heilag-tre-kongers-fest",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -851,7 +805,7 @@
    "url": "https://nms.no/arrangement/hellig-tre-konger-fest",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -878,7 +832,7 @@
    "url": "https://nms.no/arrangement/hellig-tre-kongers-fest-i-molde",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d7b575eaf283c7116c00b_three-kings-1863840_1280.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d7b575eaf283c7116c00b_three-kings-1863840_1280.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -905,7 +859,7 @@
    "url": "https://nms.no/arrangement/misjonsgudstjeneste-for-lunner-og-gran-i-nes-kirke-brandbu",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fdf8f37f171fa315d1a8a_images.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fdf8f37f171fa315d1a8a_images.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -932,7 +886,7 @@
    "url": "https://nms.no/arrangement/arrangement-pa-kjeldsund-varen-2027",
    "end": "2027-06-30T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b195365fd188d697bf193dc_Kjeldsund%20bygning.%20Foto_%20May%20Lisbeth%20H%20Aurdal.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b195365fd188d697bf193dc_Kjeldsund%20bygning.%20Foto_%20May%20Lisbeth%20H%20Aurdal.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -1036,7 +990,7 @@
    "url": "https://nms.no/arrangement/hellig-tre-kongersfest-i-bergen",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba5adb6a57eb90bf90871b_1400x1400_Hellige_tre_konger%20(1).avif",
    "venue": "Bjørgvin",
    "address": null,
    "category": null,
@@ -1063,7 +1017,7 @@
    "url": "https://nms.no/arrangement/helligtrekongersfest---rolvsoy-menighetssenter",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe087c474746a3e10ac79_rolvs%C3%B8y%20menighetssenter.webp",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe087c474746a3e10ac79_rolvs%C3%B8y%20menighetssenter.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -1222,7 +1176,7 @@
    "url": "https://nms.no/arrangement/kyrkje--og-misjonsdag-pa-alvaera",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe29edf8aceb5f40d66e31_Birkeland%20k%20detalj%20kvadratisk%2020201120_165107.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe29edf8aceb5f40d66e31_Birkeland%20k%20detalj%20kvadratisk%2020201120_165107.avif",
    "venue": "Bjørgvin",
    "address": null,
    "category": null,
@@ -1249,7 +1203,7 @@
    "url": "https://nms.no/arrangement/jubileumsfest---auestbasaren-150-ar",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1926a18ae9d06816e2def9_Hjerte%20vinter.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1926a18ae9d06816e2def9_Hjerte%20vinter.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -1267,6 +1221,60 @@
     58.96997,
     5.73181,
     "Rogaland"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Formiddagsmøte",
+   "start": "2027-01-10T00:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-01-10T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Johannes Kleppa",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-8337bb0d0e",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "bjorliheimen",
+   "title": "Formiddagsmøte",
+   "start": "2027-01-10T00:00:00+01:00",
+   "url": "https://www.bjorliheimen.no/moter-og-arrangement/",
+   "end": "2027-01-10T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Johannes Kleppa",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "bjorliheimen-b9bf8557b0",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
    ]
   },
   {
@@ -1422,6 +1430,29 @@
     10.876,
     "Østfold"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-01-11T19:00:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799451",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-b884dfc069",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -1728,55 +1759,55 @@
   },
   {
    "organizer_id": "sarepta",
-   "title": "Nybegynnerkurs i sveiping og tegning/maling",
+   "title": "Formiddagsmøte",
    "start": "2027-01-17T00:00:00+01:00",
    "url": "https://misarepta.no/kalender/",
-   "end": "2027-01-22T00:00:00+01:00",
+   "end": "2027-01-17T00:00:00+01:00",
    "all_day": true,
    "image": null,
-   "venue": "Bjorliheimen",
-   "address": "Bjorliheimen",
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
    "category": null,
    "registration": false,
    "price": null,
-   "description": "Taler: Håvard Fjell, Jostein Høivik Kunne du tenkt deg å lære noe nytt og utforske dine kreative evner? Da har du muligheten på Bjorliheimen Fjellhotell mandag 18. – fredag 22. januar. På formiddagene blir det grunnleggende kurs i tradisjonshåndtverket sveiping med Håvard Fjell hvor du blant annet får mulighet til å lage din egen serveringskurv i tre, og på ettermiddagene blir det nybegynnerkurs…",
+   "description": "Taler: Johannes Kleppa",
    "organizer_name": null,
    "region": null,
    "paid": false,
    "types": [
-    "Kurs"
+    "Møte"
    ],
    "id": "sarepta-589558d8b7",
    "geo": [
-    62.25274,
-    8.21579,
+    62.25204,
+    8.21628,
     "Innlandet"
    ]
   },
   {
    "organizer_id": "bjorliheimen",
-   "title": "Nybegynnerkurs i sveiping og tegning/maling",
+   "title": "Formiddagsmøte",
    "start": "2027-01-17T00:00:00+01:00",
    "url": "https://www.bjorliheimen.no/moter-og-arrangement/",
-   "end": "2027-01-22T00:00:00+01:00",
+   "end": "2027-01-17T00:00:00+01:00",
    "all_day": true,
    "image": null,
-   "venue": "Bjorliheimen",
-   "address": "Bjorliheimen",
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
    "category": null,
    "registration": false,
    "price": null,
-   "description": "Taler: Håvard Fjell, Jostein Høivik Kunne du tenkt deg å lære noe nytt og utforske dine kreative evner? Da har du muligheten på Bjorliheimen Fjellhotell mandag 18. – fredag 22. januar. På formiddagene blir det grunnleggende kurs i tradisjonshåndtverket sveiping med Håvard Fjell hvor du blant annet får mulighet til å lage din egen serveringskurv i tre, og på ettermiddagene blir det nybegynnerkurs…",
+   "description": "Taler: Johannes Kleppa",
    "organizer_name": null,
    "region": null,
    "paid": false,
    "types": [
-    "Kurs"
+    "Møte"
    ],
    "id": "bjorliheimen-677fe8f6ed",
    "geo": [
-    62.25274,
-    8.21579,
+    62.25204,
+    8.21628,
     "Innlandet"
    ]
   },
@@ -1787,7 +1818,7 @@
    "url": "https://nms.no/arrangement/misjonsgudstjeneste-i-kolbu",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe1610b5fa71e9fbd0267_901046024_29409576052012628_6170661306805596233_n.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe1610b5fa71e9fbd0267_901046024_29409576052012628_6170661306805596233_n.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -1806,6 +1837,29 @@
     10.80632,
     "Oslo"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-01-17T10:30:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799435",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-184dc66cc4",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -2344,7 +2398,7 @@
    "url": "https://nms.no/arrangement/misjonsdag-i-knarvik",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe29edf8aceb5f40d66e31_Birkeland%20k%20detalj%20kvadratisk%2020201120_165107.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe29edf8aceb5f40d66e31_Birkeland%20k%20detalj%20kvadratisk%2020201120_165107.avif",
    "venue": "Bjørgvin",
    "address": null,
    "category": null,
@@ -2471,7 +2525,7 @@
    "url": "https://nms.no/arrangement/samling-for-kyrkjelyder-med-misjonsavtale-i-romsdal-omrade",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d74f1a664cbf92d90c1ab_Misjonsavtale%20forside.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d74f1a664cbf92d90c1ab_Misjonsavtale%20forside.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -2538,6 +2592,29 @@
    "geo": null
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-01-25T19:00:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799481",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-3edec5f797",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Bibelundervisning Time 2 (Distriktsbibelskole – Daugstad bedehus)",
    "start": "2027-01-25T20:15:00+01:00",
@@ -2567,7 +2644,7 @@
    "url": "https://nms.no/arrangement/internasjonal-aften-pa-hof-menighetshus",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe1e19656ac8e5cf6804d_123730209_3588325911258270_8995501276290116326_n.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe1e19656ac8e5cf6804d_123730209_3588325911258270_8995501276290116326_n.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -2834,7 +2911,7 @@
    "url": "https://nms.no/arrangement/lys-i-morke-fest",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe26c249ce5120df5dfe9_frogner-m.hus---vinter.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0fe26c249ce5120df5dfe9_frogner-m.hus---vinter.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -2940,7 +3017,7 @@
    "url": "https://nms.no/arrangement/basar-pa-vatne",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b05a2ecdbb95a62de8f617a_Trekning%20Vatne%20febr%202025%201440x720.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b05a2ecdbb95a62de8f617a_Trekning%20Vatne%20febr%202025%201440x720.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -2989,6 +3066,83 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Formiddagsmøte",
+   "start": "2027-01-31T00:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-01-31T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-30a5a8ea8e",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "bjorliheimen",
+   "title": "Formiddagsmøte",
+   "start": "2027-01-31T00:00:00+01:00",
+   "url": "https://www.bjorliheimen.no/moter-og-arrangement/",
+   "end": "2027-01-31T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "bjorliheimen-42cd886024",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-01-31T10:30:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799445",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8076295/t/1686936705/img_name/64539_480669_c5c45be18e.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-d94f293f45",
+   "geo": null
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Formiddagsmøte (Møtehelg)",
    "start": "2027-01-31T11:00:00+01:00",
    "url": "https://misarepta.no/kalender/",
@@ -3013,6 +3167,29 @@
     7.3586,
     "Agder"
    ]
+  },
+  {
+   "organizer_id": "sarepta",
+   "title": "Kveldsmøte",
+   "start": "2027-01-31T19:30:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Vigra bedehus",
+   "address": "Vigra bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Hans Bergane",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-beece36967",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3429,7 +3606,7 @@
    "url": "https://nms.no/arrangement/mannskveld-pa-stenbekk",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b16aee4a94761888d0d5403_totakt.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b16aee4a94761888d0d5403_totakt.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -3529,7 +3706,7 @@
    "url": "https://nms.no/arrangement/damehelg-pa-mjuklia",
    "end": "2027-02-07T00:00:00+01:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba36835d80c848c155ad81_Bilde%20Birgitte.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aba36835d80c848c155ad81_Bilde%20Birgitte.avif",
    "venue": "Trøndelag",
    "address": null,
    "category": null,
@@ -3629,7 +3806,7 @@
    "url": "https://nms.no/arrangement/misjonsforeininga-shalom-50-ar",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ae9ab992b7e5faa54c6e1ec_IMG_7070.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ae9ab992b7e5faa54c6e1ec_IMG_7070.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -3679,7 +3856,7 @@
    "url": "https://nms.no/arrangement/misjonsmote-i-bergen-3",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe2d7e32f0e6aafb729ef3_Markblomster%20kvadratisk20210605_134929.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe2d7e32f0e6aafb729ef3_Markblomster%20kvadratisk20210605_134929.avif",
    "venue": "Bjørgvin",
    "address": null,
    "category": null,
@@ -3831,6 +4008,29 @@
    ]
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-02-08T19:00:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799485",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-49a0d74710",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Bibelundervisning Time 2 (Distriktsbibelskole – Innfjorden bedehuskapell)",
    "start": "2027-02-08T20:15:00+01:00",
@@ -3878,6 +4078,29 @@
     "Møte"
    ],
    "id": "sarepta-6e7a9e3d9f",
+   "geo": null
+  },
+  {
+   "organizer_id": "mf",
+   "title": "Vinterlunsj",
+   "start": "2027-02-09T10:15:00+01:00",
+   "url": "https://mf.no/arrangementer/vinterlunsj-0",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "mf-0d2d6314a0",
    "geo": null
   },
   {
@@ -4289,6 +4512,29 @@
    "geo": null
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-02-14T10:30:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799555",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-3077e980e5",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Dobbel bibeltime (Bibelhelg)",
    "start": "2027-02-14T11:00:00+01:00",
@@ -4496,7 +4742,7 @@
    "url": "https://nms.no/arrangement/nms-forum-sorumsand-2",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b100718c1c114f233cdc9fa_483366493_945455494426097_9008834125542881023_n.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b100718c1c114f233cdc9fa_483366493_945455494426097_9008834125542881023_n.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -4587,6 +4833,33 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Kveldsmøte (Bibelhelg)",
+   "start": "2027-02-19T19:30:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Heia bedehus",
+   "address": "Heia bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling, bibelskoleelever",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-2f609eeb0d",
+   "geo": [
+    59.1031,
+    9.56159,
+    "Telemark"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-02-21T19:00:00+01:00",
    "url": "https://misarepta.no/kalender/",
@@ -4663,13 +4936,36 @@
    ]
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Årsmøte",
+   "start": "2027-02-22T19:00:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799635",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9051253/t/1765366158/img_name/64539_480669_c0eb29333d.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-be309f41c8",
+   "geo": null
+  },
+  {
    "organizer_id": "nms",
    "title": "Familievinterleir på Camp Sjusjøen 2027",
    "start": "2027-02-24T00:00:00+01:00",
    "url": "https://nms.no/arrangement/familievinterleir-pa-camp-sjusjoen-2027",
    "end": "2027-02-28T00:00:00+01:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0ed2885978b58f46919625_Vinter%20sjusj%C3%B8en.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0ed2885978b58f46919625_Vinter%20sjusj%C3%B8en.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -4738,6 +5034,29 @@
     "Møte"
    ],
    "id": "kvinnerinettverk-b55d549484",
+   "geo": null
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-02-28T10:30:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799559",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-027917c366",
    "geo": null
   },
   {
@@ -4897,7 +5216,7 @@
    "url": "https://nms.no/arrangement/arsmote-og-inspirasjonssamling-i-sandnes",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0eb1ff4ea3aa58285e4849_IMG_E2298.JPG",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0eb1ff4ea3aa58285e4849_IMG_E2298.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -4947,7 +5266,7 @@
    "url": "https://nms.no/arrangement/hap-2027",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b12a6122b97a10551188c53_IMG_9276.PNG",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b12a6122b97a10551188c53_IMG_9276.avif",
    "venue": "Sør",
    "address": null,
    "category": null,
@@ -5070,7 +5389,7 @@
    "url": "https://nms.no/arrangement/misjonsselskap-for-kvinner-pa-stenbekk",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b16afb5e9cc920897c760f5_Bilde11.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b16afb5e9cc920897c760f5_Bilde11.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -5265,6 +5584,29 @@
     "Kurs"
    ],
    "id": "sarepta-dbcd02c65a",
+   "geo": null
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-03-08T19:00:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799515",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-8194216c26",
    "geo": null
   },
   {
@@ -5481,7 +5823,7 @@
    "url": "https://nms.no/arrangement/manns---weekend-pa-vassbotten",
    "end": "2027-03-13T00:00:00+01:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -5508,7 +5850,7 @@
    "url": "https://nms.no/arrangement/manns-weekend-pa-vassbotten-i-tingvoll",
    "end": "2027-03-13T00:00:00+01:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.jpeg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1933042b65b55c1bc28a3e_Vassbotten1.avif",
    "venue": "Trøndelag",
    "address": null,
    "category": null,
@@ -5598,13 +5940,67 @@
    "geo": null
   },
   {
+   "organizer_id": "sarepta",
+   "title": "Formiddagsmøte",
+   "start": "2027-03-14T00:00:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": "2027-03-14T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Tor André Haddeland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-ab54b57b56",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
+   ]
+  },
+  {
+   "organizer_id": "bjorliheimen",
+   "title": "Formiddagsmøte",
+   "start": "2027-03-14T00:00:00+01:00",
+   "url": "https://www.bjorliheimen.no/moter-og-arrangement/",
+   "end": "2027-03-14T00:00:00+01:00",
+   "all_day": true,
+   "image": null,
+   "venue": "Bjorliheimen Fjellhotell",
+   "address": "Bjorliheimen Fjellhotell",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Tor André Haddeland",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "bjorliheimen-39eae75a11",
+   "geo": [
+    62.25204,
+    8.21628,
+    "Innlandet"
+   ]
+  },
+  {
    "organizer_id": "nms",
    "title": "Områdestemne for Nordre og Austre Sunnmøre 2027",
    "start": "2027-03-14T00:00:00+01:00",
    "url": "https://nms.no/arrangement/omradestemne-for-nordre-og-austre-sunnmore",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b06c7b7957fe5d902caea2e_Blomstereng%20i%20sollys_Pixabay.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b06c7b7957fe5d902caea2e_Blomstereng%20i%20sollys_Pixabay.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -5623,6 +6019,29 @@
     7.51819,
     "Møre og Romsdal"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-03-14T10:30:00+01:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799563",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8076295/t/1686936705/img_name/64539_480669_c5c45be18e.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-75b7838e2d",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -5827,7 +6246,7 @@
    "url": "https://nms.no/arrangement/misjonsstevne-med-arsmote-for-hallingdal",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ac4b19993a4f96dfb56d857_20220712-copyrightrobinlund-al-kirke-buskerud.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ac4b19993a4f96dfb56d857_20220712-copyrightrobinlund-al-kirke-buskerud.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -6009,7 +6428,7 @@
    "url": "https://nms.no/arrangement/familiedag-pa-solsetra",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1008186fd87e3d649664f8_solsetra.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1008186fd87e3d649664f8_solsetra.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -6150,6 +6569,29 @@
     "Konsert"
    ],
    "id": "solbukta-a9d3f392b9",
+   "geo": null
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste 2. påskedag",
+   "start": "2027-03-29T18:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799569",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-b3eaefedc6",
    "geo": null
   },
   {
@@ -6499,6 +6941,29 @@
    ]
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-04-05T19:00:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799547",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-cd4de9a66d",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-04-05T19:30:00+02:00",
@@ -6712,7 +7177,7 @@
    "url": "https://nms.no/arrangement/omradestemne-for-nordmore-2027",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194975efeb1bb64d9d5298_20240530_171755.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194975efeb1bb64d9d5298_20240530_171755.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -6731,6 +7196,29 @@
     7.51819,
     "Møre og Romsdal"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-04-11T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799571",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8076295/t/1686936705/img_name/64539_480669_c5c45be18e.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-b051009043",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -6858,7 +7346,7 @@
    "url": "https://nms.no/arrangement/omradestemne-for-sore-sunnmore-2027",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194cf9820862524a82c36d_Krokus.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b194cf9820862524a82c36d_Krokus.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -6939,7 +7427,7 @@
    "url": "https://nms.no/arrangement/arsmotet-varfest-2027",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b169f81de3759b0201d11b2_NMS_Helge%20S.%20Gaard_2024_foto%20Anette%20Thingb%C3%B8%20Sundnes-3%20(1).jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b169f81de3759b0201d11b2_NMS_Helge%20S.%20Gaard_2024_foto%20Anette%20Thingb%C3%B8%20Sundnes-3%20(1).avif",
    "venue": "Trøndelag",
    "address": null,
    "category": null,
@@ -7037,6 +7525,29 @@
    "geo": null
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-04-19T19:00:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799549",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-37c607f9b1",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-04-24T19:30:00+02:00",
@@ -7066,7 +7577,7 @@
    "url": "https://nms.no/arrangement/omradestemne-for-romsdal-omrade-2027",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b19507eb54186b0f6750080_Epleblomst.%20Pasja1000%20fra%20Pixabay.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b19507eb54186b0f6750080_Epleblomst.%20Pasja1000%20fra%20Pixabay.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -7085,6 +7596,30 @@
     7.51819,
     "Møre og Romsdal"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Familiegudsteneste",
+   "start": "2027-04-25T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799621",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste",
+    "Barn og unge"
+   ],
+   "id": "innkyrkja-cbed4fa3f2",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -7229,6 +7764,29 @@
    "geo": null
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Bønn og lovsang",
+   "start": "2027-05-03T19:00:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799553",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/9102629/t/1770638370/img_name/64539_480669_4173e672b3.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "innkyrkja-301519970b",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-05-05T19:00:00+02:00",
@@ -7335,7 +7893,7 @@
    "url": "https://nms.no/arrangement/kristi-himmelfartsstevne-pa-furutangen",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/69ef6195a26d415d79958f73_1440x720_Terje_Tobiassen_Furutangen.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/69ef6195a26d415d79958f73_1440x720_Terje_Tobiassen_Furutangen.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -7362,7 +7920,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Sør",
    "address": null,
    "category": null,
@@ -7389,7 +7947,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-2",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Bjørgvin",
    "address": null,
    "category": null,
@@ -7416,7 +7974,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-3",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Møre",
    "address": null,
    "category": null,
@@ -7443,7 +8001,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-4",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Nord",
    "address": null,
    "category": null,
@@ -7470,7 +8028,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-5",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -7497,7 +8055,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-6",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Trøndelag",
    "address": null,
    "category": null,
@@ -7524,7 +8082,7 @@
    "url": "https://nms.no/arrangement/midt-i-livet---en-helg-med-gode-samtaler-og-inspirasjon-til-tro-og-hverdagsliv-7",
    "end": "2027-05-09T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.png",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b094c7ecb06f54023d63da5_Skjermbilde%202026-11-27%20102509.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -7611,6 +8169,29 @@
     "Annet"
    ],
    "id": "delk-d931be2442",
+   "geo": null
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-05-09T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799623",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8076295/t/1686936705/img_name/64539_480669_c5c45be18e.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-3d910288ac",
    "geo": null
   },
   {
@@ -7997,7 +8578,7 @@
    "url": "https://nms.no/arrangement/barn-med-folge-leir-1-4",
    "end": "2027-06-13T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aed9e970c1f71787a96d788_Havglimt-2025-4152-2.webp",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aed9e970c1f71787a96d788_Havglimt-2025-4152-2.avif",
    "venue": "Sør",
    "address": null,
    "category": null,
@@ -8096,6 +8677,29 @@
    "geo": null
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-05-23T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799627",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-9aa54511ed",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Formiddagsmøte (Møteuke)",
    "start": "2027-05-23T19:00:00+02:00",
@@ -8175,7 +8779,7 @@
    "url": "https://nms.no/arrangement/frivillighets--og-foreningsfest",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ae9a880448accfe5868be51_Nr%204-21%20Kyrkjesal.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6ae9a880448accfe5868be51_Nr%204-21%20Kyrkjesal.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -8248,6 +8852,29 @@
     8.21579,
     "Innlandet"
    ]
+  },
+  {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-06-06T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799629",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8076295/t/1686936705/img_name/64539_480669_c5c45be18e.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-d34dc6c7f4",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -8443,6 +9070,29 @@
    ]
   },
   {
+   "organizer_id": "innkyrkja",
+   "title": "Gudsteneste",
+   "start": "2027-06-20T10:30:00+02:00",
+   "url": "https://innkyrkja.no/kalender/kalender-detalj/calendar_event/8799631",
+   "end": null,
+   "all_day": false,
+   "image": "https://d1nizz91i54auc.cloudfront.net/_service/480669/display/img_version/8263321/t/1703101457/img_name/64539_480669_c490fb8ec1.jpg",
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "innkyrkja-10daaedc4d",
+   "geo": null
+  },
+  {
    "organizer_id": "sandom",
    "title": "Retreat med fjellturer",
    "start": "2027-06-21T19:00:00+02:00",
@@ -8518,7 +9168,7 @@
    "url": "https://nms.no/arrangement/st-hans-feiring-pa-furutangen",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d6c10db6688c34b6125fc_Furutangen%5B9%5D.JPG",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b0d6c10db6688c34b6125fc_Furutangen%5B9%5D.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
@@ -8774,7 +9424,7 @@
    "url": "https://nms.no/arrangement/familieleir-1-2",
    "end": "2027-07-25T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aedbf862a17002a33228bbf_Havglimt-2025-6070-1.webp",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6aedbf862a17002a33228bbf_Havglimt-2025-6070-1.avif",
    "venue": "Sør",
    "address": null,
    "category": null,
@@ -8926,7 +9576,7 @@
    "url": "https://nms.no/arrangement/natur-kultur-misjon-og-fornyelse-2027",
    "end": "2027-08-01T00:00:00+02:00",
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1fb331d97e138383d4c622_Bibelvandring.jpg",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1fb331d97e138383d4c622_Bibelvandring.avif",
    "venue": "Øst",
    "address": null,
    "category": null,
@@ -9798,7 +10448,7 @@
    "url": "https://nms.no/arrangement/regionsstevne-i-grodem-kirke",
    "end": null,
    "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1ba6f65e18c9bfdf53d688_IMG_8646%201.PNG",
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6b1ba6f65e18c9bfdf53d688_IMG_8646%201.avif",
    "venue": "Stavanger",
    "address": null,
    "category": null,
