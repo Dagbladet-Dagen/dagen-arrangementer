@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:19:19+01:00",
+ "generated_at": "2026-12-16T18:38:27+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -79,8 +79,8 @@
   {
    "id": "dni",
    "ok": true,
-   "found": 61,
-   "upcoming": 61
+   "found": 62,
+   "upcoming": 62
   },
   {
    "id": "betlehem",
@@ -1511,6 +1511,29 @@
     6.54531,
     "Agder"
    ]
+  },
+  {
+   "organizer_id": "dni",
+   "title": "Førstseminar: Konglevoll Bedehus",
+   "start": "2027-02-17T19:00:00+01:00",
+   "url": "https://www.israelsmisjonen.no/arrangement/forstseminar-konglevoll-bedehus/",
+   "end": "2027-02-17T21:30:00+01:00",
+   "all_day": false,
+   "image": "https://www.israelsmisjonen.no/wp-content/uploads/2026/06/Forstseminar-2026-Hovedbilde-arrangement.png",
+   "venue": "Konglevoll Bedehus",
+   "address": null,
+   "category": "Først-seminar",
+   "registration": false,
+   "price": null,
+   "description": "Sted: Konglevoll Bedehus Dato: Onsdag 17.februar 2027 kl 19.00 (- 21.30): Seminarholder: Knut Fredrik Sørheim Velkommen til Førstseminar! Tema: «Oppdag Jesus» – Hvordan Jesu jødiske røtter gir oss en rikere tro Noen av spørsmålene vi vil belyse: Hvorfor måtte Jesus være jøde? Hva lærte Jesus gjennom sin jødiske oppvekst og trosopplæring? Hvordan leste og forstod Jesus Skriftene – sin egen Bibel?…",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Konferanse"
+   ],
+   "id": "dni-0f826afa9f",
+   "geo": null
   },
   {
    "organizer_id": "norea",
