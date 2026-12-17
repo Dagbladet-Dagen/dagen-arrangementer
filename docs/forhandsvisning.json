@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:37:40+01:00",
+ "generated_at": "2026-12-18T00:09:12+01:00",
  "organizers": [
   {
    "id": "peterstiftelsen",
@@ -318,14 +318,14 @@
   {
    "id": "solbukta",
    "ok": true,
-   "found": 11,
-   "upcoming": 11
+   "found": 10,
+   "upcoming": 10
   },
   {
    "id": "sarepta",
    "ok": true,
-   "found": 243,
-   "upcoming": 243
+   "found": 244,
+   "upcoming": 244
   },
   {
    "id": "bjorliheimen",
@@ -342,8 +342,8 @@
   {
    "id": "evangeliesenteret",
    "ok": true,
-   "found": 15,
-   "upcoming": 15
+   "found": 14,
+   "upcoming": 14
   },
   {
    "id": "sandom",
@@ -372,7 +372,7 @@
   {
    "id": "innvik",
    "ok": true,
-   "found": 0,
+   "found": 2,
    "upcoming": 0
   },
   {
@@ -408,14 +408,14 @@
   {
    "id": "ostrefrikirke",
    "ok": true,
-   "found": 3,
-   "upcoming": 3
+   "found": 8,
+   "upcoming": 8
   },
   {
    "id": "delk",
    "ok": true,
-   "found": 5,
-   "upcoming": 5
+   "found": 4,
+   "upcoming": 4
   },
   {
    "id": "imf",
@@ -425,79 +425,6 @@
   }
  ],
  "events": [
-  {
-   "organizer_id": "sarepta",
-   "title": "Kveldsmøte",
-   "start": "2026-12-17T18:00:00+01:00",
-   "url": "https://misarepta.no/kalender/",
-   "end": null,
-   "all_day": false,
-   "image": null,
-   "venue": "Lunde bedehus",
-   "address": "Lunde bedehus",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Hans Bergane",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "sarepta-6e39e49ff2",
-   "geo": [
-    59.16389,
-    10.92858,
-    "Østfold"
-   ]
-  },
-  {
-   "organizer_id": "solbukta",
-   "title": "Jul i bukta: jubileum 17. desember",
-   "start": "2026-12-17T19:00:00+01:00",
-   "url": "https://solbukta.no/arrangement/jul-i-bukta-jubileum-17-desember/",
-   "end": "2026-12-17T22:00:00+01:00",
-   "all_day": false,
-   "image": "https://solbukta.no/wp-content/uploads/2026/08/Jul-i-bukta-10-nettbilde-med-kollasje-og-1900-solgte.jpg",
-   "venue": "Solbukta",
-   "address": "Solbuktaveien 33, 1621, Gresvik",
-   "category": "Jul",
-   "registration": false,
-   "price": "kr935,00",
-   "description": "I år er det 10 år siden vi startet med våre alkoholfrie julebord! Det betyr at i november/desember 2026 blir det JUBILEUMSSHOW! Alt blir som før, med buffet-middag, dessert, kaffe og juleshow. Showet er nytt hvert år, og i 2026 blir det nok litt «highlights»! 🙂 Renate og Morten med det samme fantastiske bandet inviterer igjen til juleshow med julestemning, julebudskap og humor! JUBILEUMSTILBUD!…",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "solbukta-5c01e1ece3",
-   "geo": null
-  },
-  {
-   "organizer_id": "evangeliesenteret",
-   "title": "Julekonsert Evangeliekirken Østerbo",
-   "start": "2026-12-17T19:00:00+01:00",
-   "url": "https://www.evangeliesenteret.no/arrangementer",
-   "end": "2026-12-17T20:00:00+01:00",
-   "all_day": false,
-   "image": null,
-   "venue": "Julekonsert Evangeliekirken Østerbo",
-   "address": "Julekonsert Evangeliekirken Østerbo",
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": "Taler: Arvid Pettersen m/fam Opprinnelig dato: 17. (måned 12, 2026) Sluttid ikke oppgitt i kilden. Foreløpig varighet: 1 time.",
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Konsert"
-   ],
-   "id": "evangeliesenteret-2fe25dcb93",
-   "geo": null
-  },
   {
    "organizer_id": "sarepta",
    "title": "Formiddagstreff",
@@ -919,7 +846,7 @@
    "category": null,
    "registration": false,
    "price": null,
-   "description": null,
+   "description": "Ela Erica GUstavsen",
    "organizer_name": null,
    "region": null,
    "paid": false,
@@ -1278,6 +1205,29 @@
    ]
   },
   {
+   "organizer_id": "ostrefrikirke",
+   "title": "Gudstjeneste",
+   "start": "2027-01-10T11:00:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8801233",
+   "end": "2027-01-10T12:30:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Målfrid Gundersen og Arnfinn Løyning",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-8a2b074550",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Den kristne tro og de første kristne",
    "start": "2027-01-11T00:00:00+01:00",
@@ -1475,6 +1425,29 @@
     "Møte"
    ],
    "id": "sarepta-ea24d3ebff",
+   "geo": null
+  },
+  {
+   "organizer_id": "ostrefrikirke",
+   "title": "Formiddagstreff",
+   "start": "2027-01-12T12:00:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8801243",
+   "end": "2027-01-12T14:00:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "ostrefrikirke-866e8dc641",
    "geo": null
   },
   {
@@ -1887,6 +1860,29 @@
     7.15546,
     "Møre og Romsdal"
    ]
+  },
+  {
+   "organizer_id": "ostrefrikirke",
+   "title": "Gudstjeneste",
+   "start": "2027-01-17T11:00:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8801235",
+   "end": "2027-01-17T12:30:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Jarle Skullerud",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-52af67ee35",
+   "geo": null
   },
   {
    "organizer_id": "evangeliesenteret",
@@ -2419,6 +2415,29 @@
    ]
   },
   {
+   "organizer_id": "ostrefrikirke",
+   "title": "Gudstjeneste",
+   "start": "2027-01-24T11:00:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8801237",
+   "end": "2027-01-24T12:30:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Arnfinn Løyning",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-124d002274",
+   "geo": null
+  },
+  {
    "organizer_id": "evangeliesenteret",
    "title": "Pinsekirka Mjøndalen",
    "start": "2027-01-24T12:00:00+01:00",
@@ -2851,6 +2870,29 @@
    "geo": null
   },
   {
+   "organizer_id": "delk",
+   "title": "Møte i hovedstyret",
+   "start": "2027-01-28T18:00:00+01:00",
+   "url": "https://www.delk.no/arrangementer/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "delk-875615d242",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-01-28T19:00:00+01:00",
@@ -3167,6 +3209,29 @@
     7.3586,
     "Agder"
    ]
+  },
+  {
+   "organizer_id": "ostrefrikirke",
+   "title": "Gudstjeneste",
+   "start": "2027-01-31T11:00:00+01:00",
+   "url": "https://ostrefrikirke.no/kalender/kalender-detalj/calendar_event/8801239",
+   "end": "2027-01-31T12:30:00+01:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Unni Westli",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Gudstjeneste"
+   ],
+   "id": "ostrefrikirke-2af6a60aa0",
+   "geo": null
   },
   {
    "organizer_id": "sarepta",
@@ -3848,33 +3913,6 @@
    ],
    "id": "sarepta-e2e437fa6e",
    "geo": null
-  },
-  {
-   "organizer_id": "nms",
-   "title": "Misjonsmøte i Bergen",
-   "start": "2027-02-07T00:00:00+01:00",
-   "url": "https://nms.no/arrangement/misjonsmote-i-bergen-3",
-   "end": null,
-   "all_day": true,
-   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe2d7e32f0e6aafb729ef3_Markblomster%20kvadratisk20210605_134929.avif",
-   "venue": "Bjørgvin",
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Møte"
-   ],
-   "id": "nms-64f00a517a",
-   "geo": [
-    60.39431,
-    5.32592,
-    "Vestland"
-   ]
   },
   {
    "organizer_id": "nms",
@@ -4860,6 +4898,33 @@
   },
   {
    "organizer_id": "sarepta",
+   "title": "Kveldsmøte (Bibelhelg)",
+   "start": "2027-02-20T19:30:00+01:00",
+   "url": "https://misarepta.no/kalender/",
+   "end": null,
+   "all_day": false,
+   "image": null,
+   "venue": "Heia bedehus",
+   "address": "Heia bedehus",
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": "Taler: Ole Andreas Meling, bibelskoleelever",
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "sarepta-4f016ef4bc",
+   "geo": [
+    59.1031,
+    9.56159,
+    "Telemark"
+   ]
+  },
+  {
+   "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-02-21T19:00:00+01:00",
    "url": "https://misarepta.no/kalender/",
@@ -5035,6 +5100,33 @@
    ],
    "id": "kvinnerinettverk-b55d549484",
    "geo": null
+  },
+  {
+   "organizer_id": "nms",
+   "title": "Misjonsmøte i Bergen",
+   "start": "2027-02-28T00:00:00+01:00",
+   "url": "https://nms.no/arrangement/misjonsmote-i-bergen-3",
+   "end": null,
+   "all_day": true,
+   "image": "https://cdn.prod.website-files.com/68359e93f0241c9ab43b6db3/6abe2d7e32f0e6aafb729ef3_Markblomster%20kvadratisk20210605_134929.avif",
+   "venue": "Bjørgvin",
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Møte"
+   ],
+   "id": "nms-d087e07a6b",
+   "geo": [
+    60.39431,
+    5.32592,
+    "Vestland"
+   ]
   },
   {
    "organizer_id": "innkyrkja",
@@ -7548,6 +7640,29 @@
    "geo": null
   },
   {
+   "organizer_id": "delk",
+   "title": "Hovedstyrehelg",
+   "start": "2027-04-23T13:00:00+02:00",
+   "url": "https://www.delk.no/arrangementer/",
+   "end": "2027-04-24T00:00:00+02:00",
+   "all_day": false,
+   "image": null,
+   "venue": null,
+   "address": null,
+   "category": null,
+   "registration": false,
+   "price": null,
+   "description": null,
+   "organizer_name": null,
+   "region": null,
+   "paid": false,
+   "types": [
+    "Annet"
+   ],
+   "id": "delk-16f4da61a9",
+   "geo": null
+  },
+  {
    "organizer_id": "sarepta",
    "title": "Kveldsmøte",
    "start": "2027-04-24T19:30:00+02:00",
@@ -7738,29 +7853,6 @@
     "Annet"
    ],
    "id": "sarepta-b2971b67c8",
-   "geo": null
-  },
-  {
-   "organizer_id": "delk",
-   "title": "DELK Together – skolestevne for 8. trinn",
-   "start": "2027-05-03T00:00:00+02:00",
-   "url": "https://www.delk.no/arrangementer/",
-   "end": null,
-   "all_day": true,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Stevne"
-   ],
-   "id": "delk-67842f283f",
    "geo": null
   },
   {
@@ -8146,29 +8238,6 @@
     "Møte"
    ],
    "id": "sarepta-8f96a907c2",
-   "geo": null
-  },
-  {
-   "organizer_id": "delk",
-   "title": "Konfirmasjon Vestfold",
-   "start": "2027-05-09T00:00:00+02:00",
-   "url": "https://www.delk.no/arrangementer/",
-   "end": null,
-   "all_day": true,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "delk-d931be2442",
    "geo": null
   },
   {
@@ -8652,29 +8721,6 @@
     5.72448,
     "Rogaland"
    ]
-  },
-  {
-   "organizer_id": "delk",
-   "title": "Konfirmasjon Telemark",
-   "start": "2027-05-23T00:00:00+02:00",
-   "url": "https://www.delk.no/arrangementer/",
-   "end": null,
-   "all_day": true,
-   "image": null,
-   "venue": null,
-   "address": null,
-   "category": null,
-   "registration": false,
-   "price": null,
-   "description": null,
-   "organizer_name": null,
-   "region": null,
-   "paid": false,
-   "types": [
-    "Annet"
-   ],
-   "id": "delk-96debe8979",
-   "geo": null
   },
   {
    "organizer_id": "innkyrkja",
