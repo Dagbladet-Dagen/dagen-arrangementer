@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T19:27:33+01:00",
+ "generated_at": "2026-12-18T23:29:25+01:00",
  "organizers": [
   {
    "id": "dni",
@@ -104,8 +104,7 @@
    "id": "plussreiser",
    "ok": true,
    "found": 0,
-   "upcoming": 0,
-   "warning": "Fant ingen kommende arrangementer, men hadde det sist. Sjekk kilden."
+   "upcoming": 0
   },
   {
    "id": "enkelt",
