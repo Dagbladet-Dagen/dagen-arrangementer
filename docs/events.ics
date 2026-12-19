@@ -3,16 +3,8 @@ VERSION:2.0
 PRODID:-//Dagen//Arrangementer//NO
 X-WR-CALNAME:Dagen Arrangementer
 BEGIN:VEVENT
-UID:betlehem-1dd895a987@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
-DTSTART;TZID=Europe/Oslo:20261218T193000
-SUMMARY:YA juleavslutning
-URL:https://www.betlehem.no/arrangementer/ya-juleavslutning
-DESCRIPTION:Bergens Indremisjon Betlehem
-END:VEVENT
-BEGIN:VEVENT
 UID:dni-a00c386a18@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20261220T110000
 DTEND;TZID=Europe/Oslo:20261220T130000
 SUMMARY:Møte i Misjonssalen Grimstad
@@ -22,7 +14,7 @@ LOCATION:Misjonssalen Grimstad\, Grooseveien 38\, 4876 Grimstad
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-f38c46831c@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20261220T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-108
@@ -30,7 +22,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-836f76f4a4@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20261224T150000
 SUMMARY:Julaften gudstjeneste
 URL:https://www.betlehem.no/arrangementer/julaften-gudstjeneste
@@ -38,7 +30,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-84a16ca82f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20261225T120000
 SUMMARY:1. juledag Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/1-juledag-gudstjeneste
@@ -46,7 +38,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-79739eabf9@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20261226T110000
 DTEND;TZID=Europe/Oslo:20261226T120000
 SUMMARY:Misjonssalen\, Grimstad - Per Birkeli
@@ -55,7 +47,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-529eda5446@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270102
 SUMMARY:Nyttårstreff 2026/27
@@ -64,7 +56,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-44b7a6f3f3@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270103T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-109
@@ -72,7 +64,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-e04dd636af@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270108T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-63
@@ -80,7 +72,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-839fad9103@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270109T193000
 SUMMARY:UV
 URL:https://www.betlehem.no/arrangementer/uv-41
@@ -88,7 +80,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-78f3248f8a@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270110T150000
 SUMMARY:Julefest
 URL:https://www.betlehem.no/arrangementer/julefest-m7fg0
@@ -96,7 +88,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-2e635bc566@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270110T190000
 DTEND;TZID=Europe/Oslo:20270110T203000
 SUMMARY:Israelsmisjonsmøte Bru og Sokn bedehus
@@ -106,7 +98,7 @@ LOCATION:bru og sokn Bedehus\, Bruveien 248\,4158 Bru
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-b8afa98ac7@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270118
 SUMMARY:Mann Ung 2027
@@ -115,7 +107,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-fd155b6427@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270114T200000
 DTEND;TZID=Europe/Oslo:20270114T220000
 SUMMARY:Førstseminar: Vigra Bedehus
@@ -125,7 +117,7 @@ LOCATION:Vigra Bedehus\, Kyrkjevegen 651\,6040 Vigra
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-febd4dbb5f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270115T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-64
@@ -133,7 +125,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-7d13495f10@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270117T110000
 DTEND;TZID=Europe/Oslo:20270117T123000
 SUMMARY:Gudstjeneste i Bryne Kyrkje
@@ -143,7 +135,7 @@ LOCATION:Bryne kyrkje\, brynevegen 9\, 4340 Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-bfe341ad12@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270117T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-110
@@ -151,7 +143,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-c544a25e41@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270117T190000
 DTEND;TZID=Europe/Oslo:20270117T210000
 SUMMARY:Misjonssamling i Bryne Kyrkja
@@ -161,7 +153,7 @@ LOCATION:Bryne kyrkje\, brynevegen 9\, 4340 Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e8c8a10364@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270119T120000
 DTEND;TZID=Europe/Oslo:20270119T140000
 SUMMARY:Først på dagen Oddernes Menighetshus
@@ -171,7 +163,7 @@ LOCATION:Oddernes menighetshus\, Jegerbergsveien 6\,4630 Kristiandsand
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-e8c2c1ff3f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270122T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-65
@@ -179,7 +171,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-07c4072628@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270123T193000
 SUMMARY:UV
 URL:https://www.betlehem.no/arrangementer/uv-42
@@ -187,7 +179,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-74e3c19b5c@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270124T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-111
@@ -195,7 +187,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-5d92f83023@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270124T190000
 DTEND;TZID=Europe/Oslo:20270124T203000
 SUMMARY:Israelsmisjonsmøte i Ådland Bedehus
@@ -205,7 +197,7 @@ LOCATION:Ådland Bedehus\, Søre Ådlandsveg 7\, 4270 Åkrehamn
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-5b6b238ddd@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270201
 SUMMARY:Fokus 2027
@@ -214,7 +206,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-8c9fc84db0@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270128T110000
 SUMMARY:Kristent Seniorakademi - 7. oktober massakren
 URL:https://www.betlehem.no/arrangementer/kristent-seniorakademi---7-oktober-massakren
@@ -222,7 +214,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-fccd51d333@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270129T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-66
@@ -230,7 +222,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-2b576277c7@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270130T193000
 SUMMARY:UV
 URL:https://www.betlehem.no/arrangementer/uv-43
@@ -238,7 +230,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-08642bd169@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270131T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-112
@@ -246,7 +238,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-58ca07080d@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270131T190000
 DTEND;TZID=Europe/Oslo:20270131T203000
 SUMMARY:Israelsmisjonsmøte i Kleppe Bedehus
@@ -255,8 +247,17 @@ DESCRIPTION:Den Norske Israelsmisjon
 LOCATION:Kleppe Bedehus\, Fredheimsvegen 2 C\, 4350 Kleppe
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-af188a4da2@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270216
+SUMMARY:Sri Lanka
+URL:https://plussreiser.no/reiser/srilanka27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-06a579ace1@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270203T190000
 DTEND;TZID=Europe/Oslo:20270203T210000
 SUMMARY:Førstseminar: Norkirken Kristiansand
@@ -266,7 +267,7 @@ LOCATION:norkirken Kristiandsand\, Dronningens gate 36\, 4608 Kristiandsand
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-1ac12022db@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270208
 SUMMARY:Venners venner tur 2027
@@ -275,7 +276,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-a6a12120d0@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270204T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-f39ug
@@ -283,7 +284,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-f63daa1dae@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270205T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-67
@@ -291,7 +292,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-534a462fbd@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270206T193000
 SUMMARY:Sammen i lovsang
 URL:https://www.betlehem.no/arrangementer/sammen-i-lovsang
@@ -299,7 +300,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-362ef30ff3@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270207T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-113
@@ -307,7 +308,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-a27c24f36f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270210T190000
 DTEND;TZID=Europe/Oslo:20270210T203000
 SUMMARY:Israelsmisjonsmøte Kosmo Bedehus
@@ -316,7 +317,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-cf6b809cfe@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270215
 SUMMARY:Mann 2027
@@ -325,7 +326,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-95326af1cb@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270211T190000
 DTEND;TZID=Europe/Oslo:20270211T210000
 SUMMARY:Førstseminar: Bergen Frikirke
@@ -335,7 +336,7 @@ LOCATION:Bergen Frikirke\, St Olavs vei 10\,5052 Bergen
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-ecc9374611@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270212T170000
 DTEND;TZID=Europe/Oslo:20270214T150000
 SUMMARY:Shalomweekend for kvinner
@@ -345,7 +346,7 @@ LOCATION:Stemnestaden Leirsted\, Grindeveien 87\, 5570
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-103cd57a99@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270212T190000
 DTEND;TZID=Europe/Oslo:20270212T210000
 SUMMARY:Jubileumskonsert\, Betania Kristiansand - Norea Music
@@ -354,7 +355,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-9717215f28@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270212T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-68
@@ -362,7 +363,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-accf45eafa@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270212T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-72
@@ -370,7 +371,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-9059ac4f3d@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:Norea 70 år. Jubileumsmarkering\, Kristiansand
 URL:https://norea.no/kalenderhendelse/calendar_event/8763437
@@ -378,7 +379,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-b80927b185@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270213T193000
 SUMMARY:UV
 URL:https://www.betlehem.no/arrangementer/uv-44
@@ -386,7 +387,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-2d7babd9dc@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270214T110000
 SUMMARY:Storsøndag
 URL:https://www.betlehem.no/arrangementer/storsondag-pn40b
@@ -394,7 +395,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-84405e5bb9@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270214T110000
 DTEND;TZID=Europe/Oslo:20270214T123000
 SUMMARY:Frikstad bedehus - Per Birkeli
@@ -403,7 +404,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-7262412f50@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270214T110000
 DTEND;TZID=Europe/Oslo:20270214T120000
 SUMMARY:Kristiansand Frikirke - Harald Endresen
@@ -412,7 +413,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-9db195ba2d@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270214T110000
 DTEND;TZID=Europe/Oslo:20270214T123000
 SUMMARY:Misjonshuset\, Kristiansand - Svein Anton Hansen
@@ -421,7 +422,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-631a368c91@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270214T180000
 DTEND;TZID=Europe/Oslo:20270214T200000
 SUMMARY:Førstseminar: Sogndalen Frikirke
@@ -429,8 +430,17 @@ URL:https://www.israelsmisjonen.no/arrangement/forstseminar-sogndalen-frikirke/
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-8ef40572da@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270301
+SUMMARY:NSP Aid til Kenya
+URL:https://plussreiser.no/reiser/kenya26
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-f4071a04c0@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270216T120000
 DTEND;TZID=Europe/Oslo:20270216T140000
 SUMMARY:Først på dagen Oddernes menighetshus
@@ -440,7 +450,7 @@ LOCATION:Oddernes menighetshus\, Jegerbergsveien 6\,4630 Kristiandsand
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-93bf61d2e9@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270216T190000
 DTEND;TZID=Europe/Oslo:20270216T203000
 SUMMARY:Flekkefjord bedehus - Harald Endresen m.fl
@@ -449,7 +459,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-0f826afa9f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270217T190000
 DTEND;TZID=Europe/Oslo:20270217T213000
 SUMMARY:Førstseminar: Konglevoll Bedehus
@@ -459,7 +469,7 @@ LOCATION:Konglevoll Bedehus
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-3be437c2af@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270217T193000
 DTEND;TZID=Europe/Oslo:20270217T203000
 SUMMARY:Bjerkreim bedehus - Harald Endresen m.fl
@@ -468,7 +478,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-6ce36e1ce5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270218
 SUMMARY:Touchpoint\, Randesund Misjonskirke - Priscila Assis m.fl
 URL:https://norea.no/kalenderhendelse/calendar_event/8799297
@@ -476,7 +486,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-16cdbf7f92@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270218T190000
 DTEND;TZID=Europe/Oslo:20270218T210000
 SUMMARY:Førstseminar: Halden Normisjon
@@ -486,7 +496,7 @@ LOCATION:Halden Normisjon\, aspeveien 1\, 1781 Halden
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-86eb1b8914@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270218T190000
 DTEND;TZID=Europe/Oslo:20270218T210000
 SUMMARY:Førstseminar: Torvikbukt Bedehus
@@ -495,7 +505,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e60e68115d@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270218T193000
 DTEND;TZID=Europe/Oslo:20270218T210000
 SUMMARY:Israelsmisjonsmøte Brunvatne Bedehus
@@ -504,7 +514,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-aa253b1b56@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270218T193000
 DTEND;TZID=Europe/Oslo:20270218T210000
 SUMMARY:Bø bedehus\, Sokndal - Harald Endresen m.fl
@@ -513,7 +523,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-f8784aec45@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270218T193000
 DTEND;TZID=Europe/Oslo:20270218T210000
 SUMMARY:Songe frikirke - Roald Arnesen
@@ -522,7 +532,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-ae7883e44e@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270219
 SUMMARY:Betania Unge Voksne - Priscila Assis m.fl
 URL:https://norea.no/kalenderhendelse/calendar_event/8799299
@@ -530,7 +540,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-b2272acd77@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270219T113000
 DTEND;TZID=Europe/Oslo:20270219T123000
 SUMMARY:Oasen vgs\, Kristiansand - Priscila Assis m.fl.
@@ -539,7 +549,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-ef1853877c@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270219T190000
 DTEND;TZID=Europe/Oslo:20270219T210000
 SUMMARY:Førstseminar: Nesjestranda Bedehus
@@ -549,7 +559,7 @@ LOCATION:Nesjestranda bedehus
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-9df0775193@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270219T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-69
@@ -557,7 +567,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-e853c2dc14@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270220T193000
 DTEND;TZID=Europe/Oslo:20270220T210000
 SUMMARY:UV Lyngdal - Priscila Assis m.fl
@@ -566,7 +576,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-dcab7183cb@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270220T210000
 DTEND;TZID=Europe/Oslo:20270220T220000
 SUMMARY:Vea bedehus\, Karmøy - Harald Endresen m.fl
@@ -575,7 +585,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-5c0038edc7@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270221T110000
 DTEND;TZID=Europe/Oslo:20270221T130000
 SUMMARY:Møte i Malmheim Bedehus
@@ -585,7 +595,7 @@ LOCATION:Malmheim Bedehus\, Heigreveien 404\, 4312 Sandnes
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-44ca636a34@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270221T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-114
@@ -593,7 +603,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-01166cbc3e@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270221T110000
 DTEND;TZID=Europe/Oslo:20270221T120000
 SUMMARY:Flekkerøy bedehus - Brit Kari Urdal
@@ -602,7 +612,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e18c8b5503@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270221T190000
 DTEND;TZID=Europe/Oslo:20270221T210000
 SUMMARY:Israelsmisjonsmøte på Nærbø bedehus
@@ -612,7 +622,7 @@ LOCATION:Nærbø bedehus\, Vålandsvegen 2\,4365 Nærbø
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-13bf6727a7@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270224T180000
 DTEND;TZID=Europe/Oslo:20270224T200000
 SUMMARY:Israelsmisjonssamling i Kirkevegen 2 i Sarpsborg
@@ -621,7 +631,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-cc9e06fb93@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270224T190000
 DTEND;TZID=Europe/Oslo:20270224T210000
 SUMMARY:Israelsmisjonsmøte Langeland Bedehus\, Lista
@@ -630,8 +640,17 @@ DESCRIPTION:Den Norske Israelsmisjon
 LOCATION:Langeland Bedehus\, Nordbygdveien 388\,4560 Vanse
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-7d1fddc5f5@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270301
+SUMMARY:Kristen musikkfest i Göteborg
+URL:https://plussreiser.no/reiser/skandinaviengalan
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:betlehem-be6f8f3048@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270226T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-70
@@ -639,7 +658,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-9b7d92a8cc@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270227T130000
 DTEND;TZID=Europe/Oslo:20270227T150000
 SUMMARY:Årsmøte i Stavanger regionen
@@ -649,7 +668,7 @@ LOCATION:Frøyland og Orstad kyrkje\, Orstadbakken 33\, 4355 Klepp Stasjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-1951dc0377@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270227T180000
 DTEND;TZID=Europe/Oslo:20270227T200000
 SUMMARY:Inspirasjonslørdag Frøyland og Orstad kyrkje
@@ -659,7 +678,7 @@ LOCATION:Frøyland og Orstad kyrkje\, Orstadbakken 33\, 4355 Klepp Stasjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-2acc9e9413@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270228T110000
 DTEND;TZID=Europe/Oslo:20270228T130000
 SUMMARY:Gudstjeneste i Misjonskirken Bryne
@@ -669,7 +688,7 @@ LOCATION:Misjonskirken Bryne\, Hetlandsgata 4\, 4344 Bryne
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-80ececb760@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270228T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-115
@@ -677,7 +696,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-46d56d94eb@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270302T190000
 DTEND;TZID=Europe/Oslo:20270302T210000
 SUMMARY:Israelsmisjonsmøte Åraksbø Grendehus
@@ -687,7 +706,7 @@ LOCATION:Åraksbø Grenehus\, Åraksbø\, 4745 Bygland
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-8f28517820@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270302T190000
 DTEND;TZID=Europe/Oslo:20270302T203000
 SUMMARY:Israelsmisjonsmøte i Aksdal Kyrkje
@@ -697,7 +716,7 @@ LOCATION:Aksdal kyrkje\, Aksdalsvegen 159\,5570 Aksdal
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-b19a8902c5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270302T190000
 DTEND;TZID=Europe/Oslo:20270302T203000
 SUMMARY:Israelsmisjonsmøte Åmli Menighetssenter
@@ -707,7 +726,7 @@ LOCATION:Åmli menighetssenter\, fv274 55\, 4865 Åmli
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-58bfb01c42@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270304T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-6cdz7
@@ -715,7 +734,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-de6e0b9362@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270304T190000
 DTEND;TZID=Europe/Oslo:20270304T210000
 SUMMARY:Israelsmisjonsmøte Bjelland Bedehus
@@ -724,7 +743,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-4412ab8792@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270305T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-71
@@ -732,7 +751,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-7fa96720e8@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270307T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-116
@@ -740,7 +759,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-b9638f4e94@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270307T110000
 DTEND;TZID=Europe/Oslo:20270307T130000
 SUMMARY:Vikeså misjonshus - Svein Anton Hansen
@@ -749,7 +768,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-8c98303819@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270307T190000
 DTEND;TZID=Europe/Oslo:20270307T210000
 SUMMARY:Israelsmisjonsmøte Sprangereid Bedehus
@@ -757,8 +776,17 @@ URL:https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-sprangereid-be
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-fefc3a75e5@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270317
+SUMMARY:Israel i ord og toner
+URL:https://plussreiser.no/reiser/israel-i-ord-og-toner-3
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-53706f2ec5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270311T190000
 DTEND;TZID=Europe/Oslo:20270311T203000
 SUMMARY:Israelsmisjonsmøte Betlehem\, Brekne
@@ -767,7 +795,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-d0452a36f2@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270312T180000
 DTEND;TZID=Europe/Oslo:20270312T200000
 SUMMARY:Påskemåltid Bykle Kyrkjekjeddlaren
@@ -776,7 +804,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-df54658d7d@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270313T130000
 DTEND;TZID=Europe/Oslo:20270313T150000
 SUMMARY:Førstseminar: Nomeland Bedehus
@@ -785,7 +813,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-1843ebde34@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270314T110000
 DTEND;TZID=Europe/Oslo:20270314T123000
 SUMMARY:Gudstjeneste Valle Kyrkje
@@ -794,7 +822,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-5af8cc95bf@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270314T110000
 SUMMARY:Gudstjeneste - Påskesang
 URL:https://www.betlehem.no/arrangementer/gudstjeneste---paskesang
@@ -802,7 +830,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:norea-9784be8141@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270314T110000
 DTEND;TZID=Europe/Oslo:20270314T123000
 SUMMARY:Bedehuskirken Lyngdal - Svein Anton Hansen
@@ -811,7 +839,7 @@ DESCRIPTION:Norea Mediemisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-c0e0b31750@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270316T180000
 DTEND;TZID=Europe/Oslo:20270316T200000
 SUMMARY:Påskemåltid Lillesand Bedehus
@@ -820,8 +848,26 @@ DESCRIPTION:Den Norske Israelsmisjon
 LOCATION:Lillesand Bedehus\, Brentemogata 10\,4790 Lillesand
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-f86bb1bffc@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270331
+SUMMARY:Opplev mangfoldige Peru
+URL:https://plussreiser.no/reiser/peru27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-70cf0fcbf5@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270330
+SUMMARY:Påskens familietur til Israel
+URL:https://plussreiser.no/reiser/familietur27-1
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-ef099e6d3f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270318T180000
 DTEND;TZID=Europe/Oslo:20270318T200000
 SUMMARY:Påskemåltid Lund Kirke
@@ -830,7 +876,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-c778a6c182@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270318T190000
 DTEND;TZID=Europe/Oslo:20270318T210000
 SUMMARY:Førstseminar: Høvåg bedehus
@@ -839,7 +885,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-dafb2bd338@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270318T190000
 DTEND;TZID=Europe/Oslo:20270318T210000
 SUMMARY:Påskemåltid Vegårdshei Normisjon
@@ -849,7 +895,7 @@ LOCATION:Vegårdshei Normisjon\, myra\,4985 Vegårdshei
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-84c9ee268a@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270325
 SUMMARY:Påsketreff 2027
@@ -858,23 +904,41 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-040fcc2707@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270319T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-73
 DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-a77d59d24d@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270405
+SUMMARY:Påsketur til Madagaskar
+URL:https://plussreiser.no/reiser/madagaskar27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:betlehem-844d0e4b19@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270321T110000
 SUMMARY:Gudstjeneste
 URL:https://www.betlehem.no/arrangementer/gudstjeneste-117
 DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-6911e646a2@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270401
+SUMMARY:Påsketur til Spania
+URL:https://plussreiser.no/reiser/spania27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-586b98ccbc@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270324
 DTEND;VALUE=DATE:20270329
 SUMMARY:Familiepåske 2027
@@ -882,8 +946,17 @@ URL:https://fjells.no/familiepaske-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-e295b6aefa@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270410
+SUMMARY:Påskefeiring på Madagaskar
+URL:https://plussreiser.no/reiser/madagaskar27-2
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-db2011260e@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270329T170000
 DTEND;TZID=Europe/Oslo:20270329T190000
 SUMMARY:Påskemåltid for hele familien Østsida Frikirke
@@ -892,7 +965,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-251b372ca5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270329T170000
 DTEND;TZID=Europe/Oslo:20270329T190000
 SUMMARY:Påskemåltid Kristiandsand Frikirke
@@ -900,8 +973,17 @@ URL:https://www.israelsmisjonen.no/arrangement/paskemaltid-kristiandsand-frikirk
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-43c020b3ab@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270412
+SUMMARY:Israel: Inspirasjonstur
+URL:https://plussreiser.no/reiser/israel-inspirasjonstur
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:betlehem-425a8a6d5e@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270401T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-90d9g
@@ -909,7 +991,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-7c64717968@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270402T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-74
@@ -917,7 +999,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-5e6b9ecfe5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270403T110000
 DTEND;TZID=Europe/Oslo:20270403T130000
 SUMMARY:Førstseminar: Birkeland Frikirke\, Birkenes
@@ -926,7 +1008,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-d98e2f91ad@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270404T110000
 DTEND;TZID=Europe/Oslo:20270404T140000
 SUMMARY:Førstseminar: Kristiandsand Frikirke
@@ -936,7 +1018,7 @@ LOCATION:Kristiandsand Frikirke\, Tolbodgata 64\,4614 Kristiansand
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e9a3c3e206@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270404T190000
 DTEND;TZID=Europe/Oslo:20270404T210000
 SUMMARY:Israelsmisjonsmøte Farsund Bedehus
@@ -946,7 +1028,7 @@ LOCATION:Farsund bedehus\, Hejdes gate 6\, 4550 Farsund
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-3d1a49cbb8@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270408T193000
 DTEND;TZID=Europe/Oslo:20270408T213000
 SUMMARY:Israelsmisjonsmøte Norkirken Iveland bedehus
@@ -955,7 +1037,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-0909f8ebc3@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270408T193000
 DTEND;TZID=Europe/Oslo:20270408T213000
 SUMMARY:Kvinnemøte Israelsmisjonen Norkirken Vennesla
@@ -965,7 +1047,7 @@ LOCATION:Norkirken Vennesla\, Venneslavegen 294\,4700 Vennesla
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-7b438d18cf@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270412
 SUMMARY:Unge Par Weekend 2027
@@ -974,7 +1056,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-b326e6670f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270409T190000
 DTEND;TZID=Europe/Oslo:20270409T210000
 SUMMARY:Kvinnemøte Israelsmisjonen Oddernes menighetshus
@@ -984,15 +1066,24 @@ LOCATION:Oddernes menighetshus\, Jegerbergsveien 6\,4630 Kristiandsand
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-635c65a450@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270409T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-75
 DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-db607225b7@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270419
+SUMMARY:Vårtur til Israel
+URL:https://plussreiser.no/reiser/tobiassen27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-c0d392c14a@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270410T120000
 DTEND;TZID=Europe/Oslo:20270410T140000
 SUMMARY:Kvinnelunsj Misjonssalen Grimstad
@@ -1002,7 +1093,7 @@ LOCATION:Misjonssalen Grimstad\, Grooseveien 38\, 4876 Grimstad
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-6555d58d02@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270411T190000
 DTEND;TZID=Europe/Oslo:20270411T210000
 SUMMARY:Israelsmisjonsmøte Sødal Bedehus
@@ -1011,7 +1102,7 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e6606904ce@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270412T140000
 DTEND;TZID=Europe/Oslo:20270412T160000
 SUMMARY:Israelsmisjonsmøte Flekkerøy Kirke
@@ -1021,7 +1112,7 @@ LOCATION:Flekkerøy Kirke\, Vragesløyfen 1\,4625 Flekkerøy
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-b8ea916a24@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270414T190000
 DTEND;TZID=Europe/Oslo:20270414T210000
 SUMMARY:Førstseminar: Mysen Normisjon
@@ -1031,7 +1122,7 @@ LOCATION:Mysen Normisjon\, Storgata 17\, Mysen
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-e674936857@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270415T190000
 DTEND;TZID=Europe/Oslo:20270415T210000
 SUMMARY:Førstseminar: Ryenberget Menighet
@@ -1041,7 +1132,7 @@ LOCATION:Ryenberget Menighet\, Enebakkveien 152\, 0680 Oslo
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-d3c7323b17@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270415T190000
 DTEND;TZID=Europe/Oslo:20270415T210000
 SUMMARY:Førstseminar: Fjellheim MisjonsForsamling\, Tromsø
@@ -1051,7 +1142,7 @@ LOCATION:Fjellheim Misjonsforsamling\, Mellomvegen 96\, 9006 Tromsø
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-66999f7824@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270419
 SUMMARY:Par Weekend – Love & Respect 2027
@@ -1060,7 +1151,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-a35d207e53@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270416T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-76
@@ -1068,7 +1159,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-726d4185ec@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270418T190000
 DTEND;TZID=Europe/Oslo:20270418T210000
 SUMMARY:Israelsmisjonsmøte i Vikeland Bedehus
@@ -1077,8 +1168,17 @@ DESCRIPTION:Den Norske Israelsmisjon
 LOCATION:Vikeland Bedehus\, Venneslavegen 235\,4708 Vennesla
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-e2b8c0aa3e@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270429
+SUMMARY:Hellas i Paulus fotspor
+URL:https://plussreiser.no/reiser/hellas27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-e455767c72@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270501
 SUMMARY:Hjertefokus 2027
@@ -1087,7 +1187,7 @@ DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-658407c9fc@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270423T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-77
@@ -1095,7 +1195,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-fa90280cd4@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270425T190000
 DTEND;TZID=Europe/Oslo:20270425T210000
 SUMMARY:Israelsmisjonsmøte i Kleppe Bedehus
@@ -1105,7 +1205,7 @@ LOCATION:Kleppe Bedehus\, Fredheimsvegen 2 C\, 4350 Kleppe
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-bfb778d406@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270428T193000
 DTEND;TZID=Europe/Oslo:20270428T213000
 SUMMARY:Israelsmisjonsmøte Birkeland Bedehus\, Hægebostad
@@ -1113,8 +1213,17 @@ URL:https://www.israelsmisjonen.no/arrangement/israelsmisjonsmote-birkeland-bede
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-650ba8429f@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270510
+SUMMARY:Israel: I Jesu fotspor
+URL:https://plussreiser.no/reiser/israel-i-jesu-fotspor
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-eefa47923a@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270429T193000
 DTEND;TZID=Europe/Oslo:20270429T213000
 SUMMARY:Israelsmisjonsmøte Røyknes Bedehus
@@ -1124,15 +1233,24 @@ LOCATION:Røyknes bedehus\, røyknesvegen 57\,4715 Øvrebø
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-afbc0ab18b@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270430T193000
 SUMMARY:YA
 URL:https://www.betlehem.no/arrangementer/ya-78
 DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-ba045690d5@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270513
+SUMMARY:Rundreise med Havila Kystruten
+URL:https://plussreiser.no/reiser/rundreise-med-havila-kystruten-2
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-999dadb70f@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270504T190000
 DTEND;TZID=Europe/Oslo:20270504T210000
 SUMMARY:Israelsmisjonsmøte i Aksdal Kirke
@@ -1141,8 +1259,44 @@ DESCRIPTION:Den Norske Israelsmisjon
 LOCATION:Aksdal kyrkje\, Aksdalsvegen 159\,5570 Aksdal
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-0940108865@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Busstur fra Vestlandet
+URL:https://plussreiser.no/reiser/sog27-vestlandet
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-eaf24fda4f@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Busstur fra Møre
+URL:https://plussreiser.no/reiser/sog27-more
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-c20606b1ea@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270510
+SUMMARY:Busstur fra Trøndelag
+URL:https://plussreiser.no/reiser/sog27-trondelag
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-ddf51befb9@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270510
+SUMMARY:Hotellpakke
+URL:https://plussreiser.no/reiser/sog27-hotellpakke
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-1b67748468@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270509T110000
 DTEND;TZID=Europe/Oslo:20270509T130000
 SUMMARY:Israelsmisjonsmøte Resvik Bedehus
@@ -1152,7 +1306,7 @@ LOCATION:Resvik Bedehus\, Gjærbrøndveien 284\, 4886 Roresand
 END:VEVENT
 BEGIN:VEVENT
 UID:dni-00120085d3@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270509T190000
 DTEND;TZID=Europe/Oslo:20270509T210000
 SUMMARY:Israelsmisjonsmøte Vigeland Bedehus
@@ -1161,15 +1315,33 @@ DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
 UID:betlehem-5f828137d2@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270513T230000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-x9xgw
 DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-4e89b1b096@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270530
+SUMMARY:Tyrkia
+URL:https://plussreiser.no/reiser/tyrkia-2
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-450cb01e2c@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270602
+SUMMARY:Gaither Familyfest
+URL:https://plussreiser.no/reiser/gaither27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-d29abf2b1a@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270601
 SUMMARY:Kultur- og misjonsreise til Ungarns hovedstad: Budapest
@@ -1177,8 +1349,17 @@ URL:https://www.israelsmisjonen.no/arrangement/kultur-og-misjonsreise-til-ungarn
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-2baf57d051@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270601
+SUMMARY:Budapest
+URL:https://plussreiser.no/reiser/budapest
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:dni-6a026fd38c@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270526T080000
 DTEND;TZID=Europe/Oslo:20270531T170000
 SUMMARY:Kultur- og misjonsreise til Budapest
@@ -1186,8 +1367,26 @@ URL:https://www.israelsmisjonen.no/arrangement/kultur-og-misjonsreise-til-budape
 DESCRIPTION:Den Norske Israelsmisjon
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-44cce001d5@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270604
+SUMMARY:Bodensjøen rundt
+URL:https://plussreiser.no/reiser/bodensjoen27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-49abbf9290@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270601
+SUMMARY:Røst ytterst i Lofoten
+URL:https://plussreiser.no/reiser/rost27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:betlehem-5f97b745d5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;TZID=Europe/Oslo:20270603T110000
 SUMMARY:Formiddagstreff
 URL:https://www.betlehem.no/arrangementer/formiddagstreff-ee4gj
@@ -1195,7 +1394,7 @@ DESCRIPTION:Bergens Indremisjon Betlehem
 END:VEVENT
 BEGIN:VEVENT
 UID:hemsedal-7e3f0027f5@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270614
 SUMMARY:Sommerdugnad 2027
@@ -1203,8 +1402,35 @@ URL:https://fjells.no/sommerdugnad-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-365861c9f8@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270626
+SUMMARY:Lina Sandell og Gøta Kanal
+URL:https://plussreiser.no/reiser/lina-sandell27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-bd84888325@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270626
+SUMMARY:Gotland
+URL:https://plussreiser.no/reiser/gotland
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-aa6575b98d@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270630
+SUMMARY:Øyhopping på Helgelandskysten
+URL:https://plussreiser.no/reiser/helgelandskysten27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-892ecd58f7@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270707
 SUMMARY:Momentum Israel 2027
@@ -1212,8 +1438,26 @@ URL:https://fjells.no/momentum/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-45cc856baf@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270703
+SUMMARY:Sykelcruise på Donau
+URL:https://plussreiser.no/reiser/donau27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-3f6586d57f@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270709
+SUMMARY:Ungdomstur til Israel
+URL:https://plussreiser.no/reiser/ungdomstur-til-israel
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-2ccfcf3f75@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270709
 DTEND;VALUE=DATE:20270802
 SUMMARY:Opptur 2027
@@ -1221,8 +1465,17 @@ URL:https://fjells.no/opptur-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-1ef9e77b54@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270730
+SUMMARY:Trondheim - Falstad - Stiklestad
+URL:https://plussreiser.no/reiser/dni-stiklestad27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-3997ee7144@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270805
 DTEND;VALUE=DATE:20270809
 SUMMARY:Påfyll 2027
@@ -1230,8 +1483,17 @@ URL:https://fjells.no/pafyll-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-f5e05fcb06@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270811
+SUMMARY:Aktive dager i Tyrol
+URL:https://plussreiser.no/reiser/aktive-dager-i-tyrol
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-958eb61887@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270821
 SUMMARY:Fjelluke for seniorer I 2027
@@ -1239,8 +1501,26 @@ URL:https://fjells.no/fjelluke-for-seniorer-l-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-6ab911751b@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270821
+SUMMARY:Valldalsleden
+URL:https://plussreiser.no/reiser/valldalsleden27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-603f94c95d@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270829
+SUMMARY:Sykkelcruise i Moseldalen
+URL:https://plussreiser.no/reiser/moseldalen27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-31e8934959@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270828
 SUMMARY:Fjelluke for seniorer II 2027
@@ -1248,12 +1528,147 @@ URL:https://fjells.no/fjelluke-for-seniorer-ll-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
 END:VEVENT
 BEGIN:VEVENT
+UID:plussreiser-8f488156d7@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270831
+SUMMARY:Nord-Vestlandet
+URL:https://plussreiser.no/reiser/nord-vestlandet-2
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-b4d8c7d54e@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270830
+SUMMARY:Sang- og Musikkhelg i Fosnavåg
+URL:https://plussreiser.no/reiser/fosnavaag2027
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-9ebd6911f2@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270904
+SUMMARY:Nord-Italias vakre innsjøer
+URL:https://plussreiser.no/reiser/nord-italia-2
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-dc4bcce67a@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270909
+SUMMARY:Sykkeltur i Normandie
+URL:https://plussreiser.no/reiser/normandie27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-6fba869f97@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270911
+SUMMARY:Bibelferie på Costa Brava kysten
+URL:https://plussreiser.no/reiser/costabrava27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
 UID:hemsedal-430182144e@arrangementer.dagen.no
-DTSTAMP:20261218T232925Z
+DTSTAMP:20261219T100940Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20271127
 SUMMARY:TimeOut 2027
 URL:https://fjells.no/timeout-2027/
 DESCRIPTION:Hemsedal Høyfjellsenter
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-292bb893b7@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270923
+SUMMARY:Bibelferie i Albir
+URL:https://plussreiser.no/reiser/albir27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-a4ddeb898f@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270929
+SUMMARY:Kypros
+URL:https://plussreiser.no/reiser/kypros27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-2e91eb59e6@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270930
+SUMMARY:Israel: Rundreise med fridager i Netanya
+URL:https://plussreiser.no/reiser/tonnesen27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-5426ca6b2c@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270930
+SUMMARY:Magiske Portugal
+URL:https://plussreiser.no/reiser/portugal27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-49eab2cbaf@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271013
+SUMMARY:Høstferie i Israel
+URL:https://plussreiser.no/reiser/henriksen-brammer27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-4a8486d48e@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271011
+SUMMARY:Israels høytider og høydepunkter
+URL:https://plussreiser.no/reiser/halsne---rundreise-27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-9737f4ade4@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271025
+SUMMARY:Sukkot-tur til Israel
+URL:https://plussreiser.no/reiser/sukkot27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-bcfc514542@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271027
+SUMMARY:Sør-Afrika
+URL:https://plussreiser.no/reiser/sorafrika27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-639287c081@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271101
+SUMMARY:Israel
+URL:https://plussreiser.no/reiser/froytland27
+DESCRIPTION:Plussreiser
+END:VEVENT
+BEGIN:VEVENT
+UID:plussreiser-9f02653e57@arrangementer.dagen.no
+DTSTAMP:20261219T100940Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271129
+SUMMARY:Israel
+URL:https://plussreiser.no/reiser/holm-tveten-27
+DESCRIPTION:Plussreiser
 END:VEVENT
 END:VCALENDAR
